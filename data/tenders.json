@@ -1,202 +1,45 @@
 {
- "updatedAt": "2026-12-21T17:32:42.431Z",
+ "updatedAt": "2026-12-21T17:33:54.491Z",
  "report": [
   {
    "source": "Alwihda Info",
    "found": 13,
    "added": 11,
-   "ms": 179
+   "ms": 383
   },
   {
    "source": "Presse (Google Actualités)",
    "found": 2,
    "added": 0,
-   "ms": 10688
+   "ms": 10412
   },
   {
    "source": "Banque mondiale",
    "found": 120,
    "added": 66,
-   "ms": 1194
+   "ms": 1418
   },
   {
    "source": "BID (Banque islamique de développement)",
-   "found": 10,
-   "added": 10,
-   "ms": 897
+   "found": 0,
+   "added": 0,
+   "ms": 1490
   },
   {
    "source": "Union européenne (TED)",
    "found": 3,
    "added": 3,
-   "ms": 459
+   "ms": 512
   },
   {
    "source": "Tchadinfos / LesOpportunités",
-   "found": 6,
-   "added": 6,
-   "ms": 15095
-  },
-  {
-   "source": "ONU (UNGM)",
-   "found": 0,
-   "added": 0,
-   "ms": 5107
+   "found": 8,
+   "added": 8,
+   "ms": 13062
   }
  ],
- "count": 96,
+ "count": 88,
  "items": [
-  {
-   "id": "64563b4eb11da2ba",
-   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Biltine - Arada - Kalait (175 km)",
-   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-4",
-   "organization": null,
-   "published": "2026-12-21",
-   "deadline": null,
-   "categories": [
-    "services"
-   ],
-   "source": "BID (Banque islamique de développement)",
-   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-4\" data-nid=\"3967\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Biltine - Arada - Kalait (175 km) \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"taxonomy-",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "id": "c32376471966d26e",
-   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Ati- Oum Hadjar (160 km)",
-   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-3",
-   "organization": null,
-   "published": "2026-12-21",
-   "deadline": null,
-   "categories": [
-    "services"
-   ],
-   "source": "BID (Banque islamique de développement)",
-   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-3\" data-nid=\"3966\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Ati- Oum Hadjar (160 km) \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"taxonomy-term voca",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "id": "4626a379fbeaf9f9",
-   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Ati – Djedda - Kouba Olanga (480 km)",
-   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-2",
-   "organization": null,
-   "published": "2026-12-21",
-   "deadline": null,
-   "categories": [
-    "services"
-   ],
-   "source": "BID (Banque islamique de développement)",
-   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-2\" data-nid=\"3965\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Ati – Djedda - Kouba Olanga (480 km) \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"taxono",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "id": "55bcf6216dbe5f14",
-   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Abougoulem – Adre frontière Soudan (68 km)",
-   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-1",
-   "organization": null,
-   "published": "2026-12-21",
-   "deadline": null,
-   "categories": [
-    "services"
-   ],
-   "source": "BID (Banque islamique de développement)",
-   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-1\" data-nid=\"3964\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Abougoulem – Adre frontière Soudan (68 km) \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "id": "f47a8fa6003d6b39",
-   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de 100 km de voirie dans la ville de N’Djamena",
-   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-0",
-   "organization": null,
-   "published": "2026-12-21",
-   "deadline": null,
-   "categories": [
-    "services"
-   ],
-   "source": "BID (Banque islamique de développement)",
-   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-0\" data-nid=\"3963\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de 100 km de voirie dans la ville de N’Djamena \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"taxonom",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "id": "59df53a185f7ea42",
-   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Abéché - Goz beida - Am Timan (426 km)",
-   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-et",
-   "organization": null,
-   "published": "2026-12-21",
-   "deadline": null,
-   "categories": [
-    "services"
-   ],
-   "source": "BID (Banque islamique de développement)",
-   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-et\" data-nid=\"3962\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Abéché - Goz beida - Am Timan (426 km) \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"ta",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "id": "3c40442c0b052453",
-   "title": "Travaux de construction des infrastructures universitaires du PRODEST au TCHAD",
-   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/pqn/travaux-de-construction-des-infrastructures-universitaires-du-prodest-au",
-   "organization": null,
-   "published": "2026-12-21",
-   "deadline": null,
-   "categories": [
-    "travaux"
-   ],
-   "source": "BID (Banque islamique de développement)",
-   "excerpt": "/project-procurement/fr/appels-doffres/2026/pqn/travaux-de-construction-des-infrastructures-universitaires-du-prodest-au\" data-nid=\"3695\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-travaux-de-construction-des-infrastructures-universitaires-du-pr\">\n Travaux de construction des infrastructures universitaires du PRODEST au TCHAD \n Fermé\n <div class=\"field field--name-field-tender-ty",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "id": "dfabb927b16b4b1d",
-   "title": "Projet d’Infrastructure d’Eau Rural dans les Régions de l’Ennedi-Est et de Wadi-Fira (PIER-EW) - REOI",
-   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2025/eoi/projet-dinfrastructure-deau-rural-dans-les-regions-de-lennedi-est-et-de",
-   "organization": "Projet d’Infrastructure d’Eau Rural dans les Régions de l’Ennedi-Est et de Wadi-Fira",
-   "published": "2026-12-21",
-   "deadline": null,
-   "categories": [
-    "autres"
-   ],
-   "source": "BID (Banque islamique de développement)",
-   "excerpt": "/project-procurement/fr/appels-doffres/2025/eoi/projet-dinfrastructure-deau-rural-dans-les-regions-de-lennedi-est-et-de\" data-nid=\"3366\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-projet-dinfrastructure-deau-rural-dans-les-rgions-de-lennedi-est\">\n Projet d’Infrastructure d’Eau Rural dans les Régions de l’Ennedi-Est et de Wadi-Fira (PIER-EW) - REOI \n Fermé\n <div class=\"field field",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "id": "583ab3e0987dc08d",
-   "title": "Appel à Manifestation d’intérêt pour le Recrutement d’un cabinet d’ingenieur conseil pour la realisation des etudes arcitecturales, techniques et la supervision des travaux des infrastructures universitaires au tchad",
-   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2025/eoi/appel-manifestation-dinteret-pour-le-recrutement-dun-cabinet-dingenieur",
-   "organization": null,
-   "published": "2026-12-21",
-   "deadline": null,
-   "categories": [
-    "travaux",
-    "services"
-   ],
-   "source": "BID (Banque islamique de développement)",
-   "excerpt": "/project-procurement/fr/appels-doffres/2025/eoi/appel-manifestation-dinteret-pour-le-recrutement-dun-cabinet-dingenieur\" data-nid=\"3271\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-appel--manifestation-dintrt-pour-le-recrutement-dun-cabinet-ding\">\n Appel à Manifestation d’intérêt pour le Recrutement d’un cabinet d’ingenieur conseil pour la realisation des etudes arcitecturales, techniques et la supervision des travaux des infrastructures universitaires au tchad \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"ta",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "id": "dc093148ea17a42a",
-   "title": "Appel à manifestation d’intérêt pour le recrutement d’un consultant charge de l’analyse du marche de l’emploi",
-   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2025/eoi/appel-manifestation-dinteret-pour-le-recrutement-dun-consultant-charge-de",
-   "organization": null,
-   "published": "2026-12-21",
-   "deadline": null,
-   "categories": [
-    "services"
-   ],
-   "source": "BID (Banque islamique de développement)",
-   "excerpt": "/project-procurement/fr/appels-doffres/2025/eoi/appel-manifestation-dinteret-pour-le-recrutement-dun-consultant-charge-de\" data-nid=\"3194\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-appel--manifestation-dintrt-pour-le-recrutement-dun-consultant-c\">\n Appel à manifestation d’intérêt pour le recrutement d’un consultant charge de l’analyse du marche de l’emploi \n Fermé\n <div class=",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
   {
    "id": "dcd24b2b9536b433",
    "title": "Suisse – Services divers – Tchad - Projet Opérationnalisation de la Filière Semencière - PROFISEM - Mis en en oeuvre de la phase III - 1.05.2025-31.10.2028 (42 mois)",
@@ -1457,6 +1300,23 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "id": "c0e0cc9a90fe10e5",
+   "title": "Réhabilitation de l’Académie de Farcha : la FTFA lance un appel d’offres pour la fourniture et l’installation d’un terrain de football en gazon synthétique, l’éclairage et les installations connexes",
+   "link": "https://tchadinfos.com/2026/03/12/rehabilitation-de-lacademie-de-farcha-la-ftfa-lance-un-appel-doffres-pour-la-fourniture-et-linstallation-dun-terrain-de-football-en-gazon-synthetique-leclairage-et-les-installations-conne/",
+   "organization": "Projet FIFA Forward",
+   "published": "2026-03-12",
+   "deadline": null,
+   "categories": [
+    "travaux",
+    "fournitures",
+    "services"
+   ],
+   "source": "Tchadinfos / LesOpportunités",
+   "excerpt": "ANNONCE-Dans le cadre de la réhabilitation de l’Académie de Farcha à N’Djamena, sur financement du Fonds Projet FIFA Forward, la Fédération Tchadienne de Football Association (FTFA) lance un appel d’offres pour la fourniture, I’installation et la mise en service d’un terrain de football en gazon synthétique (nouvelle génération), incluant l’éclairage sportif et les aménagements connexes, […]\n L’article Réhabilitation de l&rsquo;Académie de Farcha : la FTFA lance un appel d&rsquo;offres pour la fourniture et l&rsquo;installation d&rsquo;un terrain de football en gazon synthétique, l&rsquo;éclairage et les installations connexes est apparu en premier sur Tchadinfos .",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "id": "ea26a3deb515c4a2",
    "title": "Appel à Manifestation d'Intérêt pour le recrutement d'un Cabinet Comptable (Projet PAAET/TchadElec)",
    "link": "https://www.alwihdainfo.com/tchad-appel-a-manifestation-d-interet-pour-le-recrutement-d-un-cabinet-comptable-projet-paaet-tchadelec-a148597/",
@@ -1543,6 +1403,21 @@
    ],
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "Secteur : Multi-Secteur/ Gouvernance Référence de l’Accord de Financement : 2100155041916 N° didentification du Projet : P-TD-KF0-011    \n L’article Avis de manifestation d&rsquo;intérêt pour le poste de consultant national individuel spécialiste en gestion minière du Pagese est apparu en premier sur Tchadinfos .",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "b02461603070fb29",
+   "title": "Le PNUD lance un avis d’appel d’offre pour le recrutement des associations de la société civile au profit de l’ANGE",
+   "link": "https://tchadinfos.com/2024/03/13/le-pnud-lance-un-avis-dappel-doffre-pour-le-recrutement-des-associations-de-la-societe-civile-au-profit-de-lange/",
+   "organization": "Agence nationale de gestion des élections",
+   "published": "2024-03-13",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "Tchadinfos / LesOpportunités",
+   "excerpt": "Suivant le mandat que lui a donné l’Agence nationale de gestion des élections (ANGE), le PNUD a lancé un avis de recrutement des associations de la société civile pour la sensibilisation à l’éducation citoyenne des électeurs. Le premier lancé le 26 février et bouclé le 1er mars a été annulé, pour donner une égalité de […]\n L’article Le PNUD lance un avis d&rsquo;appel d&rsquo;offre pour le recrutement des associations de la société civile au profit de l&rsquo;ANGE est apparu en premier sur Tchadinfos .",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21"
   },
