@@ -206,7 +206,7 @@ const SOURCES = [
     name: 'ONU (UNGM)', async run() {
       const out = [];
       for (const word of ['Tchad', 'Chad', "N'Djamena"]) {
-        const body = JSON.stringify({ PageIndex: 0, PageSize: 50, Title: '', Description: word, Reference: '', PublishedFrom: '', PublishedTo: '', DeadlineFrom: new Date().toISOString().slice(0, 10).split('-').reverse().join('-').replace(/-/g, '-'), DeadlineTo: '', Countries: [], Agencies: [], UNSPSCs: [], NoticeTypes: [], SortField: 'DatePublished', SortAscending: false, isPicker: false, IsSustainable: false, IsActive: true, NoticeDisplayType: null, NoticeSearchTotalLabelId: 'noticeSearchTotal', TypeOfCompetitions: [] });
+        const body = JSON.stringify({ PageIndex: 0, PageSize: 50, Title: '', Description: word, Reference: '', PublishedFrom: '', PublishedTo: '', DeadlineFrom: '', DeadlineTo: '', Countries: [], Agencies: [], UNSPSCs: [], NoticeTypes: [], SortField: 'DatePublished', SortAscending: false, isPicker: false, IsSustainable: false, IsActive: true, NoticeDisplayType: null, NoticeSearchTotalLabelId: 'noticeSearchTotal', TypeOfCompetitions: [] });
         try {
           const html = await get('https://www.ungm.org/Public/Notice/Search', { method: 'POST', body, headers: { 'Content-Type': 'application/json; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest', Referer: 'https://www.ungm.org/Public/Notice', Origin: 'https://www.ungm.org' } });
           const rows = html.split(/data-noticeid="/).slice(1);
