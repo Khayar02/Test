@@ -1,7 +1,7 @@
 {
   "name": "STRATUS — Appels d'offres",
   "short_name": "STRATUS AO",
-  "description": "Veille et gestion des appels d'offres NTIC au Tchad",
+  "description": "Trouver, étudier et répondre aux appels d'offres du Tchad",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
