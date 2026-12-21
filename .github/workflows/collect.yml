@@ -26,6 +26,8 @@ jobs:
           node-version: '22'
       - name: Chercher les appels d'offres
         run: node collector/collect.mjs
+        env:
+          RESET: ${{ github.event_name == 'push' && '1' || '' }}
       - name: Publier les résultats
         run: |
           git config user.name "stratus-veille"

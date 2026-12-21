@@ -118,11 +118,24 @@ const SOURCES = [
   {
     // Avis de passation des projets financés par la Banque mondiale au Tchad
     name: 'Banque mondiale', async run() {
-      const u = 'https://search.worldbank.org/api/v2/procnotices?format=json&rows=100&os=0&countryshortname_exact=Chad&srt=noticedate&order=desc';
-      const j = await get(u, { json: true });
-      let list = j.procnotices || [];
-      if (!Array.isArray(list)) list = Object.values(list);
-      return list.filter((n) => n && typeof n === 'object').map((n) => {
+      let list = [];
+      for (const u of [
+        'https://search.worldbank.org/api/v2/procnotices?format=json&rows=200&os=0&countrycode_exact=TD&srt=noticedate&order=desc',
+        'https://search.worldbank.org/api/v2/procnotices?format=json&rows=200&os=0&project_ctry_name_exact=Chad&srt=noticedate&order=desc',
+        'https://search.worldbank.org/api/v2/procnotices?format=json&rows=300&os=0&qterm=Chad&srt=noticedate&order=desc',
+      ]) {
+        try {
+          const j = await get(u, { json: true });
+          let l = j.procnotices || [];
+          if (!Array.isArray(l)) l = Object.values(l);
+          l = l.filter((n) => n && typeof n === 'object');
+          if (l[0] && !list.length) console.log('  champs BM :', Object.keys(l[0]).join(','));
+          const chad = l.filter((n) => /chad|tchad/i.test([n.project_ctry_name, n.countryshortname, n.project_ctry_code, n.countrycode].flat().join(' ')));
+          console.log(`  ${u.split('&').slice(3, 4)} → ${l.length} avis, dont ${chad.length} au Tchad`);
+          list.push(...chad);
+        } catch (e) { console.log(`  BM : ${e.message}`); }
+      }
+      return list.map((n) => {
         const title = strip(n.bid_description || n.notice_title || n.project_name || '');
         return {
           title, published: isoDay(n.noticedate),
@@ -141,7 +154,11 @@ const SOURCES = [
     name: 'BID (Banque islamique de développement)', async run() {
       const html = await get('https://www.isdb.org/project-procurement/fr/taxonomy/term/137');
       const out = [];
+      const seen = new Set();
+      const NAV = /supports p[ée]dagogiques|appels d.offres$|consultants portal|vendor registration|project procurement|documents$|log ?in|register|learning resources|tenders$/i;
       for (const [, href, title] of html.matchAll(/<a[^>]+href="(\/project-procurement\/[^"]+)"[^>]*>\s*([^<]{12,300})\s*<\/a>/g)) {
+        if (NAV.test(strip(title).trim()) || strip(title).length < 25 || seen.has(href)) continue;
+        seen.add(href);
         const pos = html.indexOf(href);
         const around = strip(html.slice(pos, pos + 900));
         if (/ferm[ée]|closed/i.test(around.slice(0, 300))) continue;
@@ -163,13 +180,16 @@ const SOURCES = [
           title, published: isoDay(n['publication-date']), deadline: isoDay(dl), organization: String(pick([].concat(n['buyer-name'] || [])[0]) || '') || null,
           link: `https://ted.europa.eu/fr/notice/-/detail/${n['publication-number']}`, text: title,
         };
-      }).filter((x) => x.title);
+      }).filter((x) => x.title && CHAD_RE.test(x.title));
     },
   },
 ];
 
+// Offres d'emploi (un poste pour une personne) : ce ne sont pas des appels d'offres pour une entreprise
+const JOB_RE = /appel [àa] candidatures?|au poste d|postes? [àa] pourvoir|\bstagiaire|offre d.emploi|\bspecialist$|\bsp[ée]cialiste$/i;
+
 /* ---------- Programme principal ---------- */
-const prev = await readFile(OUT, 'utf8').then(JSON.parse).catch(() => ({ items: [] }));
+const prev = process.env.RESET ? { items: [] } : await readFile(OUT, 'utf8').then(JSON.parse).catch(() => ({ items: [] }));
 const byKey = new Map(prev.items.map((i) => [i.id, i]));
 const today = new Date().toISOString().slice(0, 10);
 const report = [];
@@ -180,7 +200,7 @@ for (const src of SOURCES) {
     const raw = await src.run();
     let added = 0;
     for (const r of raw) {
-      if (!r.title || r.title.length < 12) continue;
+      if (!r.title || r.title.length < 12 || JOB_RE.test(r.title)) continue;
       const text = `${r.title}\n${r.text || ''}`;
       const id = hash(r.title);
       const ex = byKey.get(id);
