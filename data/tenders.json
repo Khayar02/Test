@@ -1,0 +1,979 @@
+{
+ "updatedAt": "2026-12-21T17:28:04.265Z",
+ "report": [
+  {
+   "source": "Alwihda Info",
+   "found": 13,
+   "added": 13,
+   "ms": 512
+  },
+  {
+   "source": "Presse (Google Actualités)",
+   "found": 2,
+   "added": 0,
+   "ms": 7470
+  },
+  {
+   "source": "Banque mondiale",
+   "found": 27,
+   "added": 27,
+   "ms": 240
+  },
+  {
+   "source": "BID (Banque islamique de développement)",
+   "found": 20,
+   "added": 15,
+   "ms": 1236
+  },
+  {
+   "source": "Union européenne (TED)",
+   "found": 9,
+   "added": 7,
+   "ms": 681
+  }
+ ],
+ "count": 62,
+ "items": [
+  {
+   "id": "dfaf71e9e34d2f0d",
+   "title": "Les supports pédagogiques",
+   "link": "https://www.isdb.org/project-procurement/fr/learning-resource",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "autres"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/learning-resource\" data-drupal-link-system-path=\"node/1528\">Les supports pédagogiques \n Appels d’Offres \n Documents \n User account menu\n Consult",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "1d4ec3e3039ba414",
+   "title": "Appels d’Offres",
+   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/appels-doffres\" data-drupal-link-system-path=\"node/1167\">Appels d’Offres \n Documents \n User account menu\n Consultants Portal \n Vendor Registration",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "6fe1ee98f235b8e5",
+   "title": "Consultants Portal",
+   "link": "https://www.isdb.org/project-procurement/fr/node/1239",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/node/1239\" data-drupal-link-system-path=\"node/1239\">Consultants Portal \n Vendor Registration \n Log in \n Root Content: Menu\n <div class=",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "3281e6af99e5d629",
+   "title": "Vendor Registration",
+   "link": "https://www.isdb.org/project-procurement/fr/node/1224",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "autres"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/node/1224\" data-drupal-link-system-path=\"node/1224\">Vendor Registration \n Log in \n Root Content: Menu\n Rechercher\n <form class=\"general-search\" data-drupal-selector=\"index-vi",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "ae79b882a845afab",
+   "title": "Project Procurement",
+   "link": "https://www.isdb.org/project-procurement/fr/node/1165",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/node/1165\">Project Procurement \n Documents \n Consultants Portal \n Les supports pédagogiques \n Register \n <div data-drupal-messages-fallback class=\"hidden",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "64563b4eb11da2ba",
+   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Biltine - Arada - Kalait (175 km)",
+   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-4",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-4\" data-nid=\"3967\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Biltine - Arada - Kalait (175 km) \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"taxonomy-",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "c32376471966d26e",
+   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Ati- Oum Hadjar (160 km)",
+   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-3",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-3\" data-nid=\"3966\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Ati- Oum Hadjar (160 km) \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"taxonomy-term voca",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "4626a379fbeaf9f9",
+   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Ati – Djedda - Kouba Olanga (480 km)",
+   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-2",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-2\" data-nid=\"3965\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Ati – Djedda - Kouba Olanga (480 km) \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"taxono",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "55bcf6216dbe5f14",
+   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Abougoulem – Adre frontière Soudan (68 km)",
+   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-1",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-1\" data-nid=\"3964\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Abougoulem – Adre frontière Soudan (68 km) \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "f47a8fa6003d6b39",
+   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de 100 km de voirie dans la ville de N’Djamena",
+   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-0",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-0\" data-nid=\"3963\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de 100 km de voirie dans la ville de N’Djamena \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"taxonom",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "59df53a185f7ea42",
+   "title": "Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Abéché - Goz beida - Am Timan (426 km)",
+   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-et",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/appels-doffres/2026/eoi/etudes-techniques-detaillees-justification-economiques-environnementales-et\" data-nid=\"3962\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-etudes-techniques-dtailles-justification-conomiques-environnemen\">\n Etudes techniques détaillées, justification économiques, environnementales et sociales, audit de sécurité routière et préparation du dossier d’appels d’offres de l’axe : Abéché - Goz beida - Am Timan (426 km) \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"ta",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "3c40442c0b052453",
+   "title": "Travaux de construction des infrastructures universitaires du PRODEST au TCHAD",
+   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/pqn/travaux-de-construction-des-infrastructures-universitaires-du-prodest-au",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "travaux"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/appels-doffres/2026/pqn/travaux-de-construction-des-infrastructures-universitaires-du-prodest-au\" data-nid=\"3695\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-travaux-de-construction-des-infrastructures-universitaires-du-pr\">\n Travaux de construction des infrastructures universitaires du PRODEST au TCHAD \n Fermé\n <div class=\"field field--name-field-tender-ty",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "dfabb927b16b4b1d",
+   "title": "Projet d’Infrastructure d’Eau Rural dans les Régions de l’Ennedi-Est et de Wadi-Fira (PIER-EW) - REOI",
+   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2025/eoi/projet-dinfrastructure-deau-rural-dans-les-regions-de-lennedi-est-et-de",
+   "organization": "Projet d’Infrastructure d’Eau Rural dans les Régions de l’Ennedi-Est et de Wadi-Fira",
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "autres"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/appels-doffres/2025/eoi/projet-dinfrastructure-deau-rural-dans-les-regions-de-lennedi-est-et-de\" data-nid=\"3366\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-projet-dinfrastructure-deau-rural-dans-les-rgions-de-lennedi-est\">\n Projet d’Infrastructure d’Eau Rural dans les Régions de l’Ennedi-Est et de Wadi-Fira (PIER-EW) - REOI \n Fermé\n <div class=\"field field",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "583ab3e0987dc08d",
+   "title": "Appel à Manifestation d’intérêt pour le Recrutement d’un cabinet d’ingenieur conseil pour la realisation des etudes arcitecturales, techniques et la supervision des travaux des infrastructures universitaires au tchad",
+   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2025/eoi/appel-manifestation-dinteret-pour-le-recrutement-dun-cabinet-dingenieur",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "travaux",
+    "services"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/appels-doffres/2025/eoi/appel-manifestation-dinteret-pour-le-recrutement-dun-cabinet-dingenieur\" data-nid=\"3271\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-appel--manifestation-dintrt-pour-le-recrutement-dun-cabinet-ding\">\n Appel à Manifestation d’intérêt pour le Recrutement d’un cabinet d’ingenieur conseil pour la realisation des etudes arcitecturales, techniques et la supervision des travaux des infrastructures universitaires au tchad \n <div about=\"/project-procurement/fr/taxonomy/term/205\" class=\"ta",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "dc093148ea17a42a",
+   "title": "Appel à manifestation d’intérêt pour le recrutement d’un consultant charge de l’analyse du marche de l’emploi",
+   "link": "https://www.isdb.org/project-procurement/fr/appels-doffres/2025/eoi/appel-manifestation-dinteret-pour-le-recrutement-dun-consultant-charge-de",
+   "organization": null,
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "BID (Banque islamique de développement)",
+   "excerpt": "/project-procurement/fr/appels-doffres/2025/eoi/appel-manifestation-dinteret-pour-le-recrutement-dun-consultant-charge-de\" data-nid=\"3194\" lang=\"fr\" class=\"display-teaser teaser type-tender slug-appel--manifestation-dintrt-pour-le-recrutement-dun-consultant-c\">\n Appel à manifestation d’intérêt pour le recrutement d’un consultant charge de l’analyse du marche de l’emploi \n Fermé\n <div class=",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "dcd24b2b9536b433",
+   "title": "Suisse – Services divers – Tchad - Projet Opérationnalisation de la Filière Semencière - PROFISEM - Mis en en oeuvre de la phase III - 1.05.2025-31.10.2028 (42 mois)",
+   "link": "https://ted.europa.eu/fr/notice/-/detail/676812-2024",
+   "organization": "EDA / DEZA",
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "Union européenne (TED)",
+   "excerpt": "",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "64204b6f532b86ad",
+   "title": "Danemark – Services liés à l'aide économique aux pays étrangers – Monitoring, Evaluation, Accountability and Learning (MEAL) under the Migration Programmes",
+   "link": "https://ted.europa.eu/fr/notice/-/detail/258071-2025",
+   "organization": "Ministry of Foreign Affairs of Denmark",
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "Union européenne (TED)",
+   "excerpt": "",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "8de22565d911eb95",
+   "title": "France – Services de publicité – Représentation commerciale d'espaces publicitaires sur les supports de RFI en Afrique subsaharienne et dans l'océan Indien",
+   "link": "https://ted.europa.eu/fr/notice/-/detail/827950-2025",
+   "organization": "France Médias Monde SA",
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "Union européenne (TED)",
+   "excerpt": "",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "34b8a4a7bafd79e4",
+   "title": "France – Services d'assistance à la conception – Elaboration de Plans Communaux de Gestion des Risques de catastrophes (PCGRC) -Focus Inondation (Tchad)",
+   "link": "https://ted.europa.eu/fr/notice/-/detail/638720-2026",
+   "organization": "EXPERTISE FRANCE",
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "Union européenne (TED)",
+   "excerpt": "",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "8f7a7ab14b801716",
+   "title": "Hongrie – Machines de laiterie – Fejőházi technológiai eszközök",
+   "link": "https://ted.europa.eu/fr/notice/-/detail/709397-2026",
+   "organization": "Magyar Agrár- és Élettudományi Egyetem",
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "autres"
+   ],
+   "source": "Union européenne (TED)",
+   "excerpt": "",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "a78bd9cacc07f2a2",
+   "title": "Allemagne – Services de conseil en affaires et en gestion – 10049155-Accompagnement technique et renforcement des capacités pour la mise en oeuvre du projet COMISE au Tchad",
+   "link": "https://ted.europa.eu/fr/notice/-/detail/851488-2026",
+   "organization": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "Union européenne (TED)",
+   "excerpt": "",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "0b2bc3ab04db6185",
+   "title": "Italie – Services de recherche et développement expérimental – Misura Imprese Impatto - Appalto pre-­commerciale per la realizzazione di un percorso di ricerca e sviluppo per iniziative d’impresa Innovative, Sostenibili e Inclusive (ISI) nei Paesi partner della Cooperazione italiana",
+   "link": "https://ted.europa.eu/fr/notice/-/detail/867985-2026",
+   "organization": "Agenzia Italiana per la Cooperazione allo Sviluppo (AICS)",
+   "published": "2026-12-21",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "Union européenne (TED)",
+   "excerpt": "",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "e8e961b25bdd8063",
+   "title": "Construction of Low Voltage lines, service wire and Ready Boards in Peri-Urban and Rural Areas",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487859",
+   "organization": "ESCOM",
+   "published": "2026-12-16",
+   "deadline": "2027-01-28",
+   "categories": [
+    "travaux",
+    "services"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Construction of Low Voltage lines, service wire and Ready Boards in Peri-Urban and Rural Areas — Accelerating Sustainable and Clean Energy Access Transformation in Malawi — Invitation for Bids — CW — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "2cec78ff4c333ef7",
+   "title": "Financial Management Specialist",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487910",
+   "organization": "Project Management Group for Energy Facilities Construction under the President of the RT",
+   "published": "2026-12-16",
+   "deadline": "2027-01-04",
+   "categories": [
+    "services"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Financial Management Specialist — Sustainable Financing for Rogun Hydropower Project — Request for Expression of Interest — CS — Individual Consultant Selection",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "ffba19ee7527199e",
+   "title": "Deuxième recrutement d'un stagiaire en Génie-civil auprès de la DGEME",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487976",
+   "organization": "Comoros National Water Resilience Project",
+   "published": "2026-12-16",
+   "deadline": "2026-12-25",
+   "categories": [
+    "services"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Deuxième recrutement d'un stagiaire en Génie-civil auprès de la DGEME — Comoros National Water Resilience Project — Request for Expression of Interest — CS — Individual Consultant Selection",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "bb806c87f58bbb11",
+   "title": "Travaux d’aménagement des terrains municipaux à Daoudabougou en commune V du District de Bamako",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487989",
+   "organization": "Ministry of Land Affairs, Urbanism and Housing",
+   "published": "2026-12-16",
+   "deadline": "2027-01-26",
+   "categories": [
+    "travaux"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Travaux d’aménagement des terrains municipaux à Daoudabougou en commune V du District de Bamako — Bamako Urban Resilience project — Invitation for Bids — CW — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "37411cd2cc28b783",
+   "title": "Recrutement d’un cabinet de consultants chargé d’assister la Banque Centrale du Congo dans la mise en œuvre de la réforme du secteur de la microfinance et des COOPEC, le renforcement de la supervision et la modernisation du cadre prudentiel et comptable",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00488026",
+   "organization": "Ministry of Entrepreneurship and Small Medium Enterprises",
+   "published": "2026-12-16",
+   "deadline": "2027-01-13",
+   "categories": [
+    "travaux",
+    "services"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Recrutement d’un cabinet de consultants chargé d’assister la Banque Centrale du Congo dans la mise en œuvre de la réforme du secteur de la microfinance et des COOPEC, le renforcement de la supervision et la modernisation du cadre prudentiel et comptable — Empowering Women Entrepreneurs and Upgrading MSMEs for Economic Transformation and Jobs in DRC Proje — Request for Expression of Interest — CS — Quality And Cost-Based Selection",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "24353acd2788eb19",
+   "title": "ACTIVITY 249 (JAISINGHPUR) Dharamshala Dadh Palampur Holta \nChadhiar Sandhol road DRRP No.HP0411MDR07812310 (SH:- \nProviding and Laying Tack coat, 25 mm thick Bituminous Concrete \nincluding profile correction and applying 2.5 mm thick hot Thermoplastic.",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487825",
+   "organization": "Public Works Deptt.",
+   "published": "2026-12-16",
+   "deadline": "2026-12-16",
+   "categories": [
+    "autres"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "ACTIVITY 249 (JAISINGHPUR) Dharamshala Dadh Palampur Holta \nChadhiar Sandhol road DRRP No.HP0411MDR07812310 (SH:- \nProviding and Laying Tack coat, 25 mm thick Bituminous Concrete \nincluding profile correction and applying 2.5 mm thick hot Thermoplastic. — Resilient Action for Development and Disaster Recovery Himachal Pradesh — Invitation for Bids — CW — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "9d0e415588ff9abb",
+   "title": "Procurement of Equipment for the ANARME Laboratory and Procurement of modular laboratories for the central and northern regions.",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00488020",
+   "organization": "Ministry of Health",
+   "published": "2026-12-16",
+   "deadline": "2027-02-11",
+   "categories": [
+    "fournitures"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Procurement of Equipment for the ANARME Laboratory and Procurement of modular laboratories for the central and northern regions. — Mozambique Health Emergency Preparedness, Response and Resilience Project Using the Multiphase Progr — Invitation for Bids — GO — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "9fdbb5d6665a7f84",
+   "title": "aquisição de 372 unidades de caixas d’água para Unidades de Conservação do Amazonas.",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00488039",
+   "organization": "INTERNATIONAL CONSERVANCY",
+   "published": "2026-12-16",
+   "deadline": "2027-01-08",
+   "categories": [
+    "autres"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "aquisição de 372 unidades de caixas d’água para Unidades de Conservação do Amazonas. — Amazon Sustainable Landscapes Project — Invitation for Bids — GO — Request for Quotations",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "5a8ddcefd4af4572",
+   "title": "Aquisição de 900 unidades de motobombas vibratórias submersas (tipo bomba sapo) para apoio às UC's do Amazonas.",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00488042",
+   "organization": "INTERNATIONAL CONSERVANCY",
+   "published": "2026-12-16",
+   "deadline": "2027-01-08",
+   "categories": [
+    "autres"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Aquisição de 900 unidades de motobombas vibratórias submersas (tipo bomba sapo) para apoio às UC's do Amazonas. — Amazon Sustainable Landscapes Project — Invitation for Bids — GO — Request for Quotations",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "493e4e92c97c30cd",
+   "title": "Procurement of Vehicles for Domestic Waste Collection and Transfer in Wulong",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487538",
+   "organization": "Chongqing Plastic Waste Reduction project",
+   "published": "2026-12-16",
+   "deadline": "2027-01-13",
+   "categories": [
+    "fournitures"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Procurement of Vehicles for Domestic Waste Collection and Transfer in Wulong — China Plastic Waste Reduction Project — Invitation for Bids — GO — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "bf1ff6ee6a97f5c1",
+   "title": "Procurement and Implementation of Comprehensive Public Key Infrastructure (PKI) System Upgrade with Enterprise-Grade Software Platform and High-Security Hardware Infrastructure for Rwanda's National Digital Identity System Enhancement",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487548",
+   "organization": "Rwanda Information Society Authority",
+   "published": "2026-12-16",
+   "deadline": "2027-01-26",
+   "categories": [
+    "informatique"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Procurement and Implementation of Comprehensive Public Key Infrastructure (PKI) System Upgrade with Enterprise-Grade Software Platform and High-Security Hardware Infrastructure for Rwanda's National Digital Identity System Enhancement — Digital Acceleration Project — Invitation for Bids — GO — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "03fa5ff267053a29",
+   "title": "Especialista en Adquisiciones 2",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487764",
+   "organization": "Organismo de Focalización e Inversión Social",
+   "published": "2026-12-16",
+   "deadline": "2027-01-08",
+   "categories": [
+    "services"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Especialista en Adquisiciones 2 — Improving MIDIS’s Information Services within the National Targeting System (SINAFO) at the National — Request for Expression of Interest — CS — Individual Consultant Selection",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "e1be4d225416d2e8",
+   "title": "Design, Supply and Installation of Equipment to Enhance Safety at Railway Level Crossings",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00478583",
+   "organization": "Ministry of Finance-Technical Service Unit",
+   "published": "2026-12-16",
+   "deadline": "2027-01-15",
+   "categories": [
+    "fournitures"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Design, Supply and Installation of Equipment to Enhance Safety at Railway Level Crossings — Western Balkans Trade and Transport Facilitation Phase 2 — Invitation for Bids — CW — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "3a8ac60ce7c81a96",
+   "title": "Supply and Delivery of Printed Siswati Sets Support Materials for Early Grade Reading - Grade 1",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487927",
+   "organization": "Ministry of Education and Training",
+   "published": "2026-12-16",
+   "deadline": "2027-01-29",
+   "categories": [
+    "fournitures"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Supply and Delivery of Printed Siswati Sets Support Materials for Early Grade Reading - Grade 1 — Strengthening Early Childhood Development and Basic Education Systems to Support Human Capital Devel — Invitation for Bids — GO — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "649f5595de68adc7",
+   "title": "Emergency repair vehicles and wheeled excavators",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487963",
+   "organization": "UNOPS",
+   "published": "2026-12-16",
+   "deadline": "2026-12-16",
+   "categories": [
+    "autres"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Emergency repair vehicles and wheeled excavators — Restoration Project of Winterization and Energy Resources — Invitation for Bids — GO — Request for Quotations",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "4d4f4243fe627b56",
+   "title": "Recrutement d'un cabinet de consultants chargé d’assister la Banque Centrale du Congo dans la modernisation du cadre réglementaire des services financiers numériques et le développement de l’écosystème d’innovation financière",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00488023",
+   "organization": "Ministry of Entrepreneurship and Small Medium Enterprises",
+   "published": "2026-12-16",
+   "deadline": "2027-01-12",
+   "categories": [
+    "informatique",
+    "travaux",
+    "services"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Recrutement d'un cabinet de consultants chargé d’assister la Banque Centrale du Congo dans la modernisation du cadre réglementaire des services financiers numériques et le développement de l’écosystème d’innovation financière — Empowering Women Entrepreneurs and Upgrading MSMEs for Economic Transformation and Jobs in DRC Proje — Request for Expression of Interest — CS — Quality And Cost-Based Selection",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "b0e5385a5a455876",
+   "title": "Design and Construction of Infrastructure & Superstructure Works including Electrification under the Eastern Türkiye Middle Corridor Railway Development (ETMIC) Project, with three Lots",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00476726",
+   "organization": "Ministry of Transport and Infrastructure - Directorate General of Infrastructure Investments",
+   "published": "2026-12-16",
+   "deadline": "2027-01-12",
+   "categories": [
+    "travaux"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Design and Construction of Infrastructure & Superstructure Works including Electrification under the Eastern Türkiye Middle Corridor Railway Development (ETMIC) Project, with three Lots — Eastern Türkiye Middle Corridor Railway Development Project — Invitation for Bids — CW — Request for Proposals",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "3fffe3934806d8b9",
+   "title": "Travaux de réhabilitation des équipements hydromécaniques et électromécaniques des évacuateurs de crues du barrage de Lagdo",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00478434",
+   "organization": "MISSION D'ETUDES POUR L'AMENAGEMENT ET LE DEVELOPPEMENT DE LA REGION DU NORD",
+   "published": "2026-12-16",
+   "deadline": "2027-01-29",
+   "categories": [
+    "travaux",
+    "fournitures"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Travaux de réhabilitation des équipements hydromécaniques et électromécaniques des évacuateurs de crues du barrage de Lagdo — Valorization of Investments in the Valley of the Benue — Invitation for Prequalification — CW — Request for Proposals",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "6744485b5115f597",
+   "title": "ACTIVTY 247 (JAISINGHPUR) AMP Ropri to Nalhana Via Masand Basti road DRRP \nNo.HP0411VR 011912301, 02,03 (SH:- Providing and Laying Tack coat, 25 mm \nthick Bituminous Concrete including profile correction and applying 2.5 mm \nthick hot Thermoplastic road.",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487793",
+   "organization": "Public Works Deptt.",
+   "published": "2026-12-16",
+   "deadline": "2026-12-16",
+   "categories": [
+    "autres"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "ACTIVTY 247 (JAISINGHPUR) AMP Ropri to Nalhana Via Masand Basti road DRRP \nNo.HP0411VR 011912301, 02,03 (SH:- Providing and Laying Tack coat, 25 mm \nthick Bituminous Concrete including profile correction and applying 2.5 mm \nthick hot Thermoplastic road. — Resilient Action for Development and Disaster Recovery Himachal Pradesh — Invitation for Bids — CW — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "517ba54d6e589ad7",
+   "title": "Excavation of Keliapathar 21 WDS, Keliapathar 403 WDS & Keliapathar 582 WDS Scheme under Ranibandh block in the district of Bankura under WBADMI Project Phase-II",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487842",
+   "organization": "SPMU, WBADMIP",
+   "published": "2026-12-16",
+   "deadline": "2027-01-08",
+   "categories": [
+    "autres"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Excavation of Keliapathar 21 WDS, Keliapathar 403 WDS & Keliapathar 582 WDS Scheme under Ranibandh block in the district of Bankura under WBADMI Project Phase-II — West Bengal Accelerated Development of Minor Irrigation Project - Phase II — Invitation for Bids — CW — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "3216648f4b3d9e6c",
+   "title": "Excavation of Shushunigeria 96 WDS, Shushunigeria 204/432 WDS, Shushunigeria 203 WDS & Shushunigeria 265 WDS Scheme under Ranibandh block in the district of Bankura under WBADMI Project Phase-II",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487871",
+   "organization": "SPMU, WBADMIP",
+   "published": "2026-12-16",
+   "deadline": "2027-01-08",
+   "categories": [
+    "autres"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Excavation of Shushunigeria 96 WDS, Shushunigeria 204/432 WDS, Shushunigeria 203 WDS & Shushunigeria 265 WDS Scheme under Ranibandh block in the district of Bankura under WBADMI Project Phase-II — West Bengal Accelerated Development of Minor Irrigation Project - Phase II — Invitation for Bids — CW — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "08f18eed0e541738",
+   "title": "Recrutement d’une ONG chargée de mettre en œuvre les activités d’accompagnement des jeunes réfugiés, des rapatriés et des membres des communautés hôtes dans leurs parcours d’éducation, de formation et d’insertion socioprofessionnelle",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00485870",
+   "organization": "Youth Skills and Job Creation Project",
+   "published": "2026-12-16",
+   "deadline": "2026-12-24",
+   "categories": [
+    "services"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Recrutement d’une ONG chargée de mettre en œuvre les activités d’accompagnement des jeunes réfugiés, des rapatriés et des membres des communautés hôtes dans leurs parcours d’éducation, de formation et d’insertion socioprofessionnelle — Burundi Skills for Jobs: Women and Youth Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "732153e835507fdc",
+   "title": "ACTIVITY 250 (JAISINGHPUR) Dharamshala Dadh Palampur Holta Chadhiar \nSandhole road (SH:- P/L Laying Tack coat, 25 mm thick Bituminous Concrete including profile correction \nand applying 2.5 mm thick hot Thermoplastic road marking strips.",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487853",
+   "organization": "Public Works Deptt.",
+   "published": "2026-12-16",
+   "deadline": "2026-12-16",
+   "categories": [
+    "autres"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "ACTIVITY 250 (JAISINGHPUR) Dharamshala Dadh Palampur Holta Chadhiar \nSandhole road (SH:- P/L Laying Tack coat, 25 mm thick Bituminous Concrete including profile correction \nand applying 2.5 mm thick hot Thermoplastic road marking strips. — Resilient Action for Development and Disaster Recovery Himachal Pradesh — Invitation for Bids — CW — Request for Bids",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "e4a70bca1b4b9581",
+   "title": "Assistance technique pour la structuration des maillons des OPA.",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487980",
+   "organization": "Ministry for Agricultural Production and Transformation",
+   "published": "2026-12-16",
+   "deadline": "2027-01-08",
+   "categories": [
+    "services"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Assistance technique pour la structuration des maillons des OPA. — Chad Agribusiness and Rural Transformation Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "492219a191652d84",
+   "title": "Mise en place d'un réseau hydrométrique, d'un système d'information hydrométéorologique pour le bassin du fleuve Bénoué et d’un système d'alerte précoce des crues pour les zones en aval du barrage de Lagdo, sur le corridor de la Bénoué jusqu'au Nigeria",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00478436",
+   "organization": "MISSION D'ETUDES POUR L'AMENAGEMENT ET LE DEVELOPPEMENT DE LA REGION DU NORD",
+   "published": "2026-12-16",
+   "deadline": "2027-01-28",
+   "categories": [
+    "informatique",
+    "services"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Mise en place d'un réseau hydrométrique, d'un système d'information hydrométéorologique pour le bassin du fleuve Bénoué et d’un système d'alerte précoce des crues pour les zones en aval du barrage de Lagdo, sur le corridor de la Bénoué jusqu'au Nigeria — Valorization of Investments in the Valley of the Benue — Invitation for Prequalification — GO — Request for Proposals",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "e7304cae48a670bc",
+   "title": "National Dam Safety Specialist",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00486209",
+   "organization": "National Directorate for Water Resources Management",
+   "published": "2026-12-16",
+   "deadline": "2026-12-29",
+   "categories": [
+    "services"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "National Dam Safety Specialist — Regional Climate Resilience Program for Eastern and Southern Africa 1 Project (RCRP1) — Request for Expression of Interest — CS — Individual Consultant Selection",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "abe7f89b4e19a382",
+   "title": "Selection of owner’s engineer for design, procurement and supervision stages",
+   "link": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487918",
+   "organization": "Water Resources Directorate- Ministry of Energy",
+   "published": "2026-12-16",
+   "deadline": "2027-01-20",
+   "categories": [
+    "services"
+   ],
+   "source": "Banque mondiale",
+   "excerpt": "Selection of owner’s engineer for design, procurement and supervision stages — Syria Emergency Water Security and Resilient Services Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "014c9d4b41a8b3e7",
+   "title": "le projet PILIER lance un appel d’offres international pour la réalisation d’un bac de 60 tonnes à Bousso",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXlzaG5MNUhuUzVBbjJFbFpJYWxiVUZtSFlTaDVtUEVDZC1xcjEyR2xiVDRVa0FiaGVPaFVyTkV4XzdlZ3ZmLUtDOU54SGVGVEtlTFlIemZGWXpQaUp6OGx0YW5QeVJBaHotNXppQ0FfOHZ6VlJUR0VMQzlReUFqWTBJVFIxS3pCRjZnWUFRVy0waFI2YzlmSTF1Q3RPQ0dRajlGeHdkajhwYkpoNjNERDhscVBtUE5sQThPOUFOVTJDSzRiaHlQVFZpTFdfQVdDRVcyUQ?oc=5",
+   "organization": "ministère de l’Aménagement du Territoire",
+   "published": "2026-12-15",
+   "deadline": "2027-01-28",
+   "categories": [
+    "autres"
+   ],
+   "source": "Presse (Google Actualités) · Alwihda Info",
+   "excerpt": "Tchad : le projet PILIER lance un appel d’offres international pour la réalisation d’un bac de 60 tonnes à Bousso",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "e253630c57056e2d",
+   "title": "TchadElec recrute un cabinet pour une formation et certification CP3P en partenariats public-privé",
+   "link": "https://www.alwihdainfo.com/tchad-tchadelec-recrute-un-cabinet-pour-une-formation-et-certification-cp3p-en-partenariats-public-prive/",
+   "organization": "Société Tchadienne d’Électricité",
+   "published": "2026-10-07",
+   "deadline": "2026-10-23",
+   "categories": [
+    "services"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": "La Société Tchadienne d’Électricité (TchadElec) lance un avis à manifestation d’intérêt pour le recrutement d’un cabinet ou d’une firme spécialisé dans la formation en préparation et certification CP3P, consacrée aux partenariats public-privé. Les candidatures sont attendues au plus tard le 23 octobre 2026 à 15h30. \n Dans le cadre de la deuxième phase du Projet d’Appui au Secteur de l’Énergie Électrique au Tchad (PASET 2) , financée grâce à un don du Groupe de la Banque africaine de développement , TchadElec souhaite renforcer les capacités de ses personnels ainsi que de cadres des ministères en charge de l’Énergie et du Plan dans le domaine des partenariats public-privé (PPP) .\n La mission confiée au prestataire portera sur l’organisation d’une formation de haut niveau préparant les participants à l’examen de certification CP3P – Certified Public-Private Partnership Professional , délivrée par APMG International, ainsi que sur leur accompagnement dans le processus d’inscription et de présentation à l’examen officiel.\n La formation devra notamment permettre aux bénéficiaires de mieux maîtriser le cadre conceptuel des PPP, l’analyse de faisabilité des projets, les méthodes d’évaluation de la valeur ajoutée, la structuration et la négociation des contrats, ainsi que la gestion des risques et des dimensions financières et juridiques des projets PPP.\n Les cabinets candidats doivent notamment être spécialisés dans la formation professionnelle et être accrédités par APMG Internatio",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "3e93fce29761e204",
+   "title": "le PARAEB lance un appel d’offres pour la fourniture de 1 050 tables-bancs et d’équipements scolaires dans le Borkou",
+   "link": "https://www.alwihdainfo.com/tchad-le-paraeb-lance-un-appel-doffres-pour-la-fourniture-de-1-050-tables-bancs-et-dequipements-scolaires-dans-le-borkou/",
+   "organization": "ministère de l’Éducation nationale",
+   "published": "2026-09-28",
+   "deadline": "2026-10-27",
+   "categories": [
+    "fournitures",
+    "services"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": "Le Projet d’Amélioration des Résultats d’Apprentissage de l’Éducation de Base (PARAEB) lance un Appel d’Offres National pour l’acquisition de tables-bancs, bureaux, chaises et armoires destinés à 14 écoles de la province du Borkou. Les offres sont attendues au plus tard le 27 octobre 2026 à 9h30. \n Le ministère de l’Éducation nationale, du Bilinguisme et de la Promotion civique, à travers le Projet d’Amélioration des Résultats d’Apprentissage de l’Éducation de Base (PARAEB) , a publié l’ Avis d’Appel d’Offres National n°19/MENBPC/SE/SG/DGPRMF/DPE/PARAEB/2026 relatif à la fourniture de mobilier scolaire.\n Financé à travers un don de l’ Association internationale de développement (IDA) , le marché porte sur la fourniture de 1 050 tables-bancs, 42 bureaux pour enseignants, 42 chaises pour enseignants, 14 bureaux de directeurs, 14 chaises de directeurs, 28 chaises visiteurs et 14 armoires métalliques , destinés à équiper 14 écoles de la province du Borkou .\n Le marché est réparti en deux lots de sept écoles chacun . Le premier concerne le département du Borkou, tandis que le second couvre les départements du Borkou Yala et de Kouba . Chaque lot prévoit notamment la fourniture de 525 tables-bancs, 21 bureaux et 21 chaises pour enseignants ainsi que différents équipements destinés aux directions des établissements.\n Les soumissionnaires intéressés peuvent retirer le dossier d’appel d’offres moyennant le paiement non remboursable de 75 000 FCFA auprès de la Coordination du PARAEB, a",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "75f2ec3b9e11ded1",
+   "title": "le projet RENFORT recherche un cabinet pour la caractérisation rapide des sols",
+   "link": "https://www.alwihdainfo.com/tchad-le-projet-renfort-recherche-un-cabinet-pour-la-caracterisation-rapide-des-sols/",
+   "organization": "ministère de la Production et de l’Industrialisation agricole",
+   "published": "2026-08-27",
+   "deadline": "2026-09-18",
+   "categories": [
+    "informatique",
+    "services"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": "Le ministère de la Production et de l’Industrialisation agricole, à travers le projet RENFORT financé par le FIDA, lance un avis à manifestation d’intérêt pour sélectionner un bureau ou cabinet spécialisé. La mission porte sur la caractérisation rapide des sols et l’élaboration de cartes d’aide à la décision dans les zones d’intervention du projet ILSA. \n Le Secrétariat général du ministère de la Production et de l’Industrialisation agricole invite les bureaux d’études qualifiés à manifester leur intérêt pour une mission consacrée à la caractérisation rapide des sols et à l’élaboration de cartes d’aide à la décision dans les zones d’intervention du projet ILSA .\n Cette prestation s’inscrit dans le cadre du Projet de Renforcement de l’Innovation dans l’Entrepreneuriat Agro-pastoral des Jeunes et Femmes du Tchad (RENFORT) , qui bénéficie d’un financement du Fonds international de développement agricole (FIDA).\n La mission, d’une durée estimée à 60 jours , devra permettre de produire des informations opérationnelles destinées à mieux orienter les interventions agroécologiques, les activités de démonstration ainsi que les stratégies de gestion durable de la fertilité des sols.\n Les cabinets intéressés devront notamment disposer de compétences dans les domaines de la cartographie et de l’analyse des sols, des systèmes d’information géographique (SIG), de la télédétection et/ou de l’agriculture numérique .\n La présélection des candidats reposera sur une grille de 100 points. La nat",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "c00f238d88a88896",
+   "title": "Avis d'Appel à Candidature au poste de Contrôleur Interne (Projet RENFORT)",
+   "link": "https://www.alwihdainfo.com/tchad-avis-dappel-a-candidature-au-poste-de-controleur-interne-projet-renfort/",
+   "organization": "Projet RENFORT",
+   "published": "2026-05-25",
+   "deadline": null,
+   "categories": [
+    "autres"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": "Veuillez télécharger ci-dessous en format PDF, la version intégrale de l'avis d'appel à candidature au poste de contrôleur interne du projet RENFORT. \n AVIS CONTROLEUR INTERNE AVIS CONTROLEUR INTERNE.pdf 633 KB download-circle",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "e1dae3650f70085b",
+   "title": "Recrutement d'un Auditeur Interne dans le cadre du Programme SD3C",
+   "link": "https://www.alwihdainfo.com/tchad-recrutement-d-un-auditeur-interne-dans-le-cadre-du-programme-sd3c-a148939/",
+   "organization": "Programme SD3C",
+   "published": "2026-04-02",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": "Veuillez télécharger en pièce jointe, le fichier complet de l'Avis d'Appel à Manifestation d'Intérêt portant sur le recrutement d'un Auditeur Interne.  \n Avis 196 SD3C - Auditeur interne.pdf",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "88c989bf6733ad10",
+   "title": "Avis d'appel d'offres pour l'acquisition de véhicules (Projet DEBACO)",
+   "link": "https://www.alwihdainfo.com/tchad-avis-d-appel-d-offres-pour-l-acquisition-de-vehicules-projet-debaco-a148916/",
+   "organization": "Projet DEBACO",
+   "published": "2026-03-31",
+   "deadline": null,
+   "categories": [
+    "fournitures"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": "Veuillez télécharger en pièce jointe, la version PDF de l'Avis d'appel d'offres pour l'acquisition de véhicules dans le cadre du Projet DEBACO. \n Avis Véhicules DEBACO.pdf",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "a0f70a66f314e45e",
+   "title": "AAO pour le renforcement du réseau de distribution MT et BT à N'Djamena et hybridation et extension de la centrale à gaz à Moundou",
+   "link": "https://www.alwihdainfo.com/aao-pour-le-renforcement-du-reseau-de-distribution-mt-et-bt-a-n-djamena-et-hybridation-et-extension-de-la-centrale-a-gaz-a148673/",
+   "organization": "Projet PASET 2",
+   "published": "2026-03-17",
+   "deadline": null,
+   "categories": [
+    "informatique",
+    "travaux"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": "Veuillez trouver en pièce jointe, l'Avis d'Appel d'Offres émis dans le cadre du Projet PASET 2 : \n Avis d'Appel d'Offres hybridation Moundou.pdf",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "ea26a3deb515c4a2",
+   "title": "Appel à Manifestation d'Intérêt pour le recrutement d'un Cabinet Comptable (Projet PAAET/TchadElec)",
+   "link": "https://www.alwihdainfo.com/tchad-appel-a-manifestation-d-interet-pour-le-recrutement-d-un-cabinet-comptable-projet-paaet-tchadelec-a148597/",
+   "organization": "Projet PAAET/TchadElec",
+   "published": "2026-03-10",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": "Veuillez télécharger en pièce jointe, la version en PDF de l'Appel à Manifestation d'Intérêt portant sur le recrutement d'un Cabinet Comptable :  \n ASMI Recrutement d'un cabinet pour le bilan d'ouverture pour TchadElec.pdf",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "7db87839baf8612b",
+   "title": "Appel à Manifestation d'Intérêt pour le recrutement d'un Commissaire aux Comptes (Projet PAAET/TchadElec)",
+   "link": "https://www.alwihdainfo.com/tchad-appel-a-manifestation-d-interet-pour-le-recrutement-d-un-commissaire-aux-comptes-projet-paaet-tchadelec-a148583/",
+   "organization": "Projet PAAET/TchadElec",
+   "published": "2026-03-10",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": "Veuillez télécharger en pièce jointe, la version PDF de l'Appel à Manifestation d'Intérêt :  \n ASMI Recrutement d'un commissaire au compte pour TchadElec.pdf",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "1accdaa322726cf5",
+   "title": "Acquisition de compteurs monophasés et triphasés intelligents à prépaiement et concentrateurs (AAO pour le PASET 2)",
+   "link": "https://www.alwihdainfo.com/tchad-acquisition-de-compteurs-monophases-et-triphases-intelligents-a-prepaiement-et-concentrateurs-aao-pour-le-paset-2-a148562/",
+   "organization": null,
+   "published": "2026-03-09",
+   "deadline": null,
+   "categories": [
+    "fournitures"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": "Veuillez télécharger en pièce jointe, la version PDF de l'Avis d'Appel d'Offres d'Acquisition :  \n Avis d'Appel d'Offres signé.pdf",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "99732b0acffa08c0",
+   "title": "TchadElec lance un appel à manifestation d’intérêt pour former des spécialistes en énergie solaire photovoltaïque",
+   "link": "https://www.alwihdainfo.com/tchad-tchadelec-lance-un-appel-a-manifestation-d-interet-pour-former-des-specialistes-en-energie-solaire-photovoltaique-a148497/",
+   "organization": null,
+   "published": "2026-03-05",
+   "deadline": null,
+   "categories": [
+    "services"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": "Veuillez trouver en pièce jointe ci-dessous, l'Avis d'Appel à Manifestation d'Intérêt en format PDF :  \n AMI formation certifiante.pdf",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "1278012b456ae26a",
+   "title": "Avis d'appel à candidatures dans le cadre du Programme SD3C (3 postes à pourvoir)",
+   "link": "https://www.alwihdainfo.com/tchad-avis-d-appel-a-candidatures-dans-le-cadre-du-programme-sd3c-3-postes-a-pourvoir-a147777/",
+   "organization": "Programme SD3C",
+   "published": "2026-01-27",
+   "deadline": null,
+   "categories": [
+    "informatique",
+    "services"
+   ],
+   "source": "Alwihda Info",
+   "excerpt": " Postes à pourvoir (basés à N’Djamena) :\n Assistant(e) Administratif et Financier ; \n Assistant(e) Comptable du Programme ; et \n Auditeur interne du Programme SD3C. \n Ces postes visent à renforcer la gestion administrative, financière, comptable et le contrôle interne du programme, conformément aux procédures nationales et aux exigences des bailleurs internationaux, notamment le FIDA.\n  Profils recherchés :\n Diplômes requis : BAC+3 à BAC+5 selon le poste.\n Expérience professionnelle exigée : 3 à 8 ans , dont une expérience significative dans les projets de développement financés par des bailleurs internationaux (FIDA, Banque mondiale, BAD, UE, etc.).\n Compétences clés : rigueur, intégrité, maîtrise des outils informatiques, capacité d’analyse et de rédaction, respect des procédures et de la confidentialité.\n  Dossiers de candidature :\n Les dossiers comprendront notamment :\n Lettre de motivation ;\n CV détaillé ; et\n Copies certifiées des diplômes et attestations  (Les pièces administratives complémentaires seront demandées aux candidats présélectionnés). \n  Lieu de dépôt : Secrétariat du Bureau de Liaison des Projets FIDA au Tchad , quartier Klemat – N’Djamena , contre accusé de réception.\n  Les termes de référence détaillés peuvent être consultés au siège du Programme SD3C.",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  }
+ ]
+}
