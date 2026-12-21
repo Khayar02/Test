@@ -170,7 +170,7 @@ const stripJson = (text) => text.replace(/```json[\s\S]*?(```|$)/g, '').trim();
 
 /* ---------- Onglet « Claude » d'un dossier ---------- */
 async function tabAI(d) {
-  if (!AI.key) return aiSetupBanner();
+  if (!AI.key) return tabAISubscription(d);
   const docs = (await DB.byDossier(d.id)).filter((x) => x.type === 'application/pdf' || AI_IMAGE_TYPES.includes(x.type));
   const sel = new Set(d.aiDocs || docs.map((x) => x.id));
   return `<div class="card">
@@ -306,7 +306,7 @@ async function aiClear(id) {
 
 /* ---------- Écran « Claude » : assistant général ---------- */
 async function viewAssistant() {
-  if (!AI.key) return `${topBar('Assistant Claude')}<div class="content">${aiSetupBanner()}</div>`;
+  if (!AI.key) return viewAssistantSubscription();
   const chat = await DB.kvGet('globalChat', []);
   const ideas = [
     'Parmi les appels d\'offres en cours, lesquels conviennent le mieux à STRATUS ? Classe-les.',
@@ -344,12 +344,16 @@ async function aiGlobalClear() { await DB.kvSet('globalChat', []); render(); }
 /* ---------- Réglages ---------- */
 function aiSettingsHtml() {
   return `<h2>Assistant Claude</h2>
-  <form class="card" onsubmit="event.preventDefault();saveAi(this)">
+  <div class="card">${AI.key
+    ? '<b>Mode direct activé</b> (clé API) : Claude répond dans l\'application. <span class="small muted">Retirez la clé pour revenir à votre abonnement Claude.</span>'
+    : '<b>Mode abonnement Claude</b> (actuel) : l\'application prépare vos demandes, vous les collez dans votre application Claude puis recollez la réponse. Aucun coût supplémentaire.'}</div>
+  <details class="card"><summary><b>Option avancée : réponses directes dans l'application (clé API payante)</b></summary>
+  <form style="margin-top:12px" onsubmit="event.preventDefault();saveAi(this)">
+    <p class="small muted" style="margin-top:0">Votre abonnement Claude ne peut pas être utilisé dans une autre application. Le mode direct demande une clé API créée sur console.anthropic.com, facturée à l'usage, en plus de l'abonnement. Elle reste uniquement sur cet iPad.</p>
     <label class="f">Clé API Claude<input type="password" name="key" value="${esc(AI.key)}" placeholder="sk-ant-…" autocomplete="off"></label>
     <label class="f">Modèle<select name="model">${Object.entries(AI_MODELS).map(([k, l]) => `<option value="${k}" ${AI.model === k ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
     <div class="btns"><button class="btn">💾 Enregistrer et tester</button>${AI.key ? '<button type="button" class="btn tonal" onclick="removeAiKey()">Retirer la clé</button>' : ''}</div>
-    <p class="small muted">Clé à créer sur console.anthropic.com (paiement à l'usage, facturé sur votre compte Claude). Elle est enregistrée uniquement sur cet iPad, n'est jamais publiée et n'est pas incluse dans les sauvegardes. Activez le code PIN pour la protéger. Ne la partagez avec personne.</p>
-  </form>`;
+  </form></details>`;
 }
 async function saveAi(form) {
   const key = form.key.value.trim();
@@ -367,4 +371,137 @@ async function saveAi(form) {
 async function removeAiKey() {
   if (!(await confirmBox('Retirer la clé', 'Retirer la clé API de cet iPad ?', 'Retirer'))) return;
   AI.key = ''; await DB.kvSet('aiKey', ''); render();
+}
+
+/* =====================================================================
+   MODE « MON ABONNEMENT CLAUDE » (par défaut, sans clé API)
+   L'application prépare la demande, l'utilisateur la colle dans son
+   application Claude, puis recolle la réponse ici pour l'appliquer.
+   ===================================================================== */
+function buildPrompt(d, action, question) {
+  const ask = action ? AI_ACTIONS[action].prompt : question;
+  return `${AI_RULES}
+
+${companyContext()}
+
+${dossierContext(d)}
+
+Si je joins l'avis ou le dossier d'appel d'offres (PDF ou photos) à ce message, base-toi d'abord sur ces documents.
+
+MA DEMANDE :
+${ask}`;
+}
+/** Copie dans le presse-papiers ; accepte une promesse (exigé par Safari après une lecture en base) */
+function copyText(textOrPromise) {
+  const p = Promise.resolve(textOrPromise);
+  try {
+    if (window.ClipboardItem && navigator.clipboard?.write) {
+      return navigator.clipboard.write([new ClipboardItem({ 'text/plain': p.then((t) => new Blob([t], { type: 'text/plain' })) })]);
+    }
+  } catch (_) { /* repli ci-dessous */ }
+  return p.then((t) => navigator.clipboard.writeText(t));
+}
+function subModal(ok, text, dossierId) {
+  modal(`<h3>${ok ? '✔ Demande copiée' : 'Demande prête'}</h3>
+    <ol style="line-height:1.8;padding-left:20px;margin-top:0">
+      <li>Touchez <b>Ouvrir Claude</b> (application ou site, avec votre compte).</li>
+      <li>Dans une nouvelle conversation, <b>collez</b> la demande (appui long → Coller).</li>
+      ${dossierId ? '<li>Joignez l\'avis ou le DAO avec le <b>＋ / trombone</b> de Claude, ou touchez « Envoyer les documents à Claude » ci-dessous.</li>' : ''}
+      <li>Envoyez. Quand Claude a répondu, touchez <b>Copier</b> sous sa réponse, revenez ici et touchez <b>Coller la réponse de Claude</b>.</li>
+    </ol>
+    ${ok ? '' : `<p class="small muted">La copie automatique n'a pas fonctionné : sélectionnez tout le texte ci-dessous et copiez-le.</p>
+      <textarea readonly style="min-height:160px" onclick="this.select()">${esc(text)}</textarea>`}
+    <div class="actions">
+      ${dossierId ? `<button type="button" class="btn tonal" onclick="shareDossierDocs(${dossierId})">📎 Envoyer les documents à Claude</button>` : ''}
+      <a class="btn" href="https://claude.ai/new" target="_blank" rel="noopener" onclick="setTimeout(closeModal,300)">Ouvrir Claude ↗</a>
+    </div>`);
+}
+async function shareDossierDocs(id) {
+  const docs = (await DB.byDossier(id)).filter((x) => x.blob);
+  if (!docs.length) return toast('Aucun document dans ce dossier (onglet « Préparer » → Fichier ou Photo)', true);
+  const files = docs.map((x) => new File([x.blob], x.name, { type: x.type || 'application/octet-stream' }));
+  if (navigator.canShare && navigator.canShare({ files })) {
+    try { await navigator.share({ files }); } catch (e) { if (e.name !== 'AbortError') toast('Partage impossible', true); }
+  } else toast('Partage de fichiers non disponible : joignez-les depuis l\'application Claude', true);
+}
+/** Clic sur une action ou une question en mode abonnement */
+function askSub(id, action) {
+  const field = $('#subq');
+  const question = action ? '' : String(field?.value || '').trim();
+  if (!action && !question) return toast('Écrivez votre question', true);
+  let textRef = '';
+  const textP = (async () => {
+    const d = await DB.get('dossiers', id);
+    d.chat = d.chat || [];
+    d.chat.push({ role: 'user', text: action ? AI_ACTIONS[action].prompt : question, display: action ? AI_ACTIONS[action].label : question, sub: true });
+    d.pendingAction = action || null;
+    await saveDossier(d);
+    textRef = buildPrompt(d, action, question);
+    return textRef;
+  })();
+  copyText(textP).then(() => subModal(true, textRef, id)).catch(async () => subModal(false, await textP, id)).finally(() => { if (field) field.value = ''; render(); });
+}
+async function pasteInto(id) {
+  try { $(`#${id}`).value = await navigator.clipboard.readText(); } catch (_) { toast('Collez avec un appui long dans la zone de texte', true); }
+}
+async function saveSubAnswer(id) {
+  const text = String($('#subans')?.value || '').trim();
+  if (!text) return toast('Collez d\'abord la réponse de Claude', true);
+  await patchDossier(id, (d) => {
+    d.chat = d.chat || [];
+    d.chat.push({ role: 'assistant', text, action: d.pendingAction || (extractJson(text) ? guessAction(extractJson(text)) : null) });
+    d.pendingAction = null;
+  });
+  toast(extractJson(text) ? 'Réponse enregistrée : touchez « Appliquer au dossier »' : 'Réponse enregistrée');
+}
+function guessAction(j) {
+  if ('requiredDocs' in j || 'bidBond' in j) return 'study';
+  if ('understanding' in j || 'method' in j) return 'tech';
+  if (Array.isArray(j.lines)) return 'price';
+  if ('questions' in j) return 'questions';
+  return null;
+}
+async function tabAISubscription(d) {
+  return `<div class="banner info">🤖 <span style="flex:1">Utilise <b>votre abonnement Claude</b> : choisissez une action, collez la demande dans Claude avec l'avis ou le DAO, puis recollez la réponse ici.</span></div>
+  <div class="btns" style="margin-bottom:12px">${Object.entries(AI_ACTIONS).map(([k, a]) => `<button class="btn tonal sm" onclick="askSub(${d.id},'${k}')">${a.label}</button>`).join('')}</div>
+  <div class="card" style="display:flex;gap:8px;align-items:flex-end"><textarea id="subq" placeholder="Ou posez votre propre question sur ce marché…" style="min-height:52px;flex:1"></textarea>
+    <button class="btn" onclick="askSub(${d.id},null)">Préparer pour Claude</button></div>
+  <h2>Réponse de Claude</h2>
+  <div class="card">
+    ${d.pendingAction ? `<div class="small muted" style="margin-bottom:6px">En attente de la réponse pour : <b>${esc(AI_ACTIONS[d.pendingAction].label)}</b></div>` : ''}
+    <textarea id="subans" placeholder="Collez ici la réponse copiée dans Claude" style="min-height:110px"></textarea>
+    <div class="btns" style="margin-top:8px"><button class="btn tonal" onclick="pasteInto('subans')">📋 Coller la réponse de Claude</button>
+      <button class="btn" onclick="saveSubAnswer(${d.id})">✔ Enregistrer la réponse</button></div>
+  </div>
+  <div id="ai-chat">${aiChatHtml(d.chat || [], d.id)}</div>
+  ${(d.chat || []).length ? `<button class="btn ghost sm" onclick="aiClear(${d.id})">🧹 Effacer l'historique</button>` : ''}`;
+}
+function askSubGlobal(question) {
+  const q = String(question ?? $('#subq')?.value ?? '').trim();
+  if (!q) return toast('Écrivez votre question', true);
+  let textRef = '';
+  const textP = (async () => {
+    const open = (S.feed?.items || []).filter(isOpen).slice(0, 80)
+      .map((i) => `- ${i.title} | ${i.organization || '?'} | publié ${i.published || '?'} | date limite ${i.deadline || 'non indiquée'} | ${i.link || ''}`).join('\n');
+    const dossiers = (await DB.all('dossiers')).map((d) => `- ${d.title} (${STATUSES[d.status]?.label}${d.deadline ? `, limite ${dFr(d.deadline)}` : ''})`).join('\n');
+    textRef = `${AI_RULES}\n\n${companyContext()}\n\nAPPELS D'OFFRES EN COURS AU TCHAD (liste du ${dLong()}) :\n${open || 'aucun'}\n\nMES DOSSIERS :\n${dossiers || 'aucun'}\n\nMA QUESTION :\n${q}`;
+    return textRef;
+  })();
+  copyText(textP).then(() => subModal(true, textRef)).catch(async () => subModal(false, await textP));
+}
+function viewAssistantSubscription() {
+  const ideas = [
+    'Parmi les appels d\'offres en cours, lesquels conviennent le mieux à STRATUS ? Classe-les et explique pourquoi.',
+    'Explique-moi les étapes pour répondre à un appel d\'offres public au Tchad.',
+    'Quelles pièces administratives dois-je toujours garder à jour ?',
+    'Comment obtenir une caution de soumission auprès d\'une banque à N\'Djamena ?',
+  ];
+  return `${topBar('Claude')}<div class="content">
+    <div class="banner info">🤖 <span style="flex:1">Posez une question : l'application y ajoute automatiquement la liste des appels d'offres du jour, vos dossiers et le profil de STRATUS, puis la copie pour <b>votre application Claude</b>.</span></div>
+    <div class="card" style="display:flex;gap:8px;align-items:flex-end"><textarea id="subq" placeholder="Votre question…" style="min-height:70px;flex:1"></textarea>
+      <button class="btn" onclick="askSubGlobal()">Préparer pour Claude</button></div>
+    <h2>Idées de questions</h2>
+    <div class="card flush">${ideas.map((t) => `<div class="row" onclick="askSubGlobal(${esc(JSON.stringify(t))})">💬<div class="grow">${esc(t)}</div>›</div>`).join('')}</div>
+    <p class="small muted">Pour un dossier précis, utilisez plutôt l'onglet « 🤖 Claude » du dossier : il permet de recoller la réponse et de remplir le dossier automatiquement.</p>
+  </div>`;
 }
