@@ -1,0 +1,37 @@
+# Recherche automatique des appels d'offres du Tchad, chaque matin à 6h (heure de N'Djamena)
+name: Recherche quotidienne des appels d'offres
+
+on:
+  schedule:
+    - cron: '7 5 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['collector/**', '.github/workflows/collect.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Chercher les appels d'offres
+        run: node collector/collect.mjs
+      - name: Publier les résultats
+        run: |
+          git config user.name "stratus-veille"
+          git config user.email "Khayar02@users.noreply.github.com"
+          git add data/tenders.json
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -m "Appels d'offres du $(date +%F)"
+          git pull --rebase -q || true
+          git push
