@@ -143,7 +143,7 @@ const SOURCES = [
           organization: n.contact_organization || n.borrower || null,
           kind: n.notice_type || null,
           link: n.url || (n.id ? `https://projects.worldbank.org/fr/projects-operations/procurement-detail/${n.id}` : ''),
-          text: [title, n.project_name, n.notice_type, n.procurement_group, n.procurement_method_name].filter(Boolean).join(' — '),
+          text: [title, n.project_name, n.notice_type, n.procurement_group, n.procurement_method_name, strip(n.notice_text || '').slice(0, 6000)].filter(Boolean).join(' — '),
           open: !n.notice_status || !/close|cancel/i.test(n.notice_status),
         };
       }).filter((x) => x.title && !/contract award|attribution/i.test(x.kind || ''));
@@ -181,6 +181,51 @@ const SOURCES = [
           link: `https://ted.europa.eu/fr/notice/-/detail/${n['publication-number']}`, text: title,
         };
       }).filter((x) => x.title && CHAD_RE.test(x.title));
+    },
+  },
+  {
+    // Sites d'information qui relaient les avis (WordPress : flux RSS de recherche)
+    name: 'Tchadinfos / LesOpportunités', async run() {
+      const out = [];
+      for (const u of ["https://tchadinfos.com/?s=appel+d%27offres&feed=rss2", "https://tchadinfos.com/?s=manifestation+d%27int%C3%A9r%C3%AAt&feed=rss2",
+        'https://www.lesopportunites.com/?s=Tchad&feed=rss2']) {
+        try {
+          for (const it of rssItems(await get(u))) {
+            const body = strip(it.html);
+            if (!TENDER_RE.test(`${it.title} ${body.slice(0, 500)}`) || !CHAD_RE.test(`${it.title} ${body}`)) continue;
+            out.push({ title: it.title.replace(/^Tchad\s*:\s*/i, '').replace(/,\s*Tchad$/i, ''), link: it.link, published: isoDay(it.date), text: body });
+          }
+        } catch (e) { console.log(`  ${u} : ${e.message}`); }
+        await sleep(1500);
+      }
+      return out;
+    },
+  },
+  {
+    // Nations Unies (UNICEF, PNUD, PAM, HCR, OIM… au Tchad)
+    name: 'ONU (UNGM)', async run() {
+      const out = [];
+      for (const word of ['Tchad', 'Chad', "N'Djamena"]) {
+        const body = JSON.stringify({ PageIndex: 0, PageSize: 50, Title: '', Description: word, Reference: '', PublishedFrom: '', PublishedTo: '', DeadlineFrom: new Date().toISOString().slice(0, 10).split('-').reverse().join('-').replace(/-/g, '-'), DeadlineTo: '', Countries: [], Agencies: [], UNSPSCs: [], NoticeTypes: [], SortField: 'Deadline', SortAscending: true, isPicker: false, IsSustainable: false, IsActive: true, NoticeDisplayType: null, NoticeSearchTotalLabelId: 'noticeSearchTotal', TypeOfCompetitions: [] });
+        try {
+          const html = await get('https://www.ungm.org/Public/Notice/Search', { method: 'POST', body, headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' } });
+          const rows = html.split(/data-noticeid="/).slice(1);
+          if (!rows.length) console.log(`  UNGM ${word} : 0 ligne (${html.length} caractères) ${strip(html).slice(0, 160)}`);
+          for (const r of rows) {
+            const id = r.match(/^(\d+)/)?.[1];
+            const cells = [...r.matchAll(/<div[^>]*class="[^"]*tableCell[^"]*"[^>]*>([\s\S]*?)<\/div>/g)].map((m) => strip(m[1])).filter(Boolean);
+            const title = strip((r.match(/<span[^>]*class="[^"]*ungm-title[^"]*"[^>]*>([\s\S]*?)<\/span>/) || [])[1] || cells[0] || '');
+            const text = cells.join(' | ');
+            if (!title || !CHAD_RE.test(text + title)) continue;
+            const ds = dates(text);
+            out.push({ title, link: id ? `https://www.ungm.org/Public/Notice/${id}` : '', text,
+              deadline: ds[0]?.v || null, published: ds[1]?.v || null,
+              organization: cells.find((c) => /^(UNICEF|UNDP|PNUD|WFP|PAM|UNHCR|HCR|IOM|OIM|UNFPA|FAO|WHO|OMS|UNOPS|ILO|UNESCO|UN ?Women|UNIDO)/i.test(c)) || null });
+          }
+        } catch (e) { console.log(`  UNGM ${word} : ${e.message}`); }
+        await sleep(1500);
+      }
+      return out;
     },
   },
 ];
