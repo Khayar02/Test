@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>STRATUS — Appels d'offres</title>
+  <meta name="theme-color" content="#0b3c5d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="STRATUS AO">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <nav id="side"></nav>
+    <main id="main"></main>
+  </div>
+  <div id="lock" class="hidden"></div>
+  <div id="modal" class="hidden"><div class="box"></div></div>
+  <div id="toast" class="hidden"></div>
+  <input type="file" id="filein" class="hidden">
+
+  <script src="lib/jspdf.umd.min.js" defer></script>
+  <script src="lib/jspdf.plugin.autotable.min.js" defer></script>
+  <script src="lib/xlsx.mini.min.js" defer></script>
+  <script src="db.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
