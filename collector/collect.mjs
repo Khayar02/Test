@@ -162,7 +162,11 @@ const SOURCES = [
         const pos = html.indexOf(href);
         const around = strip(html.slice(pos, pos + 900));
         if (/ferm[ée]|closed/i.test(around.slice(0, 300))) continue;
-        out.push({ title: strip(title), link: `https://www.isdb.org${href}`, text: around, published: isoDay((around.match(/\d{1,2} \w+ \d{4}/) || [])[0]) });
+        const block = strip(html.slice(pos, pos + 4000));
+        const pub = dates(block)[0]?.v || null;
+        // Avis anciens (plus de 4 mois) : ignorés
+        if (!pub || pub < new Date(Date.now() - 120 * 86400000).toISOString().slice(0, 10)) continue;
+        out.push({ title: strip(title), link: `https://www.isdb.org${href}`, text: around, published: pub });
       }
       return out;
     },
@@ -196,33 +200,6 @@ const SOURCES = [
             out.push({ title: it.title.replace(/^Tchad\s*:\s*/i, '').replace(/,\s*Tchad$/i, ''), link: it.link, published: isoDay(it.date), text: body });
           }
         } catch (e) { console.log(`  ${u} : ${e.message}`); }
-        await sleep(1500);
-      }
-      return out;
-    },
-  },
-  {
-    // Nations Unies (UNICEF, PNUD, PAM, HCR, OIM… au Tchad)
-    name: 'ONU (UNGM)', async run() {
-      const out = [];
-      for (const word of ['Tchad', 'Chad', "N'Djamena"]) {
-        const body = JSON.stringify({ PageIndex: 0, PageSize: 50, Title: '', Description: word, Reference: '', PublishedFrom: '', PublishedTo: '', DeadlineFrom: '', DeadlineTo: '', Countries: [], Agencies: [], UNSPSCs: [], NoticeTypes: [], SortField: 'DatePublished', SortAscending: false, isPicker: false, IsSustainable: false, IsActive: true, NoticeDisplayType: null, NoticeSearchTotalLabelId: 'noticeSearchTotal', TypeOfCompetitions: [] });
-        try {
-          const html = await get('https://www.ungm.org/Public/Notice/Search', { method: 'POST', body, headers: { 'Content-Type': 'application/json; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest', Referer: 'https://www.ungm.org/Public/Notice', Origin: 'https://www.ungm.org' } });
-          const rows = html.split(/data-noticeid="/).slice(1);
-          if (!rows.length) console.log(`  UNGM ${word} : 0 ligne (${html.length} caractères) ${strip(html).slice(0, 160)}`);
-          for (const r of rows) {
-            const id = r.match(/^(\d+)/)?.[1];
-            const cells = [...r.matchAll(/<div[^>]*class="[^"]*tableCell[^"]*"[^>]*>([\s\S]*?)<\/div>/g)].map((m) => strip(m[1])).filter(Boolean);
-            const title = strip((r.match(/<span[^>]*class="[^"]*ungm-title[^"]*"[^>]*>([\s\S]*?)<\/span>/) || [])[1] || cells[0] || '');
-            const text = cells.join(' | ');
-            if (!title || !CHAD_RE.test(text + title)) continue;
-            const ds = dates(text);
-            out.push({ title, link: id ? `https://www.ungm.org/Public/Notice/${id}` : '', text,
-              deadline: ds[0]?.v || null, published: ds[1]?.v || null,
-              organization: cells.find((c) => /^(UNICEF|UNDP|PNUD|WFP|PAM|UNHCR|HCR|IOM|OIM|UNFPA|FAO|WHO|OMS|UNOPS|ILO|UNESCO|UN ?Women|UNIDO)/i.test(c)) || null });
-          }
-        } catch (e) { console.log(`  UNGM ${word} : ${e.message}`); }
         await sleep(1500);
       }
       return out;
