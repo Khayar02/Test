@@ -101,7 +101,7 @@ const SOURCES = [
     // Recherche d'actualités : avis repris par toute la presse tchadienne et internationale
     name: 'Presse (Google Actualités)', async run() {
       const out = [];
-      for (const q of ['"appel d\'offres" Tchad', '"avis d\'appel d\'offres" Tchad', '"manifestation d\'intérêt" Tchad', 'tender Chad N\'Djamena']) {
+      for (const q of ['"appel d\'offres" Tchad', '"avis d\'appel d\'offres" Tchad', '"manifestation d\'intérêt" Tchad', 'tender Chad N\'Djamena', 'UNICEF Tchad appel d\'offres', 'PNUD Tchad appel d\'offres']) {
         const u = `https://news.google.com/rss/search?q=${encodeURIComponent(`${q} when:30d`)}&hl=fr&gl=TD&ceid=TD:fr`;
         try {
           for (const it of rssItems(await get(u))) {
@@ -206,9 +206,9 @@ const SOURCES = [
     name: 'ONU (UNGM)', async run() {
       const out = [];
       for (const word of ['Tchad', 'Chad', "N'Djamena"]) {
-        const body = JSON.stringify({ PageIndex: 0, PageSize: 50, Title: '', Description: word, Reference: '', PublishedFrom: '', PublishedTo: '', DeadlineFrom: new Date().toISOString().slice(0, 10).split('-').reverse().join('-').replace(/-/g, '-'), DeadlineTo: '', Countries: [], Agencies: [], UNSPSCs: [], NoticeTypes: [], SortField: 'Deadline', SortAscending: true, isPicker: false, IsSustainable: false, IsActive: true, NoticeDisplayType: null, NoticeSearchTotalLabelId: 'noticeSearchTotal', TypeOfCompetitions: [] });
+        const body = JSON.stringify({ PageIndex: 0, PageSize: 50, Title: '', Description: word, Reference: '', PublishedFrom: '', PublishedTo: '', DeadlineFrom: new Date().toISOString().slice(0, 10).split('-').reverse().join('-').replace(/-/g, '-'), DeadlineTo: '', Countries: [], Agencies: [], UNSPSCs: [], NoticeTypes: [], SortField: 'DatePublished', SortAscending: false, isPicker: false, IsSustainable: false, IsActive: true, NoticeDisplayType: null, NoticeSearchTotalLabelId: 'noticeSearchTotal', TypeOfCompetitions: [] });
         try {
-          const html = await get('https://www.ungm.org/Public/Notice/Search', { method: 'POST', body, headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' } });
+          const html = await get('https://www.ungm.org/Public/Notice/Search', { method: 'POST', body, headers: { 'Content-Type': 'application/json; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest', Referer: 'https://www.ungm.org/Public/Notice', Origin: 'https://www.ungm.org' } });
           const rows = html.split(/data-noticeid="/).slice(1);
           if (!rows.length) console.log(`  UNGM ${word} : 0 ligne (${html.length} caractères) ${strip(html).slice(0, 160)}`);
           for (const r of rows) {
