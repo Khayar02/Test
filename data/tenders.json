@@ -1,50 +1,50 @@
 {
- "updatedAt": "2026-12-21T17:31:01.405Z",
+ "updatedAt": "2026-12-21T17:32:42.431Z",
  "report": [
   {
    "source": "Alwihda Info",
    "found": 13,
    "added": 11,
-   "ms": 537
+   "ms": 179
   },
   {
    "source": "Presse (Google Actualités)",
-   "found": 1,
+   "found": 2,
    "added": 0,
-   "ms": 7307
+   "ms": 10688
   },
   {
    "source": "Banque mondiale",
    "found": 120,
    "added": 66,
-   "ms": 1381
+   "ms": 1194
   },
   {
    "source": "BID (Banque islamique de développement)",
    "found": 10,
    "added": 10,
-   "ms": 1093
+   "ms": 897
   },
   {
    "source": "Union européenne (TED)",
    "found": 3,
    "added": 3,
-   "ms": 922
+   "ms": 459
   },
   {
    "source": "Tchadinfos / LesOpportunités",
-   "found": 8,
-   "added": 8,
-   "ms": 25236
+   "found": 6,
+   "added": 6,
+   "ms": 15095
   },
   {
    "source": "ONU (UNGM)",
    "found": 0,
    "added": 0,
-   "ms": 5501
+   "ms": 5107
   }
  ],
- "count": 98,
+ "count": 96,
  "items": [
   {
    "id": "64563b4eb11da2ba",
@@ -1457,23 +1457,6 @@
    "lastSeen": "2026-12-21"
   },
   {
-   "id": "c0e0cc9a90fe10e5",
-   "title": "Réhabilitation de l’Académie de Farcha : la FTFA lance un appel d’offres pour la fourniture et l’installation d’un terrain de football en gazon synthétique, l’éclairage et les installations connexes",
-   "link": "https://tchadinfos.com/2026/03/12/rehabilitation-de-lacademie-de-farcha-la-ftfa-lance-un-appel-doffres-pour-la-fourniture-et-linstallation-dun-terrain-de-football-en-gazon-synthetique-leclairage-et-les-installations-conne/",
-   "organization": "Projet FIFA Forward",
-   "published": "2026-03-12",
-   "deadline": null,
-   "categories": [
-    "travaux",
-    "fournitures",
-    "services"
-   ],
-   "source": "Tchadinfos / LesOpportunités",
-   "excerpt": "ANNONCE-Dans le cadre de la réhabilitation de l’Académie de Farcha à N’Djamena, sur financement du Fonds Projet FIFA Forward, la Fédération Tchadienne de Football Association (FTFA) lance un appel d’offres pour la fourniture, I’installation et la mise en service d’un terrain de football en gazon synthétique (nouvelle génération), incluant l’éclairage sportif et les aménagements connexes, […]\n L’article Réhabilitation de l&rsquo;Académie de Farcha : la FTFA lance un appel d&rsquo;offres pour la fourniture et l&rsquo;installation d&rsquo;un terrain de football en gazon synthétique, l&rsquo;éclairage et les installations connexes est apparu en premier sur Tchadinfos .",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
    "id": "ea26a3deb515c4a2",
    "title": "Appel à Manifestation d'Intérêt pour le recrutement d'un Cabinet Comptable (Projet PAAET/TchadElec)",
    "link": "https://www.alwihdainfo.com/tchad-appel-a-manifestation-d-interet-pour-le-recrutement-d-un-cabinet-comptable-projet-paaet-tchadelec-a148597/",
@@ -1560,21 +1543,6 @@
    ],
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "Secteur : Multi-Secteur/ Gouvernance Référence de l’Accord de Financement : 2100155041916 N° didentification du Projet : P-TD-KF0-011    \n L’article Avis de manifestation d&rsquo;intérêt pour le poste de consultant national individuel spécialiste en gestion minière du Pagese est apparu en premier sur Tchadinfos .",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "id": "b02461603070fb29",
-   "title": "Le PNUD lance un avis d’appel d’offre pour le recrutement des associations de la société civile au profit de l’ANGE",
-   "link": "https://tchadinfos.com/2024/03/13/le-pnud-lance-un-avis-dappel-doffre-pour-le-recrutement-des-associations-de-la-societe-civile-au-profit-de-lange/",
-   "organization": "Agence nationale de gestion des élections",
-   "published": "2024-03-13",
-   "deadline": null,
-   "categories": [
-    "services"
-   ],
-   "source": "Tchadinfos / LesOpportunités",
-   "excerpt": "Suivant le mandat que lui a donné l’Agence nationale de gestion des élections (ANGE), le PNUD a lancé un avis de recrutement des associations de la société civile pour la sensibilisation à l’éducation citoyenne des électeurs. Le premier lancé le 26 février et bouclé le 1er mars a été annulé, pour donner une égalité de […]\n L’article Le PNUD lance un avis d&rsquo;appel d&rsquo;offre pour le recrutement des associations de la société civile au profit de l&rsquo;ANGE est apparu en premier sur Tchadinfos .",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21"
   },
