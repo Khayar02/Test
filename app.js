@@ -264,7 +264,7 @@ function newDossier(extra = {}) {
 }
 
 /* ===================== Navigation ===================== */
-const VIEWS = [['feed', '📢', "Appels d'offres"], ['dossiers', '📂', 'Mes dossiers'], ['company', '🏢', 'Mon entreprise'], ['backup', '💾', 'Sauvegarde']];
+const VIEWS = [['feed', '📢', "Appels d'offres"], ['dossiers', '📂', 'Mes dossiers'], ['assistant', '🤖', 'Claude'], ['company', '🏢', 'Mon entreprise'], ['backup', '⚙️', 'Réglages']];
 async function drawNav() {
   const urgent = (await DB.all('dossiers')).filter((d) => ACTIVE.includes(d.status) && d.deadline && daysLeft(d.deadline) >= 0 && daysLeft(d.deadline) <= 3).length;
   $('#side').innerHTML = `<div class="logo"><svg viewBox="0 0 24 24"><path fill="#fff" d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>STRATUS</div>
@@ -278,7 +278,7 @@ async function render() {
   drawNav();
   const main = $('#main');
   main.classList.toggle('md-host', S.view === 'dossiers');
-  const views = { feed: viewFeed, dossiers: viewDossiers, company: viewCompany, backup: viewBackup };
+  const views = { feed: viewFeed, dossiers: viewDossiers, assistant: viewAssistant, company: viewCompany, backup: viewBackup };
   try { main.innerHTML = await views[S.view](); } catch (e) {
     console.error(e);
     main.innerHTML = `<div class="content"><div class="banner err">Erreur d'affichage : ${esc(e.message)}</div></div>`;
@@ -315,10 +315,10 @@ async function manualDossier() {
   const id = await DB.put('dossiers', newDossier({ title: 'Nouvel appel d\'offres', source: 'Saisie manuelle' }));
   openDossier(id, 'study');
 }
-const TABS = [['study', '1. Étudier'], ['decide', '2. Décider'], ['prepare', '3. Préparer'], ['apply', '4. Postuler']];
+const TABS = [['study', '1. Étudier'], ['decide', '2. Décider'], ['prepare', '3. Préparer'], ['apply', '4. Postuler'], ['ai', '🤖 Claude']];
 async function dossierDetail(d) {
   const tabs = `<div class="seg" style="margin:0 0 16px;display:flex">${TABS.map(([k, l]) => `<button style="flex:1" class="${S.tab === k ? 'on' : ''}" onclick="S.tab='${k}';render()">${l}</button>`).join('')}</div>`;
-  const body = { study: tabStudy, decide: tabDecide, prepare: tabPrepare, apply: tabApply }[S.tab] || tabStudy;
+  const body = { study: tabStudy, decide: tabDecide, prepare: tabPrepare, apply: tabApply, ai: tabAI }[S.tab] || tabStudy;
   return `<div class="top"><button class="btn ghost back" onclick="S.dossierId=null;render()">‹ Dossiers</button>
       <h1 style="font-size:19px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">${esc(d.title || 'Sans titre')}</h1>
       <button class="btn tonal sm" onclick="deleteDossier(${d.id})">🗑</button></div>
@@ -348,7 +348,9 @@ async function deleteDossier(id) {
 function tabStudy(d) {
   const f = (name, label, value, type = 'text', extra = '') => `<label class="f">${label}<input type="${type}" name="${name}" value="${esc(value ?? '')}" ${extra}></label>`;
   const ta = (name, label, value, ph = '') => `<label class="f">${label}<textarea name="${name}" placeholder="${esc(ph)}">${esc(value ?? '')}</textarea></label>`;
-  return `<div class="banner info">📖 <span style="flex:1">Ouvrez <b>l'avis complet</b> (et le DAO si vous l'avez), puis remplissez cette fiche. Elle sert à décider et à préparer l'offre.</span></div>
+  return `<div class="banner info">📖 <span style="flex:1">Ouvrez <b>l'avis complet</b> (et le DAO si vous l'avez), puis remplissez cette fiche. Elle sert à décider et à préparer l'offre.
+    <br><b>Plus rapide :</b> joignez l'avis ou le DAO (PDF ou photo) et laissez Claude remplir la fiche.</span>
+    <button class="btn sm" onclick="S.tab='ai';render()">🤖 Remplir avec Claude</button></div>
   <form class="card" onsubmit="event.preventDefault();saveStudy(${d.id},this)">
     <label class="f">Objet du marché *<textarea name="title" style="min-height:56px">${esc(d.title)}</textarea></label>
     <div class="two">${f('reference', 'Référence de l\'avis', d.reference, 'text', 'placeholder="AAO N°…"')}${f('organization', 'Maître d\'ouvrage (client)', d.organization)}</div>
@@ -795,6 +797,7 @@ $('#modal').addEventListener('click', (e) => { if (e.target.id === 'modal') clos
 
 (async function init() {
   try {
+    await loadAiConfig();
     COMPANY = await DB.kvGet('company', { name: 'STRATUS', city: "N'Djamena", tva: 18, validity: 90, references: [], staff: [] });
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
     if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});

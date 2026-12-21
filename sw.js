@@ -1,7 +1,7 @@
 // Mode hors ligne : l'application se charge depuis le cache de l'iPad
-const CACHE = 'stratus-ao-v2';
+const CACHE = 'stratus-ao-v3';
 const ASSETS = [
-  './', 'index.html', 'style.css', 'app.js', 'db.js', 'docs.js', 'manifest.webmanifest',
+  './', 'index.html', 'style.css', 'app.js', 'db.js', 'docs.js', 'ai.js', 'manifest.webmanifest',
   'lib/jspdf.umd.min.js', 'lib/jspdf.plugin.autotable.min.js', 'lib/xlsx.mini.min.js', 'lib/DejaVuSans.ttf', 'lib/DejaVuSans-Bold.ttf',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];

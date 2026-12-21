@@ -208,8 +208,9 @@ async function viewBackup() {
   const persisted = navigator.storage?.persisted ? await navigator.storage.persisted() : null;
   const last = await DB.kvGet('lastBackup');
   const hasPin = await Lock.needed();
-  return `${topBar('Sauvegarde')}<div class="content">
+  return `${topBar('Réglages')}<div class="content">
     ${!standalone ? `<div class="banner warn">📲 <div style="flex:1"><b>Installez l'application sur l'écran d'accueil</b><br><span class="small">Dans Safari : bouton Partager <b>⬆︎</b> → « Sur l'écran d'accueil ». Elle s'ouvrira en plein écran et gardera vos données.</span></div></div>` : ''}
+    <h2>Sauvegarde</h2>
     <div class="card flush">
       <div class="row" style="cursor:default">💾<div class="grow"><b>Sauvegarder toutes mes données</b><div class="small muted">Dossiers, informations de l'entreprise et fichiers joints, dans un seul fichier à garder dans Fichiers, sur Drive ou par e-mail.
         ${last ? `<br>Dernière sauvegarde : ${dtFr(last)}` : '<br><b style="color:var(--orange)">Aucune sauvegarde pour l\'instant.</b>'}</div></div><button class="btn" onclick="backup()">Sauvegarder</button></div>
@@ -217,6 +218,7 @@ async function viewBackup() {
       <div class="row" style="cursor:default">📗<div class="grow"><b>Exporter mes dossiers (Excel)</b><div class="small muted">Liste des dossiers avec statut, date limite, montants.</div></div><button class="btn tonal" onclick="exportExcel()">Exporter</button></div>
     </div>
     <p class="small muted">Faites une sauvegarde chaque semaine. Si les données de Safari sont effacées, l'application repart de zéro.${persisted ? '' : ''}</p>
+    ${aiSettingsHtml()}
     <h2>Sécurité</h2>
     <div class="card flush"><div class="row" onclick="pinSettings()">🔐<div class="grow"><b>Code PIN à l'ouverture</b><div class="small muted">${hasPin ? 'Activé' : 'Désactivé'}</div></div>›</div></div>
     <p class="small muted">STRATUS AO — version 2.0</p>
@@ -228,7 +230,7 @@ async function backup() {
     toast('Préparation de la sauvegarde…');
     const out = { app: 'stratus-ao', version: 2, createdAt: nowIso(), stores: {} };
     for (const s of DB.STORES) {
-      if (s === 'kv') { out.stores.kv = (await DB.kvAll()).filter(([k]) => !k.startsWith('reminded-') && k !== 'feed'); continue; }
+      if (s === 'kv') { out.stores.kv = (await DB.kvAll()).filter(([k]) => !k.startsWith('reminded-') && !['feed', 'aiKey'].includes(k)); continue; }
       const rows = await DB.all(s);
       for (const r of rows) if (r.blob instanceof Blob) r.blob = await blobToDataUrl(r.blob);
       out.stores[s] = rows;
