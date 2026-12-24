@@ -1,45 +1,60 @@
 {
- "updatedAt": "2026-12-23T12:10:50.830Z",
+ "updatedAt": "2026-12-24T12:19:37.390Z",
  "report": [
   {
    "source": "Alwihda Info",
    "found": 13,
    "added": 0,
-   "ms": 464
+   "ms": 802
   },
   {
    "source": "Presse (Google Actualités)",
    "found": 2,
    "added": 0,
-   "ms": 10444
+   "ms": 10305
   },
   {
    "source": "Banque mondiale",
    "found": 120,
    "added": 0,
-   "ms": 1426
+   "ms": 2169
   },
   {
    "source": "BID (Banque islamique de développement)",
    "found": 0,
    "added": 0,
-   "ms": 1338
+   "ms": 1507
   },
   {
    "source": "Union européenne (TED)",
    "found": 3,
    "added": 0,
-   "ms": 1108
+   "ms": 455
   },
   {
    "source": "Tchadinfos / LesOpportunités",
-   "found": 12,
-   "added": 5,
-   "ms": 25759
+   "found": 13,
+   "added": 1,
+   "ms": 19497
   }
  ],
- "count": 96,
+ "count": 97,
  "items": [
+  {
+   "id": "c5f7ba66be12f839",
+   "title": "Action Contre la Faim lance un appel d’offres national au Tchad pour des travaux de construction et de réhabilitation du projet SAME dans le Mayo-Kebbi (Est/Ouest) et le Chari-Baguirmi",
+   "link": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/action-contre-la-faim-lance-un-appel-doffres-national-au-tchad-pour-des-travaux-de-construction-et-de-rehabilitation-du-projet-same-dans-le-mayo-kebbi-est-ouest-et-le-chari-baguirmi/?utm_source=rss&utm_medium=rss&utm_campaign=action-contre-la-faim-lance-un-appel-doffres-national-au-tchad-pour-des-travaux-de-construction-et-de-rehabilitation-du-projet-same-dans-le-mayo-kebbi-est-ouest-et-le-chari-baguirmi",
+   "organization": "projet SAME dans le Mayo-Kebbi",
+   "published": "2026-12-24",
+   "deadline": null,
+   "categories": [
+    "travaux"
+   ],
+   "source": "Tchadinfos / LesOpportunités",
+   "excerpt": "Action Contre la Faim lance un appel d’offres national au Tchad pour des travaux de construction et de réhabilitation du projet SAME dans le Mayo-Kebbi (Est/Ouest) et le Chari-Baguirmi  \n Cet article Action Contre la Faim lance un appel d’offres national au Tchad pour des travaux de construction et de réhabilitation du projet SAME dans le Mayo-Kebbi (Est/Ouest) et le Chari-Baguirmi est apparu en premier sur Opportunités du Monde .",
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
+  },
   {
    "id": "18192ea8ab4c0702",
    "title": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de balisage du corridor dans la sous-préfecture de Bol, département de Mamdi",
@@ -53,7 +68,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de balisage du corridor dans la sous-préfecture de Bol, département de Mamdi  \n Cet article L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de balisage du corridor dans la sous-préfecture de Bol, département de Mamdi est apparu en premier sur Opportunités du Monde .",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "16da29d01b2833ff",
@@ -68,7 +83,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "Catholic Relief Services (CRS) au Tchad lance un avis d’appel d’offres pour la sélection de Prestataires de services de formation professionnelle destinés aux jeunes apprenants dans les provinces du Ouaddaï et du Wadi Fira      \n Cet article Catholic Relief Services (CRS) au Tchad lance un avis d&rsquo;appel d&rsquo;offres pour la sélection de Prestataires de services de formation professionnelle destinés aux jeunes apprenants dans les provinces du Ouaddaï et du Wadi Fira est apparu en premier sur Opportunités du Monde .",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "c14869ee7bd6576d",
@@ -83,7 +98,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction de deux (02) blocs de salles de classe dans les localités de Wadjigui et Delelinga, situées dans la province du Kanem  \n Cet article L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction de deux (02) blocs de salles de classe dans les localités de Wadjigui et Delelinga, situées dans la province du Kanem est apparu en premier sur Opportunités du Monde .",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "0fdc37f0c25c8018",
@@ -98,7 +113,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction d’un mini château d’eau dans la province du Kanem  \n Cet article L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction d’un mini château d’eau dans la province du Kanem est apparu en premier sur Opportunités du Monde .",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "5e00c98c58bf7a4e",
@@ -113,7 +128,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction de trois 3 mini-AEP (Adductions d’Eau Potable) solaires dans la province du Kanem  \n Cet article L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction de trois 3 mini-AEP (Adductions d’Eau Potable) solaires dans la province du Kanem est apparu en premier sur Opportunités du Monde .",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "571b3209d46802d9",
@@ -128,7 +143,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction d’un parc de vaccination entre les villages de Kaya et Yakoua, dans le département de Mamdi  \n Cet article L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction d’un parc de vaccination entre les villages de Kaya et Yakoua, dans le département de Mamdi est apparu en premier sur Opportunités du Monde .",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "96a54ca01def5804",
@@ -143,7 +158,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction de huit (08) hangars commerciaux et de deux (02) blocs de latrines à Mao Centre, dans la province du Kanem  \n Cet article L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction de huit (08) hangars commerciaux et de deux (02) blocs de latrines à Mao Centre, dans la province du Kanem est apparu en premier sur Opportunités du Monde .",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "de45a37cd234c89e",
@@ -173,7 +188,7 @@
    "source": "Union européenne (TED)",
    "excerpt": "",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "34b8a4a7bafd79e4",
@@ -188,7 +203,7 @@
    "source": "Union européenne (TED)",
    "excerpt": "",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "a78bd9cacc07f2a2",
@@ -203,7 +218,7 @@
    "source": "Union européenne (TED)",
    "excerpt": "",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "001dbca48df8784a",
@@ -264,7 +279,7 @@
    "source": "Banque mondiale",
    "excerpt": "Assistance technique pour la structuration des maillons des OPA. — Chad Agribusiness and Rural Transformation Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — REPUBLIQUE DU TCHAD Unit&eacute; - Travail -Progr&egrave;s \n MINISTERE DE LA PRODUCTION ET DE \n L&rsquo;INDUSTRILISATION AGRICOLE \n SECRETARIAT GENERAL \n PROJET D&rsquo;AGROBUSINESS \n ET DE TRANSFORMATION RURALE INCLUSIVE au Tchad (ProAGRI) \n SPECIALISTE EN PASSATION DE MARCHES \n ************* \n APPEL A MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n (SERVICES DE CONSULTANT) \n S&Eacute;LECTION FOND&Eacute;E SUR LA QUALIT&Eacute; ET LE CO&Ucirc;T (SBQC). \n N&deg;13/2026/ProAGRI \n Pays : R&eacute;publique du TCHAD \n Num&eacute;ro du Don : E3170\n ID du Projet : P179238 \n Projet : Projet d&rsquo;Agrobusiness et de Transformation Rurale Inclusive au Tchad (ProAGRI).\n Intitul&eacute; de la Mission : Recrutement de Cabinet/Firme pour la mobilisation d&rsquo;une Assistance technique en vue de l&rsquo;accompagnement &agrave; la Structuration des Organisations Professionnelles Agricoles (OPA) b&eacute;n&eacute;ficiaires du ProAGRI. \n I. Contexte du Projet \n Le Gouvernement de la R&eacute;publique du Tchad, avec l&rsquo;appui de la Banque mondiale, met en &oelig;uvre le Projet d&rsquo;Agrobusiness et de Transformation Rurale Inclusive (ProAGRI), dont l&rsquo;objectif est d&rsquo;am&eacute;liorer la r&eacute;silience, la productivit&eacute;, la comp&eacute;titivit&eacute; et l&rsquo;inclusion des",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "014c9d4b41a8b3e7",
@@ -279,7 +294,7 @@
    "source": "Presse (Google Actualités) · Alwihda Info",
    "excerpt": "Tchad : le projet PILIER lance un appel d’offres international pour la réalisation d’un bac de 60 tonnes à Bousso",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "6900bcccd7b10c83",
@@ -296,7 +311,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'une entreprise pour la Conception et réalisation d'un Bac pour la traversée du fleuve Chari à Bousso — N’Djamena Urban Resilience  Project — Invitation for Bids — GO — Request for Bids — Unit&eacute; - Travail- Progr&egrave;s \n REPUBLIQUE DU TCHAD \n PRESIDENCE DE LA REPUBLIQUE \n ******** \n PRIMATURE \n ******* \n MINISTERE DE L&rsquo;AMENAGEMENT \n DU TERRITOIRE, \n DE L&rsquo;URBANISME ET DE L&rsquo;HABITAT \n ******** \n SECRETARIAT GENERAL \n ******** \n DIRECTION GENERALE DE L&rsquo;URBANISME ET DE L&rsquo;HABITAT \n ******** \n UNITE DE GESTION DU PROJET INTEGRE POUR LA LUTTE CONTRE LES INONDATIONS ET LA RESILIENCE URBAINE A N&rsquo;DJAMENA \n Appel d&rsquo;Offres International \n (Processus &agrave; Deux Enveloppes) \n Appel d&rsquo;Offres : N&deg; 005/PR/PM/MATUH/SG/DGUH/PILIER/2026 \n Acheteur : Minist&egrave;re de l&rsquo;Am&eacute;nagement du Territoire, de l&rsquo;Urbanisme et de l&rsquo;Habitat\n B&eacute;n&eacute;ficiaire du march&eacute; : Minist&egrave;re des Infrastructures, du D&eacute;senclavement et de l&rsquo;Entretien Routier (MIDER)\n Pays : R&eacute;publique du Tchad\n Projet : Projet Int&eacute;gr&eacute; pour la Lutte contre les Inondations et la R&eacute;silience urbaine &agrave; N&rsquo;Djam&eacute;na (PILIER)\n Intitul&eacute; du March&eacute; : Conception et r&eacute;alisation d&rsquo;un bac de 60 tonnes pour la travers&eacute;e du fleuve CHARI &agrave; BOUSSO \n Don No : E4340-TD\n &Eacute;mis le : 07 D&eacute;cembre 2026 \n 1- La R&eacute;publique du T",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "79d26fcbaf137246",
@@ -312,7 +327,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un consultant international chargé d'appui le Comité national technique de la numératie et de la littératie dans les réformes curriculaires phase II — CHAD Improving Learning Outcomes Project — Request for Expression of Interest — CS — Individual Consultant Selection — REPUBLIQUE DU TCHAD\n ***********\n MINISTERE DE L&rsquo;EDUCATION NATIONALE, DU BILINGUISME ET DE LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE, AU BILINGUISME ET A LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT GENERAL\n ***********\n DIRECTION GENERALE DE LA PLANIFICATION\n DES RESSOURCES, MATERIELLES ET FINANCIERES\n ***********\n DIRECTION DES PROJETS EDUCATION\n ***********\n PROJET D&rsquo;AMELIORATION DES RESULTATS\n D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE\n (PARAEB)\n ***********\n SERVICE DE PASSATION DES MARCHES\n UNITE - TRAVAIL &ndash; PROGRES\n &ndash; &ndash; \n *********\n ********\n ******** \n ******** \n *******\n *******\n *******\n N&hellip;&hellip;&hellip;/MENBPC/SE/SG/DGPRFM/DPE/PARAEB/2026\n LETTRE D&rsquo;INVITATION \n Le Coordonnateur National, Chef de projet du PARAEB \n &agrave;\n Monsieur Ali Houmed Ibrahim \n Qu&eacute;bec -Canada\n T&eacute;l : +(873) 688-4448\n Objet : Sollicitation &agrave; manifestation d&rsquo;int&eacute;r&ecirc;t pour le recrutement d&rsquo;un (e) Consultant(e) international(e) en charge d&rsquo;appuyer le Comit&eacute; National Technique de Litt&eacute;ratie pour l&rsquo;&eacute;laboration et l&rsquo;exp&eacute;rimentat",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "220b7d0515bae357",
@@ -329,7 +344,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un cabinet pour l’audit externe des comptes du projet exercice 2026-2027 — N’Djamena Urban Resilience  Project — Request for Expression of Interest — CS — Least Cost Selection — Unit&eacute; - Travail- Progr&egrave;s \n REPUBLIQUE DU TCHAD \n ******** \n PRESIDENCE DE LA REPUBLIQUE \n ******** \n PRIMATURE \n ******* \n MINISTERE DE L&rsquo;AMENAGEMENT \n DU TERRITOIRE, \n DE L&rsquo;URBANISME ET DE L&rsquo;HABITAT \n ******** \n SECRETARIAT GENERAL \n ******** \n DIRECTION GENERALE DE L&rsquo;URBANISME ET DE L&rsquo;HABITAT \n ******** \n PROJET INTEGRE POUR LA LUTTE CONTRE LES INONDATIONS ET LA RESILIENCE URBAINE A N&rsquo;DJAMENA \n AVIS MANIFESTATION D&rsquo;INTERET N&deg; &hellip;&hellip;../PR/PM/MATUH/SG/DGUH/PILIER/2026 \n POUR LE RECRUTEMENT D&rsquo;UN CABINET POUR LA REALISATION DE L'AUDIT DES COMPTES DU projet Int&eacute;gr&eacute; pour la Lutte contre les Inondations et la R&eacute;silience Urbaine &agrave; N&rsquo;Djamena (PILIER) POUR LES EXERCICES 2026 & 2027 .\n N&deg; de Don : IDA n&deg;E1620-TD et E4340-TD / P 177044 \n No. de r&eacute;f&eacute;rence (selon le Plan de Passation des march&eacute;s): TD-PILIER-541082-CS-LCS \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un don de l&rsquo;Association Internationale de D&eacute;veloppement (IDA), et a l&rsquo;intention d&rsquo;utiliser une partie du montant de ce don pour effectuer les paiements au titre du contrat suivant : Recrutement d'un cabinet pour la r&eacute;alisation de l'audit des comptes d",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "c4c0a264cd9a6ac1",
@@ -344,7 +359,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un Auditeur Externe pour les états financiers des Projets PARAEB et RELANCE, exercices 2026 et 2027. — CHAD Improving Learning Outcomes Project — Request for Expression of Interest — CS — Least Cost Selection — N&deg;002/2026/MENBPC/SE/SG/DGPRMF/DPEJPARAEB\n Avis &Agrave; Manifestation d&rsquo;Int&eacute;r&ecirc;t Relatif au Recrutement d&rsquo;un cabinet d&rsquo;audit ind&eacute;pendant pour l&rsquo;audit externe des &eacute;tats financiers des projets PARAEB (P175803) et RELANCE (180260) au titre des exercices 2026, 2027 et 2028).\n Financement : Association Internationale pour le D&eacute;veloppement (IDA), Groupe de la Banque mondiale. Accords de financement : Dons IDA E0180 et E4210.\n I. Contexte et objectif de la mission Le Gouvernement de la R&eacute;publique du Tchad, &agrave; travers le Minist&egrave;re de l&rsquo;&Eacute;ducation Nationale et de la Promotion Civique (MENPC), b&eacute;n&eacute;ficie de financements de I 'Association Internationale pour le D&eacute;veloppement (IDA) pour la mise en &oelig;uvre des projets suivants : &bull; PARAEB : Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;&Eacute;ducation de Base ; &bull; SAHEL - RELANCE Dans le cadre de la mise en &oelig;uvre de ces projets, I 'Unit&eacute; de Coordination des Projets invite les cabinets d&rsquo;audit et d&rsquo;expertise comptable ind&eacute;pendants, qualifi&eacute;s et exp&eacute;riment&eacute;s &agrave; manifester leur int&eacute;r&ecirc",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "0d3c4441bc9cbb79",
@@ -360,7 +375,7 @@
    "source": "Banque mondiale",
    "excerpt": "Construction de 26 écoles dans les provinces du Salamat et du Sila — CHAD Improving Learning Outcomes Project — Invitation for Bids — CW — Request for Bids — Avis Sp&eacute;cifique d&rsquo;Appel d&rsquo;Offres \n Date : 16/10/2026 \n Pays : TCHAD \n Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB) \n Ma&icirc;tre d&rsquo;Ouvrage : Minist&egrave;re de l&rsquo;Education Nationale, du Bilinguisme et de la Promotion Civique \n R&eacute;f&eacute;rence : DON IDA n&deg; E-0180 \n Titre du March&eacute; : Construction des Infrastructures Scolaires dans les Provinces du Salamat et du Sila\n R&eacute;f&eacute;rence de l&rsquo;AON : 021/PR/PM/MENBPC/SE/SG/DGPR/DPE/PARAEB/2026 \n Emise le : 16/10/2026 \n 1. Le gouvernement de la R&eacute;publique du Tchad a obtenu un Don de la Banque mondiale pour financer le Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB) et a l&rsquo;intention d&rsquo;utiliser une partie des sommes accord&eacute;es au titre de ce financement pour effectuer les paiements pr&eacute;vus au titre du march&eacute; de construction des infrastructures scolaires dans les Provinces du Salamat et du Sila. \n 2. Le PARAEB invite, par la pr&eacute;sente, les soumissionnaires &agrave; pr&eacute;senter leurs Offres sous pli ferm&eacute;, pour la r&eacute;alisation des travaux de construction des salles de classe, des latrines, des am&eacute;nagements ext&eacut",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "2bcad50a7453dc86",
@@ -376,7 +391,7 @@
    "source": "Banque mondiale",
    "excerpt": "Construction de 30 écoles dans les provinces du Moyen Chari et du Mandoul — CHAD Improving Learning Outcomes Project — Invitation for Bids — CW — Request for Bids — Avis Sp&eacute;cifique d&rsquo;Appel d&rsquo;Offres \n Date : 19/10/2026 \n Pays : TCHAD \n Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de L&rsquo;Education de Base (PARAEB) \n Ma&icirc;tre d&rsquo;Ouvrage : Minist&egrave;re de l&rsquo;Education Nationale, du Bilinguisme et de la Promotion Civique \n R&eacute;f&eacute;rence : DON IDA n&deg; E-0180 \n Titre du March&eacute; : Construction des Infrastructures Scolaires dans les Provinces du Moyen Chari et du Mandoul \n R&eacute;f&eacute;rence de l&rsquo;AON : 020/PR/PM/MENBPC/SE/SG/DGPR/DPE/PARAEB/2026 \n Emis le : 19/10/2026 \n 1. Le gouvernement de la R&eacute;publique du Tchad a obtenu un Don de la Banque mondiale pour financer le Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB) et a l&rsquo;intention d&rsquo;utiliser une partie des sommes accord&eacute;es au titre de ce financement pour effectuer les paiements pr&eacute;vus au titre du march&eacute; de construction des infrastructures scolaires dans les Provinces du Moyen Chari et du Mandoul. \n 2. Le PARAEB invite, par la pr&eacute;sente, les soumissionnaires &agrave; pr&eacute;senter leurs Offres sous pli ferm&eacute;, pour la r&eacute;alisation des travaux de construction des salles de classe, des latrines, des am&eacut",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "7c43ee5afa6a23f0",
@@ -392,7 +407,7 @@
    "source": "Banque mondiale",
    "excerpt": "Construction de 48 écoles dans les provinces du Lac et de Hadjer Lamis — CHAD Improving Learning Outcomes Project — Invitation for Bids — CW — Request for Bids — Avis Sp&eacute;cifique d&rsquo;Appel d&rsquo;Offres \n Date : 27/10/2026 \n Pays : TCHAD \n Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de L&rsquo;Education de Base (PARAEB) \n Ma&icirc;tre d&rsquo;Ouvrage : Minist&egrave;re de l&rsquo;Education Nationale, du Bilinguisme \n et de la Promotion Civique \n R&eacute;f&eacute;rence : DON IDA n&deg; E-0180 \n Titre du March&eacute; : Construction des Infrastructures Scolaires dans les Provinces du Lac et de Hadjar Lamis\n R&eacute;f&eacute;rence de l&rsquo;AON : 022/ PR/PM/MENBPC/SE/SG/DGPR/DPE/PARAEB/2026 \n Emise le : 27/10/2026 \n 1. Le gouvernement de la R&eacute;publique du Tchad a obtenu un Don de la Banque mondiale pour financer le Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB) et a l&rsquo;intention d&rsquo;utiliser une partie des sommes accord&eacute;es au titre de ce financement pour effectuer les paiements pr&eacute;vus au titre du march&eacute; de construction des infrastructures scolaires dans les Provinces du Lac et de Hadjar Lamis. \n 2. Le PARAEB invite, par la pr&eacute;sente, les soumissionnaires &agrave; pr&eacute;senter leurs Offres sous pli ferm&eacute;, pour la r&eacute;alisation des travaux de construction des salles de classe, des latrines, des am&eacute;nage",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "c57e2d2edcd20dd6",
@@ -408,7 +423,7 @@
    "source": "Banque mondiale",
    "excerpt": "Construction de 34 écoles dans les provinces du Batha, du Ouaddaï et du Chari Baguirmi — CHAD Improving Learning Outcomes Project — Invitation for Bids — CW — Request for Bids — Avis Sp&eacute;cifique d&rsquo;Appel d&rsquo;Offres \n Date : 23/10/2026 \n Pays : TCHAD \n Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de L&rsquo;Education de Base (PARAEB) \n Ma&icirc;tre d&rsquo;Ouvrage : Minist&egrave;re de l&rsquo;Education Nationale, du Bilinguisme et de la Promotion Civique \n R&eacute;f&eacute;rence : DON IDA n&deg; E-0180 \n Titre du March&eacute; : Construction des Infrastructures Scolaires dans les Provinces du Ouadda&iuml; et du Batha\n R&eacute;f&eacute;rence de l&rsquo;AON : 023/ PR/PM/MENBPC/SE/SG/DGPR/DPE/PARAEB/2026 \n Emise le : 23/10/2026 \n 1. Le gouvernement de la R&eacute;publique du Tchad a obtenu un Don de la Banque mondiale pour financer le Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB) et a l&rsquo;intention d&rsquo;utiliser une partie des sommes accord&eacute;es au titre de ce financement pour effectuer les paiements pr&eacute;vus au titre du march&eacute; de construction des infrastructures scolaires dans les Provinces du Ouadda&iuml; et du Batha. \n 2. Le PARAEB invite, par la pr&eacute;sente, les soumissionnaires &agrave; pr&eacute;senter leurs Offres sous pli ferm&eacute;, pour la r&eacute;alisation des travaux de construction des salles de classe, des latrines, ",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "d0a21956b3a88d6c",
@@ -423,7 +438,7 @@
    "source": "Banque mondiale",
    "excerpt": "Sélection d'un consultant individuel chargé d'étudier la cartographie des acteurs gouvernementaux responsables des thèmes B-READY — Chad MSME Development and Access To Finance Project — Request for Expression of Interest — CS — Individual Consultant Selection — SOLLICITATION DE MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET DE D&Eacute;VELOPPEMENT ET D&rsquo;ACC&Egrave;S AU FINANCEMENT DES MICRO, PETITES ET MOYENNES ENTREPRISES AU TCHAD \n S&Eacute;LECTION D&rsquo;UN CONSULTANT INDIVIDUEL CHARG&Eacute; DE L&rsquo;&Eacute;TUDE DE CARTOGRAPHIE DES ACTEURS GOUVERNEMENTAUX RESPONSABLES DES TH&Eacute;MATIQUES B-READY \n N&deg; de Don : Don IDA-E6040-TD \n N&deg; de r&eacute;f&eacute;rence : Projet MPME &ndash; P182134 \n Le Gouvernement de la R&eacute;publique du Tchad b&eacute;n&eacute;ficie de l&rsquo;appui financier de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) du Groupe de la Banque mondiale &agrave; travers le Projet d&rsquo;harmonisation et d&rsquo;am&eacute;lioration des statistiques en Afrique de l&rsquo;Ouest et du Centre (PHASAOC) ayant abrit&eacute; le fonds de pr&eacute;paration du Projet de D&eacute;veloppement et d&rsquo;Acc&egrave;s au Financement des Micro, Petites et Moyennes Entreprises (MPME), et entend utiliser une partie du montant de ce don pour effectuer les paiements au titre du contrat suivant : S&eacute;lection d&rsquo;un consultant individuel charg&eacute; de l&rsquo;&eacute;tude de cartograph",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "4c8f9411de5b1365",
@@ -438,7 +453,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un consultant chargé du diagnostic de l'écosystème soutenant le développement du secteur privé (incubateurs, accélérateurs, etc.) — Chad MSME Development and Access To Finance Project — Request for Expression of Interest — CS — Consultant Qualification  Selection — SOLLICITATION DE MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET DE D&Eacute;VELOPPEMENT ET D&rsquo;ACC&Egrave;S AU FINANCEMENT DES MICRO, PETITES ET MOYENNES ENTREPRISES AU TCHAD \n S&Eacute;LECTION D&rsquo;UN CONSULTANT INDIVIDUEL CHARG&Eacute; DE L&rsquo;&Eacute;TUDE DE CARTOGRAPHIE DES ACTEURS GOUVERNEMENTAUX RESPONSABLES DES TH&Eacute;MATIQUES B-READY \n N&deg; de Don : Don IDA-E6040-TD \n N&deg; de r&eacute;f&eacute;rence : Projet MPME &ndash; P182134 \n Le Gouvernement de la R&eacute;publique du Tchad b&eacute;n&eacute;ficie de l&rsquo;appui financier de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) du Groupe de la Banque mondiale &agrave; travers le Projet d&rsquo;harmonisation et d&rsquo;am&eacute;lioration des statistiques en Afrique de l&rsquo;Ouest et du Centre (PHASAOC) ayant abrit&eacute; le fonds de pr&eacute;paration du Projet de D&eacute;veloppement et d&rsquo;Acc&egrave;s au Financement des Micro, Petites et Moyennes Entreprises (MPME), et entend utiliser une partie du montant de ce don pour effectuer les paiements au titre du contrat suivant : S&eacute;lection d&rsquo;un consultant individuel charg&eacute; de l&rsquo;&eacute;",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "d69eb50fbbd9bbab",
@@ -453,7 +468,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement des ONG pour la mise en œuvre des mesures d'accompagnement pour le développement du capital humain — Chad Adaptive and Productive Safety Nets Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — N &deg;_______/PR/PM/MASSAH/SG/PFSAP/2026 \n N&rsquo;Djamena, le \n AVIS &Agrave; MANIFESTATION D'INT&Eacute;R&Ecirc;T \n POUR LE RECRUTEMENT DES ONG DE MISE EN &OElig;UVRE DES ACTIVITES DU PFSAP \n Intitul&eacute; de la mission: Recrutement d&rsquo;ONGs pour la mise en &oelig;uvre int&eacute;gr&eacute;e des mesures d&rsquo;accompagnement en d&eacute;veloppement humain, d&rsquo;inclusion productive et du suivi des transferts mon&eacute;taires au profit des m&eacute;nages du PFSAP.\n Zone d'intervention: 8 provinces r&eacute;parties en trois (3) pools g&eacute;ographiques (Ab&eacute;ch&eacute;, Biltine, Doba)\n Dur&eacute;e indicative : Trente-six (36) mois\n 1. Contexte et Objet de la Mission\n Le Gouvernement de la R&eacute;publique du Tchad a obtenu un don de l&rsquo;Association Internationale pour le D&eacute;veloppement (IDA) avec un co-financement du Fonds Fiduciaire Multi-donateurs (Trust Fund) d&rsquo;un montant global de 120 millions USD pour financer les activit&eacute;s du Projet de Filets Sociaux Adaptatifs et Productifs (PFSAP). Le PFSAP a pour objectif d'accro&icirc;tre l'acc&egrave;s aux filets de protection sociale pour les populations pauvres et vuln&eacute;rables et de renforcer le syst&egrave;me national de protection sociale.\n D",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "396c708e76db9959",
@@ -469,7 +484,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un cabinet pour l'audit externe de l'exercice 2026 — Chad MSME Development and Access to Finance — Request for Expression of Interest — CS — Least Cost Selection — R&Eacute;PUBLIQUE DU TCHAD \n PR&Eacute;SIDENCE DE LA R&Eacute;PUBLIQUE \n PRIMATURE \n MINIST&Egrave;RE DU COMMERCE ET DE l&rsquo;INDUSTRIE \n SECR&Eacute;TARIAT G&Eacute;N&Eacute;RAL \n PROJET DE DEVELOPPEMENT ET D&rsquo;ACCES AU FINANCEMENT DES MICRO, PETITES ET MOYENNES ENTREPRISES \n Unit&eacute; &ndash; Travail &ndash; Progr&egrave;s \n -- \n AVIS A MANIFESTATION D'INTERET (AMI) \n SERVICE DE CONSULTANT/FIRME \n AMI N&deg; 02 /MCI/SG/PDAF-MPME/UGP/2026 \n NOM DU PAYS : TCHAD \n NOM DU PROJET : Projet de D&eacute;veloppement et d'Acc&egrave;s au Financement des Micro, Petites et Moyennes Entreprises (PDAF- MPME) - P507617 \n N&deg; des Dons : Don IDA-E6040-TD et Don IDA E6060 \n D&eacute;signation de la Mission : Recrutement d'un cabinet d'audit externe des &eacute;tats financiers du projet de d&eacute;veloppement et d'acc&egrave;s au financement des micro, petites et moyennes entreprises au Tchad (PDAF-MPME) pour les exercices 2026, 2027 et 2028 \n Contexte \n Le Gouvernement de la R&eacute;publique du Tchad (ci-apr&egrave;s d&eacute;nomm&eacute; le &laquo; B&eacute;n&eacute;ficiaire &raquo;) a re&ccedil;u un Don provenant de l&rsquo;Association Internationale de D&eacute;veloppement (AID) en vue de financer le co&ucirc;t du Projet de D&eacute;veloppement et d'Acc&egrave;s au Financement des Micro, Petites et M",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "12c1482a2e759bef",
@@ -485,7 +500,7 @@
    "source": "Banque mondiale",
    "excerpt": "Acquisition des moyens roulants (dont 05 véhicules pour l’UGP, 01 véhicule pour le Tribunal de Commerce et 01 véhicules pour les missions de terrain auprès des IMFs) — Chad MSME Development and Access to Finance — Invitation for Bids — GO — Request for Bids — R&Eacute;PUBLIQUE DU TCHAD \n PR&Eacute;SIDENCE DE LA R&Eacute;PUBLIQUE \n PRIMATURE \n MINIST&Egrave;RE DU COMMERCE ET DE l&rsquo;INDUSTRIE \n SECR&Eacute;TARIAT G&Eacute;N&Eacute;RAL \n PROJET DE DEVELOPPEMENT ET D&rsquo;ACCES AU FINANCEMENT DES MICRO, PETITES ET MOYENNES ENTREPRISES \n Unit&eacute; &ndash; Travail &ndash; Progr&egrave;s \n -- \n AVIS SPECIFIQUE D&rsquo;APPEL D&rsquo;OFFRES NATIONAL \n N&deg; 01/MCI/SG/PDAF-MPME/UGP/2026 \n Appel d&rsquo;Offres pour Fournitures \n (Processus &agrave; Une Enveloppe) \n Appel d&rsquo;Offres No : 01/MCI/SG/PDAF-MPME/UGP/2026\n Projet : Projet de D&eacute;veloppement et d'Acc&egrave;s au Financement des Micro, Petites et Moyennes Entreprises (MPME)\n Acheteur : Minist&egrave;re du Commerce et de l&rsquo;Industrie\n Pays : TCHAD \n Intitul&eacute; du March&eacute; : 01/MCI/SG/PDAF-MPME/UGP/2026 Moyens roulants au profit du PDAF-MPME.\n Pr&ecirc;t/Cr&eacute;dit/don No : E-6060 \n Emis le : 29/10/2026 \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un don de l&rsquo;Association Internationale pour le D&eacute;veloppement (IDA) pour financer le Projet de D&eacute;veloppement et d'Acc&egrave;s au Financement des Micro, Petites et Moyennes Entreprises (MPME) et a l&rsquo;intentio",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "2b62768ca098824b",
@@ -500,7 +515,7 @@
    "source": "Banque mondiale",
    "excerpt": "étude de faisabilité pour la modernisation des transports sur le lac Tchad et les fleuves Chari et Logone — Chad Connectivity and Integration Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — REPUBLIQUE DU TCHAD \n --- *** --- \n PRESIDENCE DE LA REPUBLIQUE \n --- *** --- \n PRIMATURE \n --- *** --- \n MINISTERE DE TRANSPORT, L&rsquo;AVIATION CIVILE ET LA METROLOGIE NATIONALE \n --- *** --- \n SECRETARIAT GENERAL \n --- *** --- \n COORDINATION DU PROJET DE CONNECTIVITE ET D&rsquo;INTEGRATION DU TCHAD \n --- *** --- \n SERVICE DE PASSATION DES MARCHES \n UNITE - TRAVAIL - PROGRES \n --\n --- *** --- \n --- *** --- \n --- *** --- \n --- *** --- \n --- *** --- \n --- *** --- \n --- *** --- \n PROJET DE CONNECTIVITE ET D&rsquo;INTEGRATION DUTCHAD \n Financement : Cr&eacute;dit IDA E4110-TD Agence fiduciaire : PCIT \n SOLLICITATION A MANIFESTATION D&rsquo;INTERET N&deg;______MTACMN/SG/PCIT/SPM/2026 \n Pour le recrutement d&rsquo;un Bureau d&rsquo;&Eacute;tudes charg&eacute; de r&eacute;aliser l&rsquo;&eacute;tude de faisabilit&eacute; portant sur la modernisation de la navigabilit&eacute; du Lac Tchad et des fleuves Chari et Logone \n I. Contexte du Projet \n Le Gouvernement de la R&eacute;publique du Tchad a obtenu un financement de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) pour la mise en &oelig;uvre du Projet de Connectivit&eacute; et d&rsquo;Int&eacute;gration du Tchad (PCIT). L&rsquo;objectif du projet est d&rsquo;am&eacute;liorer la connectiv",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "327fae7653f1f173",
@@ -516,7 +531,7 @@
    "source": "Banque mondiale",
    "excerpt": "Fourniture et installation des systèmes Solaires Autonome (SSS) pour l'électrification des Centres de Santé et des Ecoles en quatre (04) lots — Chad Energy Access Scale Up Project — Invitation for Bids — GO — Request for Bids — R&eacute;publique du Tchad. Unit&eacute;-Travail -Progr&egrave;s \n Pr&eacute;ssidence de la r&eacute;publique\n Primature\n Ministere de l'Eau et de l'Energie\n Commission de Passation des March&eacute;s\n Projet d'Accroissement de l'Acc&egrave;s &agrave; l'&Eacute;nergie au Tchad \n Appel d&rsquo;Offres N&deg; : TD-CEAS-520614-GO-RFB\n Accord(s)-Cadre(s) pour Fournitures \n (Proc&eacute;dure Primaire d&rsquo;Acquisition &agrave; deux (2) Enveloppes) \n Agence d&rsquo;Acquisition : Cellule d'Ex&eacute;cution du Projet d'Accroissement de l'Acc&egrave;s &agrave; l'&Eacute;nergie\n au Tchad (CEP-MEE), agissant pour le compte du Minist&egrave;re de l'Eau et de l'&Eacute;nergie\n Pays : R&eacute;publique du Tchad\n Nom du Projet : Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo; &Eacute;nergie. (PAAET) au Tchad\n N&deg; Don : IDA D985-TD &ndash; P174495\n Titre: Accords-Cadres pour Fournitures installation et maintenance des syst&egrave;mes solaires autonomes (SSS) pour l&rsquo;&eacute;lectrification des centres de sant&eacute; et des &eacute;coles en quatre (04) lots\n AO N&deg; : TD-CEAS-520614-GO-RFB \n &Eacute;mis le : 21 octobre 2026 \n La R&eacute;publique du Tchad a re&ccedil;u un financement de la Banque mondiale pour financer le Projet d&rsqu",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "f3e9c199ec724fb5",
@@ -532,7 +547,7 @@
    "source": "Banque mondiale",
    "excerpt": "Étude de faisabilité et DAO pour les travaux de balisage des chenaux, de dragage des ponts hauts et élimination des plantes envahissantes — Chad Connectivity and Integration Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — PROJET DE CONNECTIVITE ET D&rsquo;INTEGRATION DUTCHAD \n Financement : Cr&eacute;dit IDA E4110-TD Agence fiduciaire : PCIT \n SOLLICITATION A MANIFESTATION D&rsquo;INTERET N&deg; 08/SG/PCIT/SPM/2026 \n Pour le Recrutement d'une firme charg&eacute;e de la r&eacute;alisation des &eacute;tudes techniques \n D&eacute;taill&eacute;es, &eacute;conomiques, environnementales et sociales, et la pr&eacute;paration du dossier \n D&rsquo;appel d'offre relatif aux travaux de balisage des chenaux navigables, \n De dragage des points hauts et d'&eacute;limination des plantes aquatiques \n Envahissantes dans la zone du projet (Bol, Bagasola et Mani), \n I. Contexte du Projet \n Le Gouvernement de la R&eacute;publique du Tchad a obtenu un financement de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) pour la mise en &oelig;uvre du Projet de Connectivit&eacute; et d&rsquo;Int&eacute;gration du Tchad (PCIT). L&rsquo;objectif du projet est d&rsquo;am&eacute;liorer la connectivit&eacute; multimodale et la logistique afin de soutenir le d&eacute;veloppement des cha&icirc;nes de valeur &agrave; fort potentiel &eacute;conomique dans le bassin du Lac Tchad.\n Dans le cadre de la composante relative au transport multimodal, le Gouvernemen",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "e253630c57056e2d",
@@ -547,7 +562,7 @@
    "source": "Alwihda Info",
    "excerpt": "La Société Tchadienne d’Électricité (TchadElec) lance un avis à manifestation d’intérêt pour le recrutement d’un cabinet ou d’une firme spécialisé dans la formation en préparation et certification CP3P, consacrée aux partenariats public-privé. Les candidatures sont attendues au plus tard le 23 octobre 2026 à 15h30. \n Dans le cadre de la deuxième phase du Projet d’Appui au Secteur de l’Énergie Électrique au Tchad (PASET 2) , financée grâce à un don du Groupe de la Banque africaine de développement , TchadElec souhaite renforcer les capacités de ses personnels ainsi que de cadres des ministères en charge de l’Énergie et du Plan dans le domaine des partenariats public-privé (PPP) .\n La mission confiée au prestataire portera sur l’organisation d’une formation de haut niveau préparant les participants à l’examen de certification CP3P – Certified Public-Private Partnership Professional , délivrée par APMG International, ainsi que sur leur accompagnement dans le processus d’inscription et de présentation à l’examen officiel.\n La formation devra notamment permettre aux bénéficiaires de mieux maîtriser le cadre conceptuel des PPP, l’analyse de faisabilité des projets, les méthodes d’évaluation de la valeur ajoutée, la structuration et la négociation des contrats, ainsi que la gestion des risques et des dimensions financières et juridiques des projets PPP.\n Les cabinets candidats doivent notamment être spécialisés dans la formation professionnelle et être accrédités par APMG Internatio",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "83e7d472a71d62d8",
@@ -563,7 +578,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d un consultant firme charge de la cartographie des chaines de valeur agricoles et halieutiques à forte croissance et capacité d exportations y compris les acteurs tel que les associations SME transporteurs petits commerçants et producteurs — Chad Connectivity and Integration Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — REPUBLIQUE DU TCHAD PRESIDENCE DE LAREPUBLIQUE \n PRIMATURE \n MINISTERE DES TRANSPORTS, DE L&rsquo;AVIATION CIVILE ET DE LA METEOROLOGIE NATIONALE \n SECRETARIAT GENERAL \n PROJET DE CONNECTIVITE ET D&rsquo;INTEGRATION DU TCHAD \n SERVICE PASSATION DES MARCHES \n Unit&eacute;- Travail-Progr&egrave;s -- \n PROJET DE CONNECTIVITE ET D&rsquo;INTEGRATION DUTCHAD \n Financement : Cr&eacute;dit IDA E4110-TD Agence fiduciaire : PCIT \n SOLLICITATION A MANIFESTATION D&rsquo;INTERET N&deg; 07 MTACMN/SG/PCIT/SPM/2026 \n Pour Recrutement d&rsquo;un Consultant/firme charg&eacute; de l&rsquo;identification, de la cartographie et de l&rsquo;analyse des cha&icirc;nes de valeur de l&rsquo;agribusiness dans la zone d&rsquo;intervention du projet \n 1. Contexte et justification \n Le Gouvernement de la R&eacute;publique du Tchad b&eacute;n&eacute;ficie d&rsquo;un financement de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) pour la mise en &oelig;uvre du Projet de Connectivit&eacute; et d&rsquo;Int&eacute;gration du Tchad (PCIT) et a l&rsquo;intention d&rsquo;utiliser une partie de ce financement pour effectuer les pa",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "3e93fce29761e204",
@@ -579,7 +594,7 @@
    "source": "Alwihda Info",
    "excerpt": "Le Projet d’Amélioration des Résultats d’Apprentissage de l’Éducation de Base (PARAEB) lance un Appel d’Offres National pour l’acquisition de tables-bancs, bureaux, chaises et armoires destinés à 14 écoles de la province du Borkou. Les offres sont attendues au plus tard le 27 octobre 2026 à 9h30. \n Le ministère de l’Éducation nationale, du Bilinguisme et de la Promotion civique, à travers le Projet d’Amélioration des Résultats d’Apprentissage de l’Éducation de Base (PARAEB) , a publié l’ Avis d’Appel d’Offres National n°19/MENBPC/SE/SG/DGPRMF/DPE/PARAEB/2026 relatif à la fourniture de mobilier scolaire.\n Financé à travers un don de l’ Association internationale de développement (IDA) , le marché porte sur la fourniture de 1 050 tables-bancs, 42 bureaux pour enseignants, 42 chaises pour enseignants, 14 bureaux de directeurs, 14 chaises de directeurs, 28 chaises visiteurs et 14 armoires métalliques , destinés à équiper 14 écoles de la province du Borkou .\n Le marché est réparti en deux lots de sept écoles chacun . Le premier concerne le département du Borkou, tandis que le second couvre les départements du Borkou Yala et de Kouba . Chaque lot prévoit notamment la fourniture de 525 tables-bancs, 21 bureaux et 21 chaises pour enseignants ainsi que différents équipements destinés aux directions des établissements.\n Les soumissionnaires intéressés peuvent retirer le dossier d’appel d’offres moyennant le paiement non remboursable de 75 000 FCFA auprès de la Coordination du PARAEB, a",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "cc4ef76b47f7b05e",
@@ -595,7 +610,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'une structure indépendante pour la vérification (AVI) des ventes et le contröle technique des systèmes solaires domestiques (SHS) équipements, solaires pour usages productifs et équipements de cuisson propre — Chad Energy Access Scale Up Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — REPUBLIQUE DU TCHAD\n PRESIDENCE DE LA REPUBLIQUE\n PRIMATURE\n MINISTERE DE L&rsquo;EAU ET DE L&rsquo;ENERGIE\n SECRETARIAT GENERAL\n COMMISSION DE PASSATION DES MARCHES \n Projet d&rsquo;accroissement de l&rsquo;acc&egrave;s a l&rsquo;Energie au Tchad \n Appel &agrave; manifestations d&rsquo;int&eacute;r&ecirc;t pour le recrutement d'une structure ind&eacute;pendante pour la v&eacute;rification (AVI) des ventes et le contr&ocirc;le technique des syst&egrave;mes solaires domestiques (SHS) &eacute;quipements solaires pour usages productifs et &eacute;quipements de cuisson propre \n N &deg; de r&eacute;f&eacute;rence : TD-CEAS--551048-CS-CQS \n PROJET D&rsquo;ACCROISSEMENT DE L&rsquo;ACC&Egrave;S &Agrave; L&rsquo;&Eacute;NERGIE AU TCHAD (PAAET) \n Services de Consultant : Recrutement d'une structure ind&eacute;pendante pour la v&eacute;rification (AVI) \n des ventes et le contr&ocirc;le technique des syst&egrave;mes solaires domestiques \n (SHS) &eacute;quipements solaires pour usages productifs et &eacute;quipements de\n cuisson propre\n N&deg; de Don : IDA &ndash; D985-TD \n N&deg; d&rsquo;identification du projet : P174495 \n La pr&eacute;sente sollicitatio",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "f51248e2175e1a08",
@@ -611,7 +626,7 @@
    "source": "Banque mondiale",
    "excerpt": "Fourniture des mobiliers scolaires et bureau au profit de 14 écoles dans la province de Borkou — CHAD Improving Learning Outcomes Project — Invitation for Bids — GO — Request for Bids — AVIS D&rsquo;APPEL D&rsquo;OFFRES NATIONAL \n N&deg;19/MENBPC/SE/SG/DGPRMF/DPE/PARAEB/2026 \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un don de l&rsquo;Association Internationale pour le D&eacute;veloppement (IDA) pour financer le Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB) et a l&rsquo;intention d&rsquo;utiliser une partie de ce don pour effectuer des paiements au titre du March&eacute; de Fourniture des table-bancs pour le compte dudit Projet en deux (2) lots.\n La Coordination de l&rsquo;Unit&eacute; de Gestion du Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB), sollicite des offres ferm&eacute;es de la part des soumissionnaires &eacute;ligibles et r&eacute;pondant aux qualifications requises pour fournir les mobiliers comprenant :\n 1 050 table-bancs, 42 bureaux-enseignants, 42 chaise-enseignants, 14 bureaux directeurs, 14 chaises directeurs, 28 chaises visiteurs et 14 armoires m&eacute;talliques pour directeur au profit de 14 &eacute;coles dans la province du Borkou repartis en deux (02) lots . \n Lots\n D&eacute;signation\n Unit&eacute;\n Quantit&eacute;\n Lot 1 : D&eacute;partement du BORKOU : 7 &eacute;coles\n Fourniture de tables-banc",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "a6c21e6bd30b7216",
@@ -628,7 +643,7 @@
    "source": "Banque mondiale",
    "excerpt": "Fourniture, Installation d’un système de gestion électronique des documents (GED) — Chad Digital Transformation Project — Invitation for Bids — GO — Request for Quotations — Section II - Lettre de Demande de Cotations\n Objet : Acquisition et Installation d&rsquo;un syst&egrave;me de gestion &eacute;lectronique des documents (GED) au profit du MTENDA \n Madame, Monsieur,\n Il est pr&eacute;vu dans le cadre de l&rsquo;ex&eacute;cution du projet cit&eacute; en r&eacute;f&eacute;rence de proc&eacute;der &agrave; la prestation de service d&eacute;sign&eacute;e ci-apr&egrave;s : Acquisition et Installation d&rsquo;un syst&egrave;me de gestion &eacute;lectronique des documents (GED) au profit du MTENDA ;\n A cet effet, vous trouverez ci-joint le bordereau descriptif quantitatif de ces &eacute;quipements que je vous demande de bien vouloir chiffrer et me le retourner au plus tard le 13 04 2026 &agrave; 10 HEURES Sous enveloppe cachet&eacute;e adress&eacute;e &agrave; l&rsquo;Acheteur avec la mention &laquo; Consultation restreinte &laquo; Demande de cotation relative &agrave; l&rsquo;acquisition et Installation d&rsquo;un syst&egrave;me de gestion &eacute;lectronique des documents (GED) au profit du MTENDA &raquo; \n Votre offre devra &ecirc;tre chiffr&eacute;e en Hors Taxes et accompagn&eacute;e du mod&egrave;le de lettre de march&eacute; sign&eacute; qui constituera le Contrat au cas ou votre offre serait retenue.\n Cette prestation sera livr&eacute;e au PATN (sise &agrave; Farcha) dans",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "acf01ba135fc08c5",
@@ -644,7 +659,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un auditeur Interne — Chad Connectivity and Integration Project — Request for Expression of Interest — CS — Individual Consultant Selection — REPUBLIQUE DU TCHAD \n --- *** --- \n PRESIDENCE DE LA REPUBLIQUE \n --- *** --- \n PRIMATURE \n --- *** --- \n MINISTERE DES TRANSPORTS, DE L&rsquo;AVIATION CIVILE ET DE LA METEOROLOGIE NATIONALE \n --- *** --- \n SECRETARIAT GENERAL \n --- *** --- \n COORDINATION DE PROJET DE CONNECTIVITE ET D&rsquo;INTEGRATION DU TCHAD \n --- *** --- \n SERVICE DE PASSATION DES MARCHES \n --- *** --- \n Unit&eacute; - Travail - Progr&egrave;s \n --\n --- *** ---\n --- *** ---\n --- *** ---\n --- *** ---\n --- *** ---\n --- *** ---\n --- *** ---\n PROJET DE CONNECTIVITE ET D&rsquo;INTEGRATION DUTCHAD \n Financement : Cr&eacute;dit IDA E4110-TD Agence fiduciaire : PCIT \n SOLLICITATION &Agrave; MANIFESTATION D&rsquo;INT&Eacute;R&Ecirc;T N&deg; 06 / MTACMN/SG/CPCIT/SPM/2026 \n POUR LE RECRUTEMENT D&rsquo;UN AUDITEUR INTERNE POUR LE COMPTE DU PCIT \n Le Gouvernement de la R&eacute;publique du Tchad a obtenu un financement de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) pour la mise en &oelig;uvre du Projet de Connectivit&eacute; et d&rsquo;Int&eacute;gration du Tchad (PCIT) et a l&rsquo;intention d&rsquo;utiliser une partie de ce financement pour effectuer les paiements au titre du contrat relatif au recrutement d&rsquo;un Consultant Individuel charg&eacute; d&rsquo;assurer les fonctions d&rsquo;Auditeur Interne du PCIT.\n La mission de l&rsquo;Aud",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "0764827c730e8b39",
@@ -661,7 +676,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un bureau de contrôle des travaux de construction dans la province du Kanem — CHAD Improving Learning Outcomes Project — Request for Expression of Interest — CS — Consultant Qualification  Selection — REPUBLIQUE DU TCHAD\n ***********\n MINISTERE DE L&rsquo;EDUCATION NATIONALE, DU BILINGUISME ET DE LA PROMOTION CIVIQUE\n ****************\n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE ET\n A LA PROMOTION CIVIQUE\n **********\n SECRETARIAT GENERAL\n **********\n DIRECTION GENERALE DE LA PLANIFICATION, DES RESSOURCES MATERIELLES ET FINANCIERES\n **********\n DIRECTION DES PROJETS EDUCATION\n **********\n PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE\n **********\n SERVICE DE PASSATION DES MARCHES\n **********\n N&deg;______/MENBPC/SE/SG/DGPRMF/DPE/PARAEB/2026\n UNITE -TRAVAIL &ndash; PROGRES\n *********\n &ndash; &ndash; \n N&rsquo;Djamena le,\n *********\n ********\n ********\n ********\n ********\n Le Coordonnateur National du PARAEB \n &agrave;\n Monsieur le Directeur G&eacute;n&eacute;ral du Bureau de Contr&ocirc;le \n ____________________________ t&eacute;l : ____________\n E-mail : ___________________________ &agrave; N'Djamena. \n Objet : Sollicitation &agrave; manifestations d&rsquo;int&eacute;r&ecirc;t pour la supervision\n et le contr&ocirc;le des travaux de construction dans la province du Kanem \n Monsieur le Directeur G&eacute;n&eacute;ral,\n Dans le cadre de la mise en &oelig;uvre du PARAEB, il est pr&eacute;vu la r&eacute;alisat",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "085c9037d08ea45f",
@@ -679,7 +694,7 @@
    "source": "Banque mondiale",
    "excerpt": "Chad MSME Development and Access to Finance — Chad MSME Development and Access to Finance — General Procurement Notice — R&Eacute;PUBLIQUE DU TCHAD \n PR&Eacute;SIDENCE DE LA R&Eacute;PUBLIQUE \n PRIMATURE \n MINIST&Egrave;RE DU COMMERCE ET DE l&rsquo;INDUSTRIE \n SECR&Eacute;TARIAT G&Eacute;N&Eacute;RAL \n PROJET DE DEVELOPPEMENT ET D&rsquo;ACCES AU FINANCEMENT DES MICRO, PETITES ET MOYENNES ENTREPRISES \n Unit&eacute; &ndash; Travail &ndash; Progr&egrave;s \n -- \n N&deg; ______/PR/PM/MCI/SG/PDAF-MPME \n AVIS G&Eacute;N&Eacute;RAL DE PASSATION DES MARCH&Eacute;S \n Nom du Pays : TCHAD \n Don IDA n&deg; : E-6060 \n Projet n&deg; : P507617 \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u aupr&egrave;s de la Banque mondiale un financement d&rsquo;un montant &eacute;quivalent &agrave; 100 000 000 $ USD pour le financement du Projet de D&eacute;veloppement et d'Acc&egrave;s au Financement des Micro, Petites et Moyennes Entreprises (PDAF-MPME). Il est pr&eacute;vu qu&rsquo;une partie des ressources de ce financement soit utilis&eacute;e pour couvrir les paiements relatifs aux march&eacute;s de fournitures, travaux, services autres que de consultants et services de consultants &agrave; acqu&eacute;rir dans le cadre de ce projet.\n Description du projet \n Le projet comprendra notamment les composantes suivantes :\n Composante 1 : Renforcement de l'environnement des affaires favorable \n L'objectif de cette composante est d'aider le gouvernement tchadien &agrave; entreprendre des r",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "d0af95f95cbc9c77",
@@ -694,7 +709,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un expert senior résident en gestion commerciale, recouvrement et protection des revenus chargé d’accompagner au quotidien la Direction Commerciale et du Recouvrement de TchadElec. — Chad Energy Access Scale Up Project — Request for Expression of Interest — CS — Individual Consultant Selection — DIRECTION GENERALE N&rsquo;Djam&eacute;na, le 14 septembre 2026 CELLULE D&rsquo;EX&Eacute;CUTION DE PROJETS \n PASSATION DES MARCHES \n N&deg; 011/TchadElec/DG/CEP/PM/2026 \n AVIS DE SOLLICITATION DE MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n S&Eacute;LECTION DE CONSULTANT INDIVIDUEL PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Recrutement d&rsquo;un consultant individuel, expert senior r&eacute;sident en gestion commerciale, recouvrement et protection des revenus, charg&eacute; d&rsquo;accompagner au quotidien la Direction Commerciale et du Recouvrement de TchadElec \n Pays : \n R&eacute;publique du Tchad\n Entit&eacute; : \n Cellule d&rsquo;Ex&eacute;cution des Projets de la Tchadienne d&rsquo;&Eacute;lectricit&eacute; (CEP&ndash;TchadElec)\n Projet : \n Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET)\n R&eacute;f&eacute;rence du projet : \n P174495 &ndash; Don IDA D985-TD\n La R&eacute;publique du Tchad a obtenu un financement de la Banque mondiale pour la mise en &oelig;uvre du Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET) et a l&rsquo;intention d&rsquo;utiliser une pa",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "aa8aef241c38c624",
@@ -710,7 +725,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un expert senior résident en production électrique chargé d’accompagner au quotidien la Direction de la Production de TchadElec. — Chad Energy Access Scale Up Project — Request for Expression of Interest — CS — Individual Consultant Selection — DIRECTION GENERALE N&rsquo;Djam&eacute;na, le 14 septembre 2026 \n CELLULE D&rsquo;EX&Eacute;CUTION DE PROJETS \n PASSATION DES MARCHES \n N&deg;014/TchadElec/DG/CEP /PM/2026 \n AVIS DE SOLLICITATION DE MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n S&Eacute;LECTION DE CONSULTANT INDIVIDUEL PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Recrutement d&rsquo;un consultant individuel, expert senior r&eacute;sident en production &eacute;lectrique, charg&eacute; d&rsquo;accompagner au quotidien la Direction de la Production de TchadElec \n Pays: \n R&eacute;publique du Tchad\n Entit&eacute;: \n Cellule d&rsquo;Ex&eacute;cution des Projets de la Tchadienne d&rsquo;&Eacute;lectricit&eacute; (CEP&ndash;TchadElec)\n Projet: \n Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET)\n R&eacute;f&eacute;rence du projet: \n P174495 &ndash; Don IDA D985-TD\n La R&eacute;publique du Tchad a obtenu un financement de la Banque mondiale pour la mise en &oelig;uvre du Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET) et a l&rsquo;intention d&rsquo;utiliser une partie de ce financement pour effectuer des paiements au titre du contrat relatif au recrutement d&rs",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "b69f2f7b08ebde03",
@@ -726,7 +741,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un expert senior résident en transport et distribution électrique chargé d’accompagner au quotidien la Direction Transport et Distribution de TchadElec. — Chad Energy Access Scale Up Project — Request for Expression of Interest — CS — Individual Consultant Selection — DIRECTION GENERALE N&rsquo;Djam&eacute;na, le 14 septembre 2026 \n CELLULE D&rsquo;EX&Eacute;CUTION DE PROJETS \n PASSATION DES MARCHES \n N&deg;013 /TchadElec/DG/CEP /PM/2026 \n AVIS DE SOLLICITATION DE MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n S&Eacute;LECTION DE CONSULTANT INDIVIDUEL PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Recrutement d&rsquo;un consultant individuel, expert senior r&eacute;sident en transport et distribution &eacute;lectrique, charg&eacute; d&rsquo;accompagner au quotidien la Direction du Transport et de la Distribution de TchadElec \n Pays: \n R&eacute;publique du Tchad\n Entit&eacute;: \n Cellule d&rsquo;Ex&eacute;cution des Projets de la Tchadienne d&rsquo;&Eacute;lectricit&eacute; (CEP&ndash;TchadElec)\n Projet: \n Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET)\n R&eacute;f&eacute;rence du projet: \n P174495 &ndash; Don IDA D985-TD\n La R&eacute;publique du Tchad a obtenu un financement de la Banque mondiale pour la mise en &oelig;uvre du Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET) et a l&rsquo;intention d&rsquo;utiliser une partie de ce financement pour effectuer des",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "fca1df9f6c2a3e43",
@@ -742,7 +757,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un expert senior résident en finances, comptabilité et gestion financière chargé d’accompagner au quotidien la Direction Financière et Comptable de TchadElec. — Chad Energy Access Scale Up Project — Request for Expression of Interest — CS — Individual Consultant Selection — DIRECTION GENERALE N&rsquo;Djam&eacute;na, le 14 septembre 2026 \n CELLULE D&rsquo;EX&Eacute;CUTION DE PROJETS \n PASSATION DES MARCHES \n N&deg; 015/TchadElec/DG/CEP /PM/2026 \n AVIS DE SOLLICITATION DE MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n S&Eacute;LECTION DE CONSULTANT INDIVIDUEL PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Recrutement d&rsquo;un consultant individuel, expert senior r&eacute;sident en finances, comptabilit&eacute; et gestion financi&egrave;re, charg&eacute; d&rsquo;accompagner au quotidien la Direction Financi&egrave;re et Comptable de TchadElec \n Pays: \n R&eacute;publique du Tchad\n Entitle: \n Cellule d&rsquo;Ex&eacute;cution des Projets de la Tchadienne d&rsquo;&Eacute;lectricit&eacute; (CEP&ndash;TchadElec)\n Projet: \n Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET)\n R&eacute;f&eacute;rence du projet: \n P174495 &ndash; Don IDA D985-TD\n La R&eacute;publique du Tchad a obtenu un financement de la Banque mondiale pour la mise en &oelig;uvre du Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET) et a l&rsquo;intention d&rsquo;utiliser une partie de ce financement pour ef",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "3d3a7fb335b32ea5",
@@ -757,7 +772,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un expert senior résident en ressources humaines, organisation et conduite du changement chargé d’accompagner au quotidien la Direction des Ressources Humaines de TchadElec. — Chad Energy Access Scale Up Project — Request for Expression of Interest — CS — Individual Consultant Selection — DIRECTION GENERALE N&rsquo;Djam&eacute;na, le 14 septembre 2026 \n CELLULE D&rsquo;EX&Eacute;CUTION DE PROJETS \n PASSATION DES MARCHES \n N&deg;012/TchadElec/DG/CEP /PM/2026 \n AVIS DE SOLLICITATION DE MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n S&Eacute;LECTION DE CONSULTANT INDIVIDUEL PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Recrutement d&rsquo;un consultant individuel, expert senior r&eacute;sident en ressources humaines, organisation et conduite du changement, charg&eacute; d&rsquo;accompagner au quotidien la Direction des Ressources Humaines de TchadElec \n Pays : \n R&eacute;publique du Tchad\n Entit&eacute; : \n Cellule d&rsquo;Ex&eacute;cution des Projets de la Tchadienne d&rsquo;&Eacute;lectricit&eacute; (CEP&ndash;TchadElec)\n Projet : \n Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET)\n R&eacute;f&eacute;rence du projet : \n P174495 &ndash; Don IDA D985-TD\n La R&eacute;publique du Tchad a obtenu un financement de la Banque mondiale pour la mise en &oelig;uvre du Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET) et a l&rsquo;intention d&rsquo;utiliser une partie de ce f",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "05f3dc74030766f2",
@@ -774,7 +789,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un consultant individuel chargé de l’étude d’intégration des énergies renouvelables variables et de l’analyse de la stabilité du réseau électrique. — Chad Energy Access Scale Up Project — Request for Expression of Interest — CS — Individual Consultant Selection — DIRECTION GENERALE N&rsquo;Djam&eacute;na, le 09 septembre 2026 \n CELLULE D&rsquo;EX&Eacute;CUTION DE PROJETS \n PASSATION DES MARCHES \n N&deg;010/TchadElec/DG/CEP /PM/2026 \n AVIS DE SOLLICITATION DE MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n S&Eacute;LECTION DE CONSULTANT INDIVIDUEL PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Recrutement d&rsquo;un consultant individuel charg&eacute; de l&rsquo;&eacute;tude des conditions d&rsquo;int&eacute;gration des &eacute;nergies renouvelables variables et de la stabilit&eacute; du r&eacute;seau &eacute;lectrique au Tchad \n Pays : R&eacute;publique du Tchad\n Entit&eacute; : Cellule d&rsquo;Ex&eacute;cution des Projets de la Soci&eacute;t&eacute; Nationale d&rsquo;&Eacute;lectricit&eacute; (CEP&ndash;SNE, devenue CEP&ndash;TchadElec) \n Projet : Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET)\n R&eacute;f&eacute;rence du projet : P174495 &ndash; Don IDA D985-TD\n La R&eacute;publique du Tchad a obtenu un financement de la Banque mondiale pour la mise en &oelig;uvre du Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET) et a l&rsquo;intention d&rsquo;utiliser une p",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "c48ff404252f8870",
@@ -789,7 +804,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un consultant individuel chargé de l’élaboration du Plan de développement du secteur électrique et de l’outil de planification de production à moindre coût. — Chad Energy Access Scale Up Project — Request for Expression of Interest — CS — Individual Consultant Selection — DIRECTION GENERALE N&rsquo;Djam&eacute;na, le 09 septembre 2026 \n CELLULE D&rsquo;EX&Eacute;CUTION DE PROJETS \n PASSATION DES MARCHES \n N&deg; 009/TchadElec/DG/CEP /PM/2026 \n AVIS DE SOLLICITATION DE MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n S&Eacute;LECTION DE CONSULTANT INDIVIDUEL PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Recrutement d&rsquo;un consultant individuel charg&eacute; de l&rsquo;&eacute;laboration du Plan de d&eacute;veloppement du secteur &eacute;lectrique et de l&rsquo;outil de planification de production &agrave; moindre co&ucirc;t \n Pays : R&eacute;publique du Tchad\n Entit&eacute; : Cellule d&rsquo;Ex&eacute;cution des Projets de la Soci&eacute;t&eacute; Nationale d&rsquo;&Eacute;lectricit&eacute; (CEP&ndash;SNE, devenue CEP&ndash;TchadElec) \n Projet : Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET)\n R&eacute;f&eacute;rence du projet : P174495 &ndash; Don IDA D985-TD\n La R&eacute;publique du Tchad a obtenu un financement de la Banque mondiale pour la mise en &oelig;uvre du Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET) et a l&rsquo;intention d&rsquo;utiliser une p",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "1fb036b3b434cabb",
@@ -805,7 +820,7 @@
    "source": "Banque mondiale",
    "excerpt": "Consultant pour l'élaboration du Manuel des subventions des micro-projets (volet individuels et coopératives et volet PPP) et du Manuel des plateformes d'innovation. — Chad Agribusiness and Rural Transformation Project — Request for Expression of Interest — CS — Individual Consultant Selection — APPEL A MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n (SERVICES DE CONSULTANT) \n SELECTION DE CONSULTANTS INDIVIDUELS \n N&deg; 10/2026/ProAGRI \n Pays : R&eacute;publique du TCHAD \n Num&eacute;ro du Don : E3170 \n ID du Projet : P179238 \n Projet : Projet d&rsquo;Agrobusiness et de Transformation Rurale Inclusive (ProAGRI). \n Intitul&eacute; de la Mission : Recrutement d'un consultant individuel pour l&rsquo;&eacute;laboration (i) du Manuel op&eacute;rationnel de s&eacute;lection et de subventionnement des Microprojets du ProAGRI &mdash; volet individus/coop&eacute;ratives et (ii) du Manuel op&eacute;rationnel des Plateformes d'Innovation pour la mise en place et le financement des plans d'action de 13 PI (5 PI-ma&iuml;s, 4 PI-arachide/s&eacute;same, 4 PI-poisson).\n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un financement de la Banque mondiale pour couvrir le co&ucirc;t du Projet d&rsquo;Agrobusiness et de Transformation Rurale Inclusive (ProAGRI) et a l&rsquo;intention d&rsquo;utiliser une partie de ce financement pour effectuer des paiements au titre du March&eacute; de recrutement d'un consultant individuel pour l&rsquo;&eacute;laboration (i) du Manuel op&eacute;r",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "9a6b7d7e077974a4",
@@ -821,7 +836,7 @@
    "source": "Banque mondiale",
    "excerpt": "Elaboration du manuel de subvention des grandes et petites alliances productives. — Chad Agribusiness and Rural Transformation Project — Request for Expression of Interest — CS — Individual Consultant Selection — APPEL A MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n (SERVICES DE CONSULTANT &ndash; SELECTION DE CONSULTANTS INDIVIDUELS) \n N&deg;08/2026/ProAGRI \n Pays : R&eacute;publique du TCHAD \n Num&eacute;ro du Don : E3170\n ID du Projet : P179238 \n Projet : Projet d&rsquo;Agrobusiness et de Transformation Rurale Inclusive (ProAGRI).\n Intitul&eacute; de la Mission : Recrutement d'un consultant individuel charg&eacute; de l'&eacute;laboration du manuel op&eacute;rationnel de s&eacute;lection et de financement des alliances productives du Projet ProAGRI. \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un financement de la Banque mondiale pour couvrir le co&ucirc;t du Projet d&rsquo;Agrobusiness et de Transformation Rurale Inclusive (ProAGRI) et a l&rsquo;intention d&rsquo;utiliser une partie de ce financement pour effectuer des paiements au titre du March&eacute; de Recrutement d'un consultant individuel charg&eacute; de l'&eacute;laboration du manuel op&eacute;rationnel de s&eacute;lection et de financement des alliances productives du Projet ProAGRI . Le projet s&rsquo;inscrit dans la Vision 2030 et le PND du Gouvernement du Tchad en vue d&rsquo;am&eacute;liorer la r&eacute;silience, la comp&eacute;titivit&eacute; et l&rsquo;inclusion des chaines de valeur ag",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "5919c394f5966d9c",
@@ -837,7 +852,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un consultant chargé d'étude d'inventaire de l'état de lieux des magasins de warrantage dans la zone du projet — Chad Agribusiness and Rural Transformation Project — Request for Expression of Interest — CS — Individual Consultant Selection — APPEL A MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n (SERVICES DE CONSULTANT) \n SELECTION DE CONSULTANTS INDIVIDUELS \n N&deg; 07/2026/ProAGRI \n Pays : R&eacute;publique du TCHAD \n Num&eacute;ro du Don : E3170 \n ID du Projet : P179238 \n Projet : Projet d&rsquo;Agrobusiness et de Transformation Rurale Inclusive (ProAGRI). \n Intitul&eacute; de la Mission : Recrutement d'un consultant individuel pour l'&eacute;tude d'inventaire, de cartographie et d'&eacute;tat des lieux des magasins de warrantage existants, et l'identification des besoins pour la r&eacute;habilitation et la construction de 50 magasins dans la zone du ProAGRI\n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un financement de la Banque mondiale pour couvrir le co&ucirc;t du Projet d&rsquo;Agrobusiness et de Transformation Rurale Inclusive (ProAGRI) et a l&rsquo;intention d&rsquo;utiliser une partie de ce financement pour effectuer des paiements au titre du March&eacute; de recrutement d'un consultant individuel pour l'&eacute;tude d'inventaire, de cartographie et d'&eacute;tat des lieux des magasins de warrantage existants, et l'identification des besoins pour la r&eacute;habilitation et la construction de 50 magasins dans la zone du Projet Agrobu",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "fc6152cd2c81b915",
@@ -853,7 +868,7 @@
    "source": "Banque mondiale",
    "excerpt": "Fournitures des mobiliers scolaires et de bureau au profit de 46 écoles dans la province du Kanem — CHAD Improving Learning Outcomes Project — Invitation for Bids — GO — Request for Bids — AVIS D&rsquo;APPEL D&rsquo;OFFRES NATIONAL \n N&deg;17/MENBPC/SE/SG/DGPRMF/DPE/PARAEB/2026 \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un don de l&rsquo;Association Internationale pour le D&eacute;veloppement (IDA) pour financer le Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB) et a l&rsquo;intention d&rsquo;utiliser une partie de ce don pour effectuer des paiements au titre du March&eacute; de Fourniture des table-bancs pour le compte dudit Projet en sept (07) lots .\n La Coordination de l&rsquo;Unit&eacute; de Gestion du Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB), sollicite des offres ferm&eacute;es de la part des soumissionnaires &eacute;ligibles et r&eacute;pondant aux qualifications requises pour fournir les mobiliers comprenant :\n 3 450 tables-bancs, 138 bureaux-enseignants, 138 chaises-enseignants, 46 bureaux directeurs, 46 chaises directeurs, 92 chaises visiteurs et 46 armoires m&eacute;talliques pour directeur au profit de 46 &eacute;coles dans la province du Kanem repartis en sept (07) lots . \n Lots\n D&eacute;signation\n Unit&eacute;\n Quantit&eacute;\n Lot 1 : D&eacute;partement du SUD KANEM (MONDO) : 7 &eacute;coles\n Fourni",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "a1bbb1a061e3b736",
@@ -868,7 +883,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'une ONG pour l'ingénierie sociale des investissements dans la zone Est — Chad Territorial Development and Resilience Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — REPUBLIQUE DU TCHAD UNITE-TRAVAIL-PROGRES \n ****************** \n PRESIDENCE DE LA REPUBLIQUE \n ****************** \n PRIMATURE \n ****************** \n MINISTERE DES FINANCES, DU BUDGET, \n DE L&rsquo;ECONOMIE, DU PLAN ET DE LA \n COOPERATION INTERNATIONALE \n ****************** \n SECRETERIAT GENERAL \n ****************** \n PROJET DE DEVELOPPEMENT TERRITORIAL ET DE \n RESILENCE AU TCHAD (RESICHAD) \n ****************** \n RESPOSABLE EN PASSATION DES MARCHES \n ****************** \n N&deg;____________/RESITCHAD/SPM/2026 N&rsquo;Djamena, le \n SOLLICITATION DE MANIFESTATIONS D&rsquo;INTERET \n SELECTION DE CONSULTANTS PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Recrutement d&rsquo;une ONG nationale pour l&rsquo;accompagnement social des investissements et le renforcement des capacit&eacute;s communautaires dans la zone Est du projet RESITCHAD. \n No de DON : IDA N&deg; E207 \n N&deg; de r&eacute;f&eacute;rence : TD-CHAD-RFSP-541713-CS-QCBS \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un financement sous forme de don de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) pour la mise en &oelig;uvre du Projet de D&eacute;veloppement Territorial et de R&eacute;silience au Tchad (RESITCHAD), et a l&rsquo;intention d&rsquo;utiliser une partie du montan",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "75f2ec3b9e11ded1",
@@ -884,7 +899,7 @@
    "source": "Alwihda Info",
    "excerpt": "Le ministère de la Production et de l’Industrialisation agricole, à travers le projet RENFORT financé par le FIDA, lance un avis à manifestation d’intérêt pour sélectionner un bureau ou cabinet spécialisé. La mission porte sur la caractérisation rapide des sols et l’élaboration de cartes d’aide à la décision dans les zones d’intervention du projet ILSA. \n Le Secrétariat général du ministère de la Production et de l’Industrialisation agricole invite les bureaux d’études qualifiés à manifester leur intérêt pour une mission consacrée à la caractérisation rapide des sols et à l’élaboration de cartes d’aide à la décision dans les zones d’intervention du projet ILSA .\n Cette prestation s’inscrit dans le cadre du Projet de Renforcement de l’Innovation dans l’Entrepreneuriat Agro-pastoral des Jeunes et Femmes du Tchad (RENFORT) , qui bénéficie d’un financement du Fonds international de développement agricole (FIDA).\n La mission, d’une durée estimée à 60 jours , devra permettre de produire des informations opérationnelles destinées à mieux orienter les interventions agroécologiques, les activités de démonstration ainsi que les stratégies de gestion durable de la fertilité des sols.\n Les cabinets intéressés devront notamment disposer de compétences dans les domaines de la cartographie et de l’analyse des sols, des systèmes d’information géographique (SIG), de la télédétection et/ou de l’agriculture numérique .\n La présélection des candidats reposera sur une grille de 100 points. La nat",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "54ad875a0968acad",
@@ -900,7 +915,7 @@
    "source": "Banque mondiale",
    "excerpt": "Fourniture des mobiliers scolaires et de bureau au profit de 21 écoles dans le Chari Baguirmi — CHAD Improving Learning Outcomes Project — Invitation for Bids — GO — Request for Bids — AVIS D&rsquo;APPEL D&rsquo;OFFRES NATIONAL \n N&deg;16/MENBPC/SE/SG/DGPRMF/DPE/PARAEB/2026 \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un don de l&rsquo;Association Internationale pour le D&eacute;veloppement (IDA) pour financer le Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB) et a l&rsquo;intention d&rsquo;utiliser une partie de ce don pour effectuer des paiements au titre du March&eacute; de Fourniture des table-bancs pour le compte dudit Projet en trois (03) lots.\n La Coordination de l&rsquo;Unit&eacute; de Gestion du Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB), sollicite des offres ferm&eacute;es de la part des soumissionnaires &eacute;ligibles et r&eacute;pondant aux qualifications requises pour fournir les mobiliers comprenant :\n 1575 table-bancs, 63 bureaux-enseignants, 63 chaise-enseignants, 21 bureaux directeurs, 21 chaises directeurs, 42chaises visiteurs et 21 armoires m&eacute;talliques pour directeur au profit de 21 &eacute;coles dans la province du Chari Baguirmi repartis en trois (03) lots . \n Lots\n D&eacute;signation\n Unit&eacute;\n Quantit&eacute;\n Lot 1 : D&eacute;partement de Baguirmi : 7 &eacute;coles\n Fourniture de t",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "6706ad67ff002677",
@@ -916,7 +931,7 @@
    "source": "Banque mondiale",
    "excerpt": "Fourniture des mobiliers scolaires et de bureau au profit de 23 écoles dans la province du Bahr Elghazal — CHAD Improving Learning Outcomes Project — Invitation for Bids — GO — Request for Bids — AVIS D&rsquo;APPEL D&rsquo;OFFRES NATIONAL \n N&deg;18/MENBPC/SE/SG/DGPRMF/DPE/PARAEB/2026 \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un don de l&rsquo;Association Internationale pour le D&eacute;veloppement (IDA) pour financer le Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB) et a l&rsquo;intention d&rsquo;utiliser une partie de ce don pour effectuer des paiements au titre du March&eacute; de Fourniture des table-bancs pour le compte dudit Projet en quatre (4) lots.\n La Coordination de l&rsquo;Unit&eacute; de Gestion du Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB), sollicite des offres ferm&eacute;es de la part des soumissionnaires &eacute;ligibles et r&eacute;pondant aux qualifications requises pour fournir les mobiliers comprenant :\n 1 725 table-bancs, 69 bureaux-enseignants, 69 chaise-enseignants, 23 bureaux directeurs, 23 chaises directeurs, 46 chaises visiteurs et 23 armoires m&eacute;talliques pour directeur au profit de 23 &eacute;coles dans la province du Bahr El Gazel repartis en quatre (04) lots . \n Lots\n D&eacute;signation\n Unit&eacute;\n Quantit&eacute;\n Lot 1 : D&eacute;partement du BARH EL GAZAL NORD : 6 &eacute",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "c3d857f3488f291c",
@@ -933,7 +948,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un opérateur pour le transfert monétaires mixte au profits de 130 200 bénéficiaires du PFSAP — Chad Adaptive and Productive Safety Nets Project — Invitation for Bids — NC — Request for Bids — R&eacute;publique du Tchad \n ************ \n Pr&eacute;mature \n ******* \n Minist&egrave;re de l&rsquo;Action Sociale, de la Solidarit&eacute; Nationale et des Affaires Humanitaires \n ********* \n Projet Filets Sociaux Adaptatifs et Productifs (PFSAP) \n ****** \n Unit&eacute; Travail Progr&egrave;s \n ************** \n N&rsquo;Djam&eacute;na, le 12 ao&ucirc;t 2026 \n Avis d&rsquo;appel d&rsquo;offre national N&deg; 002/PR/PM/MASSAH/SG/PFSAP/2026 \n Corps de services \n (Proc&eacute;dure &agrave; deux enveloppes) \n Ma&icirc;tre d&rsquo;Ouvrage : Minist&egrave;re de l&rsquo;Action Sociale, de la solidarit&eacute; Nationale et des Affaires Humanitaires\n R&eacute;mun&eacute;ration : TCHAD\n Projet : Projet des Filets Sociaux Adaptatif et productifs (PFSAP)\n Titre du March&eacute; : transfert mon&eacute;taire au profit de 130 200 m&eacute;nages r&eacute;fugi&eacute;s, communaut&eacute; d&rsquo;accueil et\n populations locales tr&egrave;s pauvres et vuln&eacute;rables dans les 09 provinces d&rsquo;intervention du PFSAP \n Pr&ecirc;t/Cr&eacute;dit/Don No : PFSAP-SUBVENTIONS ET-3500 ET TFC 5011\n Appel d&rsquo;Offres n&deg; : 002/PR/PM/MASSAH/SG/PFSAP/2026 \n Plan de Passation 2026. \n Emis le : 12 ao&ucirc;t 2026 \n Minist&egrave;re de l&rsquo;Action Sociale, de la Solidarit&eacute; Nationale et ",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "9126a6013bf196dd",
@@ -951,7 +966,7 @@
    "source": "Banque mondiale",
    "excerpt": "Acquisition des kits starlinks alimenté à l'energie solaire pour les 27 CAU — Chad Digital Transformation Project — Invitation for Bids — GO — Request for Bids — R&Eacute;PUBLIQUE DU TCHAD \n *********** \n PR&Eacute;SIDENCE DE LA R&Eacute;PUBLIQUE \n *********** \n PRIMATURE \n *********** \n MINIST&Egrave;RE DES T&Eacute;L&Eacute;COMMUNICATIONS, DE L&rsquo;&Eacute;CONOMIE NUM&Eacute;RIQUE ET DE LA DIGITALISATION DE L&rsquo;ADMINISTRATION \n *********** \n SECR&Eacute;TARIAT G&Eacute;N&Eacute;RAL \n *********** \n PROJET D&rsquo;APPUI &Agrave; LA TRANSFORMATION NUM&Eacute;RIQUE DU TCHAD (PATN) \n SERVICE DE PASSATION DES MARCHES \n Avis Sp&eacute;cifique d&rsquo;Appel d&rsquo;Offres (AA0) \n Appel d&rsquo;Offres pour Fournitures (Processus &agrave; deux enveloppes) \n Appel d&rsquo;Offres N&deg; 011 /PR/PM/MTEND/SE/SG/PATN/SPM/2026\n Projet : PROJET D&rsquo;APPUI &Agrave; LA TRANSFORMATION NUM&Eacute;RIQUE DU TCHAD (PATN)\n Acheteur : Unit&eacute; de Gestion du Projet d&rsquo;Appui &agrave; la Transformation Num&eacute;rique du Tchad\n R&eacute;mun&eacute;ration : R&eacute;publique du Tchad\n Intitul&eacute; du March&eacute; : Acquisition et mise en place des kits starlinks aliment&eacute;s &agrave; l&rsquo;&eacute;nergie solaires pour les 27 Centres d&rsquo;Accueil des Usagers (CAU) en 02 Lots : \n Lot 1 : Acquisition et mise en place d&rsquo;&Eacute;quipements solaires (panneaux photovolta&iuml;ques, structures de montage, convertisseurs hybrides, batteries LiFePO, accessoires )\n Lot 2 : Acq",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "baea96e8d3fae4c7",
@@ -969,7 +984,7 @@
    "source": "Banque mondiale",
    "excerpt": "Mise en place des LAN, des capacités énergétiques et raccordement des MDA aux Boucles Fibre Optique du réseau e-Gouv — Chad Digital Transformation Project — Invitation for Bids — GO — Request for Bids — REPUBLIQUE DU TCHAD\n PRESIDENCE DE LA REPUBLIQUE\n PRIMATURE\n MINISTERE DES TELECOMMUNICATIONS. DE L&ecirc;ECONOMIE NUMERIQUE ET DE LA DIGITALISATION\n SECRETARIAT GENERAL\n PROJET D'APPUI A LA TRANSFORMATION NUMERIQUE DU TCHAD (PATN)\n Avis Sp&eacute;cifique d&rsquo;Appel d&rsquo;Offres (AA0) \n Appel d&rsquo;Offres pour Fournitures \n (Processus &agrave; deux enveloppes) \n Appel d&rsquo;Offres n&deg; : 010/PR/PM/MTEND/SE/SG/PATN/SPM/2026 \n Projet : Projet d&rsquo;appui &agrave; la Transformation Num&eacute;rique \n Acheteur : Unit&eacute; de Gestion du Projet d&rsquo;Appui &agrave; la Transformation Num&eacute;rique du Tchad (PATN) \n Pays : R&Eacute;PUBLIQUE DU TCHAD \n Intitul&eacute; du March&eacute; : Mise en place des LAN, des capacit&eacute;s &eacute;nerg&eacute;tiques et raccordement des MDA aux Boucles Fibre Optique du r&eacute;seau e-Gouv \n Pr&ecirc;t/Cr&eacute;dit/don No : Don : IDA E-3740 TD \n Emis le : 10 /08 /2026 \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un financement de la Banque mondiale pour financer le Projet d&rsquo;Appui &agrave; la Transformation Num&eacute;rique du Tchad (PATN ), et a l&rsquo;intention d&rsquo;utiliser une partie de ce financement pour effectuer des paiements au titre du March&eacute; Mise en place des LAN, des capacit&ea",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "24bc2c9364ec1bb9",
@@ -985,7 +1000,7 @@
    "source": "Banque mondiale",
    "excerpt": "Prestation de service d'impression des livrets du préscolaire — CHAD Improving Learning Outcomes Project — Invitation for Bids — NC — Request for Bids — AVIS D&rsquo;APPEL D&rsquo;OFFRES NATIONAL \n N&deg;014/MENPC/SE/SG/DGPRMF/DPE/PARAEB/2026 \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un don de l&rsquo;Association Internationale pour le D&eacute;veloppement (IDA) pour financer le Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB) et a l&rsquo;intention d&rsquo;utiliser une partie de ce don pour effectuer des paiements au titre du March&eacute; d&rsquo;impression des manuels du pr&eacute;scolaire (en fran&ccedil;ais et en arabe) au profit de la petite enfance.\n Il s&rsquo;agit de :\n N&deg; \n Description des Fournitures \n Quantit&eacute; (Nb. D&rsquo;unit&eacute;s) \n Unit&eacute; \n 1\n Domaine Math&eacute;matique \n 18.000 \n Manuels \n 1.1\n Petite section \n Fran&ccedil;ais\n Arabe\n 5.000\n 1.000\n 1.2\n Moyenne section \n Fran&ccedil;ais\n Arabe\n 5.000\n 1.000\n 1.3\n Grande section \n Fran&ccedil;ais\n Arabe\n 5.000\n 1.000\n 2\n Domaine Eveil scientifique \n 18.000 \n Manuels \n Petite section \n Fran&ccedil;ais\n Arabe\n 5.000\n 1.000\n 2.2\n Moyenne section \n Fran&ccedil;ais\n Arabe\n 5.000\n 1.000\n 2.3\n Grande section \n Fran&ccedil;ais\n Arabe\n 5.000\n 1.000\n 3\n Domaine Graphique \n 18.000 \n Manuels \n 3.1\n Petite section \n Fran&ccedil;ais\n Arabe\n 5.000\n 1.000\n 3.2\n Moyenne section \n Fran&ccedil;ais\n Arabe\n 5.000\n 1.000\n",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "c269b9f54ae75ce8",
@@ -1003,7 +1018,7 @@
    "source": "Banque mondiale",
    "excerpt": "Les équipements de sécurités : -pare-feu(firewall); -Système de Prevention/détection d'Intrusion (IPS/IDS) ; -Sonde de Sécurité réseau(NDR-Network Detection and Reponse); -NAC (Network Access Control); Antivirus/Antimalware; -PLD(Data Lost Prevention). — Chad Digital Transformation Project — Invitation for Bids — GO — Request for Bids — R&Eacute;PUBLIQUE DU TCHAD\n PR&Eacute;SIDENCE DE LA R&Eacute;PUBLIQUE\n MINIST&Egrave;RE DES T&Eacute;L&Eacute;COMMUNICATIONS, DE L&rsquo;&Eacute;CONOMIE NUM&Eacute;RIQUE ET DE LA DIGITALISATION \n SECR&Eacute;TARIAT D&rsquo;&Eacute;TAT\n SECR&Eacute;TARIAT G&Eacute;N&Eacute;RAL\n PROJET D&rsquo;APPUI &Agrave; LA TRANSFORMATION NUM&Eacute;RIQUE DU TCHAD (PATN)\n PASSATION DES MARCHES\n Avis Sp&eacute;cifique d&rsquo;Appel d&rsquo;Offres (AAO)\n Appel d&rsquo;Offres pour Fournitures\n (Processus &agrave; deux enveloppes)\n Appel d&rsquo;offres n&deg; : 007/PWPM/MTENDA/SE/SG/PATN/SPM/2026\n Projet : Projet d&rsquo;appui &agrave; la Transformation Num&eacute;rique\n Acheteur : Unit&eacute; de Gestion du Projet d&rsquo;Appui &agrave; la Transformation Num&eacute;rique du Tchad (PATN)\n Pays : R&Eacute;PUBLIQUE DU TCHAD\n Intitul&eacute; du March&eacute; : L 'acquisition des &eacute;quipements de s&eacute;curit&eacute;s : -pare-feu (f&igrave;rewall) ; -\n Syst&egrave;me de Pr&eacute;vention/d&eacute;tection d&rsquo;Intrusion (IPS/IDS) ; -Sonde de S&eacute;curit&eacute; r&eacute;seau (NDRNetwork D&eacute;tection and R&eacute;ponse) ; -NAC (Contr&ocirc;le d&rsquo;",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "f736c43a132be1a0",
@@ -1019,7 +1034,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un bureau de contrôle des travaux de construction des écoles dans la province du Lac — CHAD Improving Learning Outcomes Project — Request for Expression of Interest — CS — Consultant Qualification  Selection — UNITE - TRAVAIL - PROGRES &ndash; &ndash; \n REPUBLIQUE DU TCHAD\n ***********\n PRESIDENCE DE LA REPUBLIQUE\n ***********\n PRIMATURE\n ***********\n MINISTERE DE L&rsquo;EDUCATION NATIONALE DU BILINGUISME ET\n DE LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE DU BILINGUISME\n ET A LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT GENERAL\n ***********\n DIRECTION GENERALE DE LA PLANIFICATION ET DES RESSOURCES\n ************ \n DIRECTION DES PROJETS EDUCATION\n ************\n PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE\n ************\n SERVICE DE PASSATION DES MARCHES \n *********\n ***********\n *********\n ********\n ********\n ********\n *******\n *******\n AVIS A MANIFESTATIONS D&rsquo;INTERET N&deg; 004 /2026 \n Services de Consultants \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE (PARAEB) - P 175803 \n N&deg; de Don IDA : E-180 \n D&eacute;signation de la Mission : Contr&ocirc;le de qualit&eacute; et suivi des Travaux de Construction des infrastructures scolaires dans les Provinces du : Moyen-chari, Mandoul, Salamat, Sila, Ouadda&iuml;, Batha, Hadjer-Lamis et du Lac.\n 1 . Le Gouvernement de la R&eacute;pu",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "ade95cc6da9354d8",
@@ -1035,7 +1050,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un bureau de contrôle des travaux de construction des écoles dans la province du Ouaddaï — CHAD Improving Learning Outcomes Project — Request for Expression of Interest — CS — Consultant Qualification  Selection — UNITE - TRAVAIL - PROGRES &ndash; &ndash; \n REPUBLIQUE DU TCHAD\n ***********\n PRESIDENCE DE LA REPUBLIQUE\n ***********\n PRIMATURE\n ***********\n MINISTERE DE L&rsquo;EDUCATION NATIONALE DU BILINGUISME ET\n DE LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE DU BILINGUISME\n ET A LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT GENERAL\n ***********\n DIRECTION GENERALE DE LA PLANIFICATION ET DES RESSOURCES\n ************ \n DIRECTION DES PROJETS EDUCATION\n ************\n PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE\n ************\n SERVICE DE PASSATION DES MARCHES \n *********\n ***********\n *********\n ********\n ********\n ********\n *******\n *******\n AVIS A MANIFESTATIONS D&rsquo;INTERET N&deg; 004 /2026 \n Services de Consultants \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE (PARAEB) - P 175803 \n N&deg; de Don IDA : E-180 \n D&eacute;signation de la Mission : Contr&ocirc;le de qualit&eacute; et suivi des Travaux de Construction des infrastructures scolaires dans les Provinces du : Moyen-chari, Mandoul, Salamat, Sila, Ouadda&iuml;, Batha, Hadjer-Lamis et du Lac.\n 1 . Le Gouvernement de la R&eacut",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "2d6e37a3e7431219",
@@ -1051,7 +1066,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un bureau de contrôle de qualité des travaux de construction des écoles dans la province du Moyen Chari — CHAD Improving Learning Outcomes Project — Request for Expression of Interest — CS — Consultant Qualification  Selection — UNITE - TRAVAIL - PROGRES &ndash; &ndash; \n REPUBLIQUE DU TCHAD\n ***********\n PRESIDENCE DE LA REPUBLIQUE\n ***********\n PRIMATURE\n ***********\n MINISTERE DE L&rsquo;EDUCATION NATIONALE DU BILINGUISME ET\n DE LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE DU BILINGUISME\n ET A LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT GENERAL\n ***********\n DIRECTION GENERALE DE LA PLANIFICATION ET DES RESSOURCES\n ************ \n DIRECTION DES PROJETS EDUCATION\n ************\n PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE\n ************\n SERVICE DE PASSATION DES MARCHES \n *********\n ***********\n *********\n ********\n ********\n ********\n *******\n *******\n AVIS A MANIFESTATIONS D&rsquo;INTERET N&deg; 004 /2026 \n Services de Consultants \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE (PARAEB) - P 175803 \n N&deg; de Don IDA : E-180 \n D&eacute;signation de la Mission : Contr&ocirc;le de qualit&eacute; et suivi des Travaux de Construction des infrastructures scolaires dans les Provinces du : Moyen-chari, Mandoul, Salamat, Sila, Ouadda&iuml;, Batha, Hadjer-Lamis et du Lac.\n 1 . Le Gouvernemen",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "c98d24f934885deb",
@@ -1067,7 +1082,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un bureau de contrôle des travaux de construction des écoles dans la province du Salamat — CHAD Improving Learning Outcomes Project — Request for Expression of Interest — CS — Consultant Qualification  Selection — UNITE - TRAVAIL - PROGRES &ndash; &ndash; \n REPUBLIQUE DU TCHAD\n ***********\n PRESIDENCE DE LA REPUBLIQUE\n ***********\n PRIMATURE\n ***********\n MINISTERE DE L&rsquo;EDUCATION NATIONALE DU BILINGUISME ET\n DE LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE DU BILINGUISME\n ET A LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT GENERAL\n ***********\n DIRECTION GENERALE DE LA PLANIFICATION ET DES RESSOURCES\n ************ \n DIRECTION DES PROJETS EDUCATION\n ************\n PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE\n ************\n SERVICE DE PASSATION DES MARCHES \n *********\n ***********\n *********\n ********\n ********\n ********\n *******\n *******\n AVIS A MANIFESTATIONS D&rsquo;INTERET N&deg; 004 /2026 \n Services de Consultants \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE (PARAEB) - P 175803 \n N&deg; de Don IDA : E-180 \n D&eacute;signation de la Mission : Contr&ocirc;le de qualit&eacute; et suivi des Travaux de Construction des infrastructures scolaires dans les Provinces du : Moyen-chari, Mandoul, Salamat, Sila, Ouadda&iuml;, Batha, Hadjer-Lamis et du Lac.\n 1 . Le Gouvernement de la R&eacut",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "c0b16876d5afc38b",
@@ -1083,7 +1098,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un bureau de contrôle des travaux de construction des écoles dans la province de Hadjer Lamis — CHAD Improving Learning Outcomes Project — Request for Expression of Interest — CS — Consultant Qualification  Selection — UNITE - TRAVAIL - PROGRES &ndash; &ndash; \n REPUBLIQUE DU TCHAD\n ***********\n PRESIDENCE DE LA REPUBLIQUE\n ***********\n PRIMATURE\n ***********\n MINISTERE DE L&rsquo;EDUCATION NATIONALE DU BILINGUISME ET\n DE LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE DU BILINGUISME\n ET A LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT GENERAL\n ***********\n DIRECTION GENERALE DE LA PLANIFICATION ET DES RESSOURCES\n ************ \n DIRECTION DES PROJETS EDUCATION\n ************\n PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE\n ************\n SERVICE DE PASSATION DES MARCHES \n *********\n ***********\n *********\n ********\n ********\n ********\n *******\n *******\n AVIS A MANIFESTATIONS D&rsquo;INTERET N&deg; 004 /2026 \n Services de Consultants \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE (PARAEB) - P 175803 \n N&deg; de Don IDA : E-180 \n D&eacute;signation de la Mission : Contr&ocirc;le de qualit&eacute; et suivi des Travaux de Construction des infrastructures scolaires dans les Provinces du : Moyen-chari, Mandoul, Salamat, Sila, Ouadda&iuml;, Batha, Hadjer-Lamis et du Lac.\n 1 . Le Gouvernement de la R&",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "1e7f8da611386102",
@@ -1099,7 +1114,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un bureau de contrôle de travaux de construction des écoles dans la province du Batha et du Chari Baguirmi — CHAD Improving Learning Outcomes Project — Request for Expression of Interest — CS — Consultant Qualification  Selection — UNITE - TRAVAIL - PROGRES &ndash; &ndash; \n REPUBLIQUE DU TCHAD\n ***********\n PRESIDENCE DE LA REPUBLIQUE\n ***********\n PRIMATURE\n ***********\n MINISTERE DE L&rsquo;EDUCATION NATIONALE DU BILINGUISME ET\n DE LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE DU BILINGUISME\n ET A LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT GENERAL\n ***********\n DIRECTION GENERALE DE LA PLANIFICATION ET DES RESSOURCES\n ************ \n DIRECTION DES PROJETS EDUCATION\n ************\n PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE\n ************\n SERVICE DE PASSATION DES MARCHES \n *********\n ***********\n *********\n ********\n ********\n ********\n *******\n *******\n AVIS A MANIFESTATIONS D&rsquo;INTERET N&deg; 004 /2026 \n Services de Consultants \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE (PARAEB) - P 175803 \n N&deg; de Don IDA : E-180 \n D&eacute;signation de la Mission : Contr&ocirc;le de qualit&eacute; et suivi des Travaux de Construction des infrastructures scolaires dans les Provinces du : Moyen-chari, Mandoul, Salamat, Sila, Ouadda&iuml;, Batha, Hadjer-Lamis et du Lac.\n 1 . Le Gouverne",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "979861cb499501c2",
@@ -1115,7 +1130,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un bureau de contrôle des travaux de construction des écoles dans la provine du Sila — CHAD Improving Learning Outcomes Project — Request for Expression of Interest — CS — Consultant Qualification  Selection — UNITE - TRAVAIL - PROGRES &ndash; &ndash; \n REPUBLIQUE DU TCHAD\n ***********\n PRESIDENCE DE LA REPUBLIQUE\n ***********\n PRIMATURE\n ***********\n MINISTERE DE L&rsquo;EDUCATION NATIONALE DU BILINGUISME ET\n DE LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE DU BILINGUISME\n ET A LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT GENERAL\n ***********\n DIRECTION GENERALE DE LA PLANIFICATION ET DES RESSOURCES\n ************ \n DIRECTION DES PROJETS EDUCATION\n ************\n PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE\n ************\n SERVICE DE PASSATION DES MARCHES \n *********\n ***********\n *********\n ********\n ********\n ********\n *******\n *******\n AVIS A MANIFESTATIONS D&rsquo;INTERET N&deg; 004 /2026 \n Services de Consultants \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE (PARAEB) - P 175803 \n N&deg; de Don IDA : E-180 \n D&eacute;signation de la Mission : Contr&ocirc;le de qualit&eacute; et suivi des Travaux de Construction des infrastructures scolaires dans les Provinces du : Moyen-chari, Mandoul, Salamat, Sila, Ouadda&iuml;, Batha, Hadjer-Lamis et du Lac.\n 1 . Le Gouvernement de la R&eacute;pu",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "d7b508261504ff41",
@@ -1131,7 +1146,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un bureau de contrôle de qualité des travaux de construction des écoles dans la province du Mandoul — CHAD Improving Learning Outcomes Project — Request for Expression of Interest — CS — Consultant Qualification  Selection — UNITE - TRAVAIL - PROGRES &ndash; &ndash; \n REPUBLIQUE DU TCHAD\n ***********\n PRESIDENCE DE LA REPUBLIQUE\n ***********\n PRIMATURE\n ***********\n MINISTERE DE L&rsquo;EDUCATION NATIONALE DU BILINGUISME ET\n DE LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE DU BILINGUISME\n ET A LA PROMOTION CIVIQUE\n ***********\n SECRETARIAT GENERAL\n ***********\n DIRECTION GENERALE DE LA PLANIFICATION ET DES RESSOURCES\n ************ \n DIRECTION DES PROJETS EDUCATION\n ************\n PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE\n ************\n SERVICE DE PASSATION DES MARCHES \n *********\n ***********\n *********\n ********\n ********\n ********\n *******\n *******\n AVIS A MANIFESTATIONS D&rsquo;INTERET N&deg; 004 /2026 \n Services de Consultants \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE (PARAEB) - P 175803 \n N&deg; de Don IDA : E-180 \n D&eacute;signation de la Mission : Contr&ocirc;le de qualit&eacute; et suivi des Travaux de Construction des infrastructures scolaires dans les Provinces du : Moyen-chari, Mandoul, Salamat, Sila, Ouadda&iuml;, Batha, Hadjer-Lamis et du Lac.\n 1 . Le Gouvernement de",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "171923bf932fc5ed",
@@ -1147,7 +1162,7 @@
    "source": "Banque mondiale",
    "excerpt": "Fourniture des mobiliers scolaires et de bureau au profit de 48 écoles dans la province du Logone occidental — CHAD Improving Learning Outcomes Project — Invitation for Bids — GO — Request for Bids — REPUBLIQUE DU TCHAD \n *********** \n MINISTERE DE L&rsquo;EDUCATION NATIONAL, DU BILINGUISME ET DE LA PROMOTION CIVIQUE \n *********** \n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE, AU BILINGUISME ET A LA PROMOTION CIVIQUE \n *********** \n SECRETARIAT GENERAL \n *********** \n DIRECTION GENERALE DE LA PLANIFICATION \n DES RESSOURCES, MATERIELLES ET FINANCIERES \n ************ \n DIRECTION DES PROJETS EDUCATION \n ************\n PROJET D&rsquo;AMELIORATION DES RESULTATS \n D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE \n (PARAEB) \n ***********\n SERVICE DE PASSATION DES MARCHES \n *********\n ********\n ********\n ********\n ******* \n ******* \n UNITE - TRAVAIL &ndash; PROGRES \n &ndash; &ndash; \n UNITE DE COORDINATION \n Du Projet d&rsquo;Am&eacute;lioration des R&eacute;sultats d&rsquo;Apprentissage de l&rsquo;Education de Base (PARAEB) \n APPEL D&rsquo;OFFRES NATIONAL \n N&deg; 15/MENBPC/SE/SG/DGPRMF/DPE/PARAEB/2026 \n Marche de Fournitures des Table-bancs au profit du PARAEB \n Nom de l&rsquo;Emprunteur \n Gouvernement de la R&eacute;publique du Tchad \n Num&eacute;ro du projet \n P175803 \n Financement \n DON IDA N&deg; E0180 \n Titre du march&eacute; \n Fourniture des table-bancs au profit de 48 &eacute;coles dans la province du Logone Occidental \n B&eacute;n&eacute;ficiaire du march&eacute",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "4ac1935740075c4c",
@@ -1163,7 +1178,7 @@
    "source": "Banque mondiale",
    "excerpt": "Réalisation des études pour la documentation des leçons et expériences de mise en œuvre du projet — Chad Adaptive and Productive Safety Nets Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — R&Eacute;PUBLIQUE DU TCHAD PR&Eacute;SIDENCE DE LA R&Eacute;PUBLIQUE PRIMATURE MINIST&Egrave;RE DE L&rsquo;ACTION SOCIALE, DE LA SOLIDARITE NATIONALE ET DES AFFAIRES HUMANITAIRES SECR&Eacute;TARIAT G&Eacute;N&Eacute;RAL PROJET DES FILETS SOCIAUX ADAPTATIFS ET PRODUCTIFS\n UNIT&Eacute;-TRAVAIL-PROGR&Egrave;S \n*********\n AVIS &Agrave; MANIFESTATION D&rsquo;INT&Eacute;R&Ecirc;T (AMI)\n Recrutement d&rsquo;un Consultant International pour l&rsquo;&eacute;valuation du processus des mesures productives, de la r&eacute;ponse aux chocs et des transferts mon&eacute;taires r&eacute;guliers du PARCA Financement : Banque Mondiale Num&eacute;ro d&rsquo;Identification du Projet : 502142 Num&eacute;ro du Don : PFSAP &ndash; Subvention ET-3500 et TFC 5011 Date : juillet 2026 1. Contexte Le Gouvernement de la R&eacute;publique du Tchad a obtenu un Don de la Banque mondiale destin&eacute; &agrave; financer le co&ucirc;t du Projet des Filets Sociaux Adaptatifs et Productifs (PFSAP) et a l&rsquo;intention d&rsquo;utiliser une partie des ressources accord&eacute;es au titre de ce Don pour financer le contrat de recrutement d&rsquo;un Consultant International pour l&rsquo;&eacute;valuer de la performance des diff&eacute;rents aspects d&rsquo;ex&eacute;cution des transferts mo",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "fc72d1396e1639dc",
@@ -1180,7 +1195,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’une Agence de communication pour la conception d’un microprogramme audio et visuel (images/illustrations) sur les exploitations, abus et harcèlement sexuel en milieu scolaire, au chantier et dans la communauté. — CHAD Improving Learning Outcomes Project — Invitation for Bids — NC — Request for Quotations — REPUBLIQUE DU TCHAD\n ***********\n MINISTERE DE L&rsquo;EDUCATION NATIONALE, DU\n BILINGUISME ET DE LA PROMOTION CIVIQUE\n ****************\n SECRETARIAT D&rsquo;ETAT A L&rsquo;EDUCATION NATIONALE ET\n A LA PROMOTION CIVIQUE\n **********\n SECRETARIAT GENERAL\n **********\n DIRECTION GENERALE DE LA PLANIFICATION, DES RESSOURCES MATERIELLES ET FINANCIERES\n **********\n DIRECTION DES PROJETS EDUCATION\n **********\n PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE\n **********\n SERVICE DE PASSATION DES MARCHES \n ***********\n UNITE -TRAVAIL &ndash; PROGRES\n *********\n &ndash; &ndash; \n *********\n ********\n ********\n ********\n ********\n AVIS A MANIFESTATIONS D&rsquo;INTERET N&deg;003/2026 \n Nom du Projet : PROJET D&rsquo;AMELIORATION DES RESULTATS D&rsquo;APPRENTISSAGE DE L&rsquo;EDUCATION DE BASE (PARAEB)\n Intitul&eacute; de l&rsquo;activit&eacute; : recrutement d&rsquo;une agence de communication pour la conception d&rsquo;un microprogramme audio et visuel (images/illustrations) sur les exploitations, abus et harc&egrave;lement sexuel ET REALISATIONS DU PARAEB.\n Don IDA Num&eacute;ro : E-180\n Identification du Projet : P175803\n Le ",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "5c8a6606e75c1dee",
@@ -1195,7 +1210,7 @@
    "source": "Banque mondiale",
    "excerpt": "RECRUTEMENT D'UN CONSULTANT CHARGE DE L’AUDIT EXTERNE DES ETATS FINANCIERS DU PROJET DE CONNECTIVITE ET D’INTEGRATION DU TCHAD (PCIT) — Chad Connectivity and Integration Project — Request for Expression of Interest — CS — Least Cost Selection — REPUBLIQUE DU TCHAD \n --- *** --- \n PRESIDENCE DE LA REPUBLIQUE \n --- *** --- \n PRIMATURE \n --- *** --- \n MINISTERE DES INFRASTRUCTURES, DU \n DESENCLAVEMENT ET DE L&rsquo;ENTRETIEN ROUTIER \n --- *** --- \n SECRETARIAT D&rsquo;ETAT \n --- *** --- \n SECRETARIAT GENERAL \n --- *** --- \n COORDINATION DE PROJET DE CONNECTIVITE ET D&rsquo;INTEGRATION DU TCHAD \n --- *** --- \n SERVICE DE PASSATION DES MARCHES \n --- *** --- \n N&deg; /MIDER/SE/SG/CPCIT/SPM/2026 \n Unit&eacute; - Travail - Progr&egrave;s \n --\n --- *** ---\n --- *** ---\n --- *** ---\n --- *** ---\n --- *** ---\n --- *** ---\n --- *** ---\n PROJET DE CONNECTIVITE ET D&rsquo;INTEGRATION DUTCHAD \n Financement : Cr&eacute;dit IDA E4110-TD Agence fiduciaire : PCIT \n SOLLICITATION A MANIFESTATION D&rsquo;INTERET N&deg;_________/MIDER/SE/SG/PCIT/SPM/2026 \n Pour le recrutement d&rsquo;un Auditeur des Etats Financiers \n Le Gouvernement de la R&eacute;publique du Tchad a obtenu un financement de l&rsquo; Association Internationale de D&eacute;veloppement (IDA) pour le d&eacute;veloppement du Projet d&rsquo;Int&eacute;gration et de Connectivit&eacute; du Corridor Tchad (PCIT) . L&rsquo;objectif du projet est d&rsquo;am&eacute;liorer la connectivit&eacute; multimodale et la logistique afin de soutenir ",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "97824dea3fda200a",
@@ -1211,7 +1226,7 @@
    "source": "Banque mondiale",
    "excerpt": "Sélection d’un consultant individuel chargé d’une l’étude visant à évaluer les besoins des utilisateurs en matière d’information réglementaire en vue de la création d’une plateforme digitale d’information dédiée aux entrepreneurs et investisseurs — Chad MSME Development and Access To Finance Project — Request for Expression of Interest — CS — Individual Consultant Selection — SOLLICITATION DE MANIFESTATIONS D&rsquo;INTERET \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET DE DEVELOPPEMENT ET D&rsquo;ACCES AU FINANCEMENT DES MICROS PETITES ET MOYENNES ENTREPRISES AU TCHAD \n RECRUTEMENT D&rsquo;UN CONSULTANT INDIVIDUEL CHARGE DE L&rsquo;ETUDE VISANT A EVALUER LES BESOINS DES UTILISATEURS EN MATIERE D&rsquo;INFORMATION REGLEMENTAIRE EN VUE DE LA CREATION D&rsquo;UNE PLATEFORME DIGITALE D&rsquo;INFORMATION DEDIEE AUX ENTREPRENEURS ET INVESTISSEURS .\n N&deg; de Don : Don IDA-E6040-TD \n No. de r&eacute;f&eacute;rence : Projet MPME- P182134. \n Le Gouvernement de la R&eacute;publique du Tchad, avec l&rsquo;appui financier de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) du Groupe de la Banque mondiale, &agrave; travers le Projet d&rsquo;harmonisation et d&rsquo;am&eacute;lioration des statistiques en Afrique de l&rsquo;Ouest et du Centre (PHASOC), ayant abrit&eacute; le fonds de pr&eacute;paration du Projet de D&eacute;veloppement et d&rsquo;Acc&egrave;s au Financement des Micro, Petites et Moyennes Entreprises (MPME), a l&rsquo;intention d&rsquo;utiliser une partie d",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "19eb60c052888aaf",
@@ -1226,7 +1241,7 @@
    "source": "Banque mondiale",
    "excerpt": "Sélection d'un consultant individuel pour l'étude visant à élaborer des propositions de révision de la structure institutionnelle des réformes du climat d'investissement — Chad MSME Development and Access To Finance Project — Request for Expression of Interest — CS — Individual Consultant Selection — SOLLICITATION DE MANIFESTATIONS D&rsquo;INTERET \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET DE DEVELOPPEMENT ET D&rsquo;ACCES AU FINANCEMENT DES MICROS PETITES ET MOYENNES ENTREPRISES AU TCHAD \n SELECTION D&rsquo;UN CONSULTANT INDIVIDUEL CHARGE D&rsquo;ELABORER DES PROPOSITIONS DE REVISION DU DISPOSITIF INSTITUTIONNEL DES REFORMES DU CLIMAT DES INVESTISSEMENTS \n N&deg; de Don : Don IDA-E6040-TD \n No. de r&eacute;f&eacute;rence : Projet MPME- P182134. \n Le Gouvernement de la R&eacute;publique du Tchad, avec l&rsquo;appui financier de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) du Groupe de la Banque mondiale &agrave; travers le Projet d&rsquo;harmonisation et d&rsquo;am&eacute;lioration des statistiques en Afrique de l&rsquo;Ouest et du Centre (PHASOC) ayant abrit&eacute; le fonds de pr&eacute;paration du Projet de D&eacute;veloppement et d&rsquo;Acc&egrave;s au Financement des Micro, Petites et Moyennes Entreprises (MPME), et a l&rsquo;intention d&rsquo;utiliser une partie du montant de ce don pour effectuer les paiements au titre du contrat suivant : S&eacute;lection d&rsquo;un consultant individuel charg&eacute; d&rsquo;&eacute;laborer des propositions d",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "b16337bf61a6af52",
@@ -1242,7 +1257,7 @@
    "source": "Banque mondiale",
    "excerpt": "Achat des véhicules pour MASSAH, CNARR et SISAAP — Chad Adaptive and Productive Safety Nets Project — Invitation for Bids — GO — Request for Bids — R&eacute;publique du Tchad \n ************** \n Primature \n ******* \n Minist&egrave;re de l&rsquo;Action Sociale, de la Solidarit&eacute; Nationale et des Affaires Humanitaires \n ********* \n Projet Filets Sociaux Adaptatifs et Productifs (PFSAP) \n ****** \n Unit&eacute; Travail Progr&egrave;s **************** \n N&rsquo;Djam&eacute;na, le 13 Juillet 2026 \n Avis d&rsquo;Appel d&rsquo;Offres \n Pays : TCHAD\n Nom du Projet : Projet Filets Sociaux Adaptatifs et Productifs (PFSAP)\n Num&eacute;ro du Cr&eacute;dit : PFSAP&ndash;Subvention ET-350 et TFC 50111\n Num&eacute;ro d&rsquo;Identification du Projet : 502142\n Num&eacute;ro du Cr&eacute;dit : PFSAP &ndash; Subvention ET-350 et TFC 50111\n Intitul&eacute; du March&eacute; : Acquisition des v&eacute;hicules par le PFSAP au profit des partenaires de mise en &oelig;uvre.\n R&eacute;f&eacute;rence DAO No : 001/MASSAH/SG/PFSAP/2025\n Minist&egrave;re de l&rsquo;Action Sociale, de la Solidarit&eacute; Nationale et des Affaires Humanitaires a re&ccedil;u un Don de la Banque Mondiale pour financer le Projet Filets Sociaux Adaptatifs et Productifs (PFSAP) et a l&rsquo;intention d&rsquo;utiliser une partie de ce Don pour effectuer des paiements au titre du March&eacute; d&rsquo;acquisition des v&eacute;hicules au profit CNARR, SISAAP et MASSAH . \n Le Projet Filets Sociaux Adaptatifs et Productifs (PFS",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "27f637010bbf25c1",
@@ -1259,7 +1274,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un cabinet chargé du diagnostic du cadre opérationnel des tribunaux de commerce et d’évaluer la nécessité d’actualiser le cadre législatif et le code de procédure commerciale — Chad MSME Development and Access To Finance Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — SOLLICITATION DE MANIFESTATIONS D&rsquo;INTERET \n NOM DU PAYS : TCHAD \n NOM DU PROJET : PROJET DE DEVELOPPEMENT ET D&rsquo;ACCES AU FINANCEMENT DES MICROS PETITES ET MOYENNES ENTREPRISES AU TCHAD. \n SELECTION D&rsquo;UN CONSULTANT CHARGE DU DIAGNOSTIC DU CADRE OPERATIONNEL DES TRIBUNAUX DE COMMERCE ET EVALUATION DE LA NECESSITE DE MISE A JOUR DU CADRE LEGISLATIF ET DU CODE DE PROCEDURE CIVILE, COMMERCIALE ET SOCIALE. \n N&deg; de Don : Don IDA-E6040-TD \n No. de r&eacute;f&eacute;rence : Projet MPME- P182134. \n Le Gouvernement de la R&eacute;publique du Tchad, avec l&rsquo;appui financier de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) du Groupe de la Banque mondiale &agrave; travers le Projet d&rsquo;harmonisation et d&rsquo;am&eacute;lioration des statistiques en Afrique de l&rsquo;Ouest et du Centre (PHASOC) ayant abrit&eacute; le fonds de pr&eacute;paration du Projet de D&eacute;veloppement et d&rsquo;Acc&egrave;s au Financement des Micro, Petites et Moyennes Entreprises (MPME), et a l&rsquo;intention d&rsquo;utiliser une partie du montant de ce don pour effectuer les paiements au titre du contrat suivant : S&eacute;lection d&rsquo;un con",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "74057005bfbb9c10",
@@ -1276,7 +1291,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un cabinet chargé de l’évaluation et de proposer une nouvelle architecture du processus d’enregistrement des entreprises et d’octroi de licences — Chad MSME Development and Access To Finance Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — SOLLICITATION DE MANIFESTATIONS D&rsquo;INTERET \n NOM DU PAYS : TCHAD No. de r&eacute;f&eacute;rence : Projet MPME- P182134. \n NOM DU PROJET : PROJET DE DEVELOPPEMENT ET D&rsquo;ACCES AU FINANCEMENT DES MICROS PETITES ET MOYENNES ENTREPRISES AU TCHAD \n RECRUTEMENT D&rsquo;UN CONSULTANT POUR L&rsquo;EVALUATION ET LA REFONTE DE L&rsquo;ARCHITECTURE REGLEMENTAIRE, PROCEDURALE ET OPERATIONNELLE DU CYCLE DE VIE DES ENTREPRISES (IMMATRICULATION, MODIFICATIONS, RADIATIONS ET ACCES A L&rsquo;INFORMATION) AU GUICHET UNIQUE DE CREATION D&rsquo;ENTREPRISES (GUCE) .\n Le Gouvernement de la R&eacute;publique du Tchad, avec l&rsquo;appui financier de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) du Groupe de la Banque mondiale &agrave; travers le Projet d&rsquo;harmonisation et d&rsquo;am&eacute;lioration des statistiques en Afrique de l&rsquo;Ouest et du Centre (PHASOC) ayant abrit&eacute; le fonds de pr&eacute;paration du Projet de D&eacute;veloppement et d&rsquo;Acc&egrave;s au Financement des Micro, Petites et Moyennes Entreprises (MPME), et a l&rsquo;intention d&rsquo;utiliser une partie du montant de ce don pour effectuer les paiements au titre du contrat suivant : Recrutement d&",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "2113c91a59ed4538",
@@ -1291,7 +1306,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un consultant individuel chargé de l’élaboration de la Stratégie nationale d’électrification du Tchad. — Chad Energy Access Scale Up Project — Request for Expression of Interest — CS — Individual Consultant Selection — DIRECTION GENERALE N&rsquo;Djam&eacute;na, le 07 Juillet 2026 \n CELLULE D&rsquo;EX&Eacute;CUTION DE PROJETS \n PASSATION DES MARCHES \n N&deg;008 /TchadElec/DG/CEP/PM/2026 \n AVIS DE SOLLICITATION DE MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n S&Eacute;LECTION DE CONSULTANT INDIVIDUEL PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Recrutement d&rsquo;un consultant individuel charg&eacute; de l&rsquo;&eacute;laboration de la Strat&eacute;gie Nationale d&rsquo;&Eacute;lectrification du Tchad \n Pays : R&eacute;publique du Tchad\n Entit&eacute; : Cellule d&rsquo;Ex&eacute;cution des Projets de la Soci&eacute;t&eacute; Nationale d&rsquo;&Eacute;lectricit&eacute; (CEP&ndash;SNE, devenue CEP-TchadElec) \n Projet : Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET)\n R&eacute;f&eacute;rence du projet : P174495 &ndash; Don IDA D985-TD\n La R&eacute;publique du Tchad a obtenu un financement de la Banque mondiale pour la mise en &oelig;uvre du Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET), et a l&rsquo;intention d&rsquo;utiliser une partie de ce financement pour effectuer des paiements au titre du contrat relatif au recrutement d&rsquo;un consultant individuel ",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "2937009093528a0c",
@@ -1307,7 +1322,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un consultant individuel chargé de l’évaluation des options d’engagement du secteur privé dans le secteur électrique et auprès de TchadElec — Chad Energy Access Scale Up Project — Request for Expression of Interest — CS — Individual Consultant Selection — DIRECTION GENERALE N&rsquo;Djam&eacute;na, le 07 Juillet 2026\n CELLULE D&rsquo;EX&Eacute;CUTION DE PROJETS \n PASSATION DES MARCHES \n N&deg;007 /TchadElec/DG/CEP /PM/2026 \n AVIS DE SOLLICITATION DE MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T \n S&Eacute;LECTION DE CONSULTANT INDIVIDUEL PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Recrutement d&rsquo;un consultant charg&eacute; de l&rsquo;&eacute;valuation des options de participation du secteur priv&eacute; dans l&rsquo;exploitation, la gestion et le d&eacute;veloppement des syst&egrave;mes &eacute;lectriques de TchadElec dans les 12 villes secondaires \n Pays : R&eacute;publique du Tchad\n Entit&eacute; : Cellule d&rsquo;Ex&eacute;cution des Projets de la Soci&eacute;t&eacute; Nationale d&rsquo;&Eacute;lectricit&eacute;\n (CEP&ndash;SNE, devenue CEP&ndash;TchadElec) \n Projet : Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET)\n R&eacute;f&eacute;rence du projet : P174495 &ndash; Don IDA D985-TD\n La R&eacute;publique du Tchad a obtenu un financement de la Banque mondiale pour la mise en &oelig;uvre du Projet d&rsquo;Accroissement de l&rsquo;Acc&egrave;s &agrave; l&rsquo;&Eacute;nergie au Tchad (PAAET), et a l&rsquo;i",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "d7e512f84fb6d1d8",
@@ -1323,7 +1338,7 @@
    "source": "Banque mondiale",
    "excerpt": "Acquisition d'un véhicule PRADO et 11 hilux double cabine — Chad Adaptive and Productive Safety Nets Project — Invitation for Bids — GO — Request for Bids — R&eacute;publique du Tchad \n ************** \n Primature \n ******* \n Minist&egrave;re de l&rsquo;Action Sociale et de la Solidarit&eacute; Internationale \n ********* \n Projet Filets Sociaux Adaptatifs et Productifs (PFSAP) \n ****** \n Unit&eacute; Travail Progr&egrave;s \n **************** \n N&rsquo;Djam&eacute;na, le 06 0ct 2025 \n Avis d&rsquo;Appel d&rsquo;Offres \n Pays : TCHAD\n Nom du Projet : Projet Filets Sociaux Adaptatifs et Productifs (PFSAP)\n Num&eacute;ro du Cr&eacute;dit : PFSAP&ndash;Subvention ET-350 et TFC 50111\n Num&eacute;ro d&rsquo;Identification du Projet : 502142\n Num&eacute;ro du Cr&eacute;dit : PFSAP &ndash; Subvention ET-350 et TFC 50111\n Intitul&eacute; du March&eacute; : Acquisition des v&eacute;hicules au profit du Projet Filets Sociaux Adaptatifs et Productifs (PFSAP)\n R&eacute;f&eacute;rence DAO No : 001/MASSAH/SG/PFSAP/2025\n 2 \n minist&egrave;re de l&rsquo;Action Sociale et de la Solidarit&eacute; Internationale &agrave; travers le Projet Filets Sociaux Adaptatifs et Productifs (PFSAP) a re&ccedil;u un financement de la Banque Mondiale pour financer le Projet Filets Sociaux Adaptatifs et Productifs (PFSAP) et a l&rsquo;intention d&rsquo;utiliser une partie de ce Don pour effectuer des paiements au titre du March&eacute; portant sur l&rsquo;acquisition des v&eacute;hicules au profit du (PFSAP). \n L",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "2f61c536fae0396c",
@@ -1339,7 +1354,7 @@
    "source": "Banque mondiale",
    "excerpt": "Travaux de construction de tronçon de la route Liwa-Rig Rig, caniveaux et francissements et réhabilitation des infrastructures sociales. — Chad Connectivity and Integration Project — Invitation for Bids — CW — Request for Bids — REPUBLIQUE DU TCHAD \n --- *** --- \n PRESIDENCE DE LA REPUBLIQUE \n --- *** --- \n PRIMATURE \n --- *** --- \n MINISTERE DES INFRASTRUCTURES, DU DESENCLAVEMENT ET DE L&rsquo;ENTRETIEN ROUTIER \n --- *** --- \n SECRETARIAT D&rsquo;ETAT \n --- *** --- \n SECRETARIAT GENERAL \n --- *** --- \n COORDINATION DU PROJET DE CONNECTIVITE ET D&rsquo;INTEGRATION DU TCHAD \n --- *** --- \n SERVICE DE PASSATION DES MARCHES \n UNITE - TRAVAIL - PROGRES \n --\n --- *** --- \n --- *** --- \n --- *** --- \n --- *** --- \n --- *** --- \n --- *** --- \n --- *** --- \n PROJET DE CONNECTIVITE ET D&rsquo;INTEGRATION DUTCHAD \n Financement : Cr&eacute;dit IDA E4110-TD Agence fiduciaire : PCIT \n AVIS SPECIFIQUE D&rsquo;APPEL D&rsquo;OFFRES INTERNATIONAL OUVERT \n Ma&icirc;tre d&rsquo;Ouvrage : Minist&egrave;re des Infrastructures, du D&eacute;senclavement et de l&rsquo;Entretien Routier\n Projet : Projet de Connectivit&eacute; et d&rsquo;Int&eacute;gration du Tchad \n R&eacute;f&eacute;rence : Don n&deg;E4110-TD\n Titre du March&eacute; : Travaux de construction de la route Liwa-Rig Rig en deux tranches (ferme et conditionnelle)\n R&eacute;f&eacute;rence de l&rsquo;ASAOIO : __________/MIDER/SE/SG/CPCIT/SPM/2026 relatif aux Travaux de construction de la route Liwa-Rig Rig en deux tranches (ferme et condit",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "548fd7481655de53",
@@ -1355,7 +1370,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d'un cabinet pour le suivi et contrôle des travaux d'infrastructures dans le Borkou et le Tibesti. — Chad Territorial Development and Resilience Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — REPUBLIQUE DU TCHAD UNITE-TRAVAIL-PROGRES \n ****************** \n PRESIDENCE DE LA REPUBLIQUE \n ****************** \n PRIMATURE \n ****************** \n MINISTERE DES FINANCES, DU BUDGET, \n DE L&rsquo;ECONOMIE, DU PLAN ET DE LA \n COOPERATION INTERNATIONALE \n ****************** \n SECRETARIAT GENERAL \n ****************** \n PROJET DE DEVELOPPEMENT TERRITORIAL ET DE \n RESILIENCE AU TCHAD (RESITCHAD) \n ****************** \n RESPONSABLE EN PASSATION DES MARCHES \n ****************** \n N&deg;____________/RESITCHAD/SPM/2026 N&rsquo;Djamena, le \n SOLLICITATION DE MANIFESTATIONS D&rsquo;INTERET \n SELECTION DE CONSULTANTS PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Suivi et contr&ocirc;le des travaux de construction d&rsquo;infrastructures du projet RESITCHAD dans les provinces du Borkou et du Tibesti. \n No de DON : IDA N&deg; E207 \n N&deg; de r&eacute;f&eacute;rence : TD-CHAD-RFSP-551585-CS-QCBS \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un financement sous forme de don de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) pour la mise en &oelig;uvre du Projet de D&eacute;veloppement Territorial et de R&eacute;silience au Tchad (RESITCHAD), et a l&rsquo;intention d&rsquo;utiliser une partie du montant de ce don pour ",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "3a4845e95726fbb9",
@@ -1371,7 +1386,7 @@
    "source": "Banque mondiale",
    "excerpt": "Recrutement d’un cabinet pour le suivi et contrôle des travaux d’infrastructures dans l'Ennedi Est et l'Ennedi Ouest — Chad Territorial Development and Resilience Project — Request for Expression of Interest — CS — Quality And Cost-Based Selection — REPUBLIQUE DU TCHAD UNITE-TRAVAIL-PROGRES \n ****************** \n PRESIDENCE DE LA REPUBLIQUE \n ****************** \n PRIMATURE \n ****************** \n MINISTERE DES FINANCES, DU BUDGET, \n DE L&rsquo;ECONOMIE, DU PLAN ET DE LA \n COOPERATION INTERNATIONALE \n ****************** \n SECRETARIAT GENERAL \n ****************** \n PROJET DE DEVELOPPEMENT TERRITORIAL ET DE \n RESILIENCE AU TCHAD (RESITCHAD) \n ****************** \n RESPONSABLE EN PASSATION DES MARCHES \n ****************** \n N&deg;____________/RESITCHAD/SPM/2026 N&rsquo;Djamena, le \n SOLLICITATION DE MANIFESTATIONS D&rsquo;INTERET \n SELECTION DE CONSULTANTS PAR LES EMPRUNTEURS DE LA BANQUE MONDIALE \n Suivi et contr&ocirc;le des travaux de construction d&rsquo;infrastructures du projet RESITCHAD dans les provinces de l&rsquo;Ennedi Est et de l&rsquo;Ennedi Ouest. \n No de DON : IDA N&deg; E207 \n N&deg; de r&eacute;f&eacute;rence : TD-CHAD-RFSP-552739-CS-QCBS \n Le Gouvernement de la R&eacute;publique du Tchad a re&ccedil;u un financement sous forme de don de l&rsquo;Association Internationale de D&eacute;veloppement (IDA) pour la mise en &oelig;uvre du Projet de D&eacute;veloppement Territorial et de R&eacute;silience au Tchad (RESITCHAD), et a l&rsquo;intention d&rsquo;utiliser une pa",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "e1dae3650f70085b",
@@ -1386,7 +1401,7 @@
    "source": "Alwihda Info",
    "excerpt": "Veuillez télécharger en pièce jointe, le fichier complet de l'Avis d'Appel à Manifestation d'Intérêt portant sur le recrutement d'un Auditeur Interne.  \n Avis 196 SD3C - Auditeur interne.pdf",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "88c989bf6733ad10",
@@ -1401,7 +1416,7 @@
    "source": "Alwihda Info",
    "excerpt": "Veuillez télécharger en pièce jointe, la version PDF de l'Avis d'appel d'offres pour l'acquisition de véhicules dans le cadre du Projet DEBACO. \n Avis Véhicules DEBACO.pdf",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "a0f70a66f314e45e",
@@ -1417,7 +1432,7 @@
    "source": "Alwihda Info",
    "excerpt": "Veuillez trouver en pièce jointe, l'Avis d'Appel d'Offres émis dans le cadre du Projet PASET 2 : \n Avis d'Appel d'Offres hybridation Moundou.pdf",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "c0e0cc9a90fe10e5",
@@ -1434,7 +1449,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "ANNONCE-Dans le cadre de la réhabilitation de l’Académie de Farcha à N’Djamena, sur financement du Fonds Projet FIFA Forward, la Fédération Tchadienne de Football Association (FTFA) lance un appel d’offres pour la fourniture, I’installation et la mise en service d’un terrain de football en gazon synthétique (nouvelle génération), incluant l’éclairage sportif et les aménagements connexes, […]\n L’article Réhabilitation de l&rsquo;Académie de Farcha : la FTFA lance un appel d&rsquo;offres pour la fourniture et l&rsquo;installation d&rsquo;un terrain de football en gazon synthétique, l&rsquo;éclairage et les installations connexes est apparu en premier sur Tchadinfos .",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "ea26a3deb515c4a2",
@@ -1449,7 +1464,7 @@
    "source": "Alwihda Info",
    "excerpt": "Veuillez télécharger en pièce jointe, la version en PDF de l'Appel à Manifestation d'Intérêt portant sur le recrutement d'un Cabinet Comptable :  \n ASMI Recrutement d'un cabinet pour le bilan d'ouverture pour TchadElec.pdf",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "7db87839baf8612b",
@@ -1464,7 +1479,7 @@
    "source": "Alwihda Info",
    "excerpt": "Veuillez télécharger en pièce jointe, la version PDF de l'Appel à Manifestation d'Intérêt :  \n ASMI Recrutement d'un commissaire au compte pour TchadElec.pdf",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "1accdaa322726cf5",
@@ -1479,7 +1494,7 @@
    "source": "Alwihda Info",
    "excerpt": "Veuillez télécharger en pièce jointe, la version PDF de l'Avis d'Appel d'Offres d'Acquisition :  \n Avis d'Appel d'Offres signé.pdf",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "99732b0acffa08c0",
@@ -1494,7 +1509,7 @@
    "source": "Alwihda Info",
    "excerpt": "Veuillez trouver en pièce jointe ci-dessous, l'Avis d'Appel à Manifestation d'Intérêt en format PDF :  \n AMI formation certifiante.pdf",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "d106b65adf4a9cbc",
@@ -1509,7 +1524,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "ANNONCE – La Tchadienne de l’électricité (Tchadelec) lance trois appels à manifestation d’intérêt pour le recrutement de consultants. Le premier concerne le recrutement de consultants en vue de l’élaboration des manuels de procédures administratives, financières, comptables, de passation de marchés et de gestion des ressources humaines. Le deuxième appel cible les consultants pour l’élaboration de […]\n L’article La Tchadelec lance trois appels à manifestation d&rsquo;intérêt est apparu en premier sur Tchadinfos .",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "ec6328a6acb79e06",
@@ -1524,7 +1539,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "Secteur : Multi-Secteur/ Gouvernance Référence de l’Accord de Financement : 2100155041916 N° didentification du Projet : P-TD-KF0-011    \n L’article Avis de manifestation d&rsquo;intérêt pour le poste de consultant national individuel spécialiste en gestion minière du Pagese est apparu en premier sur Tchadinfos .",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "b02461603070fb29",
@@ -1539,7 +1554,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "Suivant le mandat que lui a donné l’Agence nationale de gestion des élections (ANGE), le PNUD a lancé un avis de recrutement des associations de la société civile pour la sensibilisation à l’éducation citoyenne des électeurs. Le premier lancé le 26 février et bouclé le 1er mars a été annulé, pour donner une égalité de […]\n L’article Le PNUD lance un avis d&rsquo;appel d&rsquo;offre pour le recrutement des associations de la société civile au profit de l&rsquo;ANGE est apparu en premier sur Tchadinfos .",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "b12c0ba6d9308090",
@@ -1555,7 +1570,7 @@
    "source": "Tchadinfos / LesOpportunités",
    "excerpt": "L’avis d’appel à manifestation d’intérêt pour le recrutement des associations de la société civile en vue de la sensibilisation à l’éducation citoyenne des électeurs lancé le 26 février est annulé, a annoncé l’Agence nationale de gestion des élections (ANGE). Selon les termes du communiqué, faute d’informations et de perturbation des réseaux téléphoniques, les organisations de […]\n L’article L&rsquo;avis d&rsquo;appel d&rsquo;offre de l&rsquo;ANGE du 26 février est annulé et sera repris est apparu en premier sur Tchadinfos .",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   }
  ]
 }
